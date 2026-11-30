@@ -43,6 +43,7 @@ website:
 
 format:
   html:
+    include-in-header: ./scroll-progress.html
     theme:
       light: minty
       dark: solar
