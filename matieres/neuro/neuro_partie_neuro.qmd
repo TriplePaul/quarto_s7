@@ -872,11 +872,11 @@ informativité, participation) :
 
 ![Deno Bec](/assets/deno_bec.png)
 
-#### 4. Triade diagnostique : maladie (étiologie)
+### 4.3 Triade diagnostique : maladie (étiologie)
 
 rien lol ?
 
-#### 5. Classification MNDC, quelques exemples de MNDC
+### 4.4. Classification MNDC, quelques exemples de MNDC
 
 On doit identifier lors de l'entretien clinique :
 
