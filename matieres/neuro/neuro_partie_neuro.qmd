@@ -1,15 +1,14 @@
 # Partie I - Neurologie
 
+::: {.callout-tip title="Informations Examen"}
 > 4 cours neurologie, 8 cours de neuropsychologie. Chacun présenté par des
 > spécialistes en leur domaine du CHU de Grenoble, pour nous familiariser aux
 > notions importantes de neurologie, et faire la différence entre partie
-> médicale et psychologique. Prof d'aujourd'hui clinicienne, recherche clinique,
-> surtout sur maladies du SNC et inflammatoires auto-immunes. Examen 1h,
-> questions ouvertes, neuro couvrant tous les cours.
+> médicale et psychologique. Examen 1h, questions ouvertes, neuro couvrant tous
+> les cours.
+:::
 
 <!-- CM1 -->
-
-<!-- source: 4_syndromes_cognitifs.md -->
 
 ## 1. Notions Générales
 
@@ -82,6 +81,8 @@ La sémiologie peut être :
 - Fonctionnelle
 - Musculaire
 
+--------------------------------------------------------------------------------
+
 ## 2. Atteintes motrices
 
 ### 2.1. Sémiologie et syndrome neurologique primaire
@@ -91,7 +92,7 @@ Le diagnostic du syndrome clinique a 2 composantes :
 - Fonctionnel : quelle fonction est perturbée ?
 - Topographique : quel niveau anatomo-fonctionnel du système est atteint ?
 
-![](/assets/Pasted image 20261111112210.png)
+![](/assets/Pasted image 20261111112210.png){width=70%}
 
 Il existe 2 types de syndrome neurologique moteur :
 
@@ -201,7 +202,7 @@ Les réflexes ostéo-tendieux (ROT) sont évalués sur une échelle de 4 à 0
 - 1 - Diminués/faibles
 - 0 - Pas de réponse (aréflexie OT)
 
-![](/assets/Pasted image 20260910155018.png)
+![](/assets/Pasted image 20260910155018.png){width=70%}
 
 Le tonus musculaire dans le syndrome pyramidal est exagéré, mais si la lésion
 est aiguë (< 2 semaines), une hypotonie se manifeste, ce qui est complémentaire.
@@ -263,9 +264,15 @@ parle d'ischémique, on parle de territoires extrêmement précis. Bien garder e
 tête que les parties antérieures et postérieures sont irriguées par différentes
 artères, ce qui va affecter les conséquences d'un AVC.
 
+::: {.columns}
+::::: {.column width="50%"}
 ![](/assets/Pasted image 20260924141937.png)
+:::::
 
+::::: {.column width="50%"}
 ![](/assets/Pasted image 20260924142150.png)
+:::::
+:::
 
 **Artères à retenir** : les carotides, l'artère cérébrale antérieure (ACA),
 l'artère cérébrale moyenne (ACM) et l'artère cérébrale postérieure (ACP). Il y a
@@ -293,7 +300,7 @@ Exemple : infarctus sylvien total droit → hémiplégie gauche proportionnelle,
 hypo/anesthésie gauche, HLH gauche, syndrome d'Anton-Babinski (héminegligence,
 anosognosie, hémissomatognosie).
 
-![](/assets/Pasted image 20261114083500.png)
+![](/assets/Pasted image 20261114083500.png){width=70%}
 
 ##### Artère Carrotide Antérieure
 
@@ -407,6 +414,8 @@ amyotrophie très importante.
 
 <!-- source: 2_epilepsie.md -->
 
+--------------------------------------------------------------------------------
+
 ## 3. Épilepsie
 
 ### 3.1. Historique et définitions
@@ -516,9 +525,6 @@ bras), complexes ont une altération de la conscience.
 - Très sensible à dette de sommeil et alcool
 - N'impacte pas le développement et dure toute la vie
 
-> WARN: pas faire d'EEG si y'a pas de raisons de faire un EEG car erreur de type
-> 1 très haute, détecter quelque chose alors qu'en vrai y'a rien
-
 **Épilepsie "Grand Mal"**
 
 - Idiopathique et généralisée
@@ -540,7 +546,7 @@ si crise dure plus de 5 minutes et s'il y a 2 crises.
 
 #### 3.3.2. Formes focales
 
-![](/assets/Pasted image 20260917152411.png)
+![](/assets/Pasted image 20260917152411.png){width=70%}
 
 **Épilepsie focale frontale**
 
@@ -598,7 +604,7 @@ Autres types :
 
 ### 3.4. Diagnostics et traitements
 
-#### 3.4.1. Diagnostidcs et investigations
+#### 3.4.1. Diagnostics et investigations
 
 - Examens de routine
   - Examen neurologique clinique : dg. syndrome
@@ -637,7 +643,7 @@ Signes cliniques (souvent recherche d'activité unilatérale) :
 Lévétiracétam est toujours le premier choix, puis lamotrigine. Noter que chaque
 médicament cible un récépteur pour limiter la propagation.
 
-![](/assets/Pasted image 20260917162411.png)
+![](/assets/Pasted image 20260917162411.png){width=70%}
 
 3/10 patients sont résistants aux traitements
 
@@ -656,7 +662,7 @@ lésion est proche d'une région fonctionnelle cruciale à ne pas opérer, et si
 tout est OK alors on opère. On peut enlever un lobe ou des petites parties. En
 manque d'informations, sEEG. On peut aussi faire une chirurgie palliative.
 
-![](/assets/Pasted image 20260917163545.png)
+![](/assets/Pasted image 20260917163545.png){width=70%}
 
 Chirurgies palliatives :
 
@@ -678,11 +684,11 @@ Complications de l'épilepsie :
 
 Conséquences des crises : troubles d'apprentissages etc
 
-![](/assets/Pasted image 20260917164849.png)
+![](/assets/Pasted image 20260917164849.png){width=70%}
 
 Pour les anti-épileptiques :
 
-![](/assets/Pasted image 20260917164918.png)
+![](/assets/Pasted image 20260917164918.png){width=70%}
 
 Effets des pointes :
 
@@ -707,102 +713,185 @@ plein d'effets :
 
 Test de Wada aussi
 
-### Troubles cognitifs et ???
+--------------------------------------------------------------------------------
 
-Il faut pas savoir examen complémentaire, les crtières diangostiques aussi, les
-tests c'est important, qu'est ce qu'ils mesurent, qu'est ce qu'on s'attend à
-retrouver comme profil.
+## 4. Syndromes cognitifs et maladies neurodégénératives avec troubles cognitifs
 
-On commence par état de vigilance des patients et on va évaluer sa xognitino
-avec des tests cognitifs. On va utiliser des des tests de **dépistage** qui
-donnent un aperçu bref pour savoir s'il y a une pathologie.
+::: {.callout-note}
+Pas examen complémentaire, les crtières diangostiques aussi, les tests c'est
+important, qu'est ce qu'ils mesurent, qu'est ce qu'on s'attend à retrouver comme
+profil.
+:::
 
-## 1. Notions généalres des maladies neurodégénératives cognitives (MNDC)
+### 4.1. Notions générales des maladies neurodégénératives cognitives (MNDC)
 
-Plusieurs facteurs :
+::: {.callout-note}
+On ne dit plus démence, mais trouble neurocognitif majeur en lien avec une
+maladie neurdégénérative
+:::
 
-- Causaux : génétiques
-- Réserve cognitif et le capital vasculaire qui renforcent cette dernière
-- Protecteurs : bonne reserve etc
+Définitions :
 
-Tous les facteurs qui causent des inflammations du cerveau vont diminuer la
-réserve cognitive et vont exlpiquer la hausse de troubles avec l'âge et explique
-la différence entre des patients qui vont avoir des conséquences plus ou moins
-graves pour une même lésion.
+- Un **syndrome clinique neurologique** est l'association de signes et symptômes
+  qui donnent un indice topographique (origine du syndrome).
+- Une **maladie neurologique** est déclarée lors d'un syndrome cognitif et
+  d'investigations complémentaires
 
-Le **veillissement** normal est le fait qu'il est naturel d'observer une baisse
-de plein de fonctions et atrophie du cortex cérébral avec l'âge. Démence est un
-terme plus trop utilisé car stigmatisant est pas très clair. Maintenant on parle
-de "trouble neurocognitif mineur ou majeur". La prévalence est de 5% et de plus
-en plus grande.
+Il peut y avoir des formes génétqiues ou sporadiques (c'est-à-dire sans cause
+particulière, comme Alzheimer).
 
-On distingue les formes sporadiques (Alzheimer) et neurodégénératives, donc
-origine génétique. Ces dernières sont des anomalies protéiques qui causent des
-morts neuronales et progressent souvent trop avant qu'on les remarque. Résultent
-souvent en une baisse d'autonomie du patient. Fort rôle des proches aidants
+Différents types de facteurs pour la **réserve cognitive**, qui peuvent
+expliquer les différences entre 2 patients pour une même lésion :
 
-Dans Alzheimer, accumulation de $\beta$-amyltoïde (plaques extracellulaires) et
-va empêcher communication entre jsp quoi et qui va inflammer les neurones et
-conduire à des morts neuronales. Deuxième type d'anomalie proétique concerne
-protéine Tau qui sert à la communication entre neurones, trop de phosphore s'y
-connectent et on ne peut plus assurer le transport stable entre les cellules qui
-entraîne des dégenérescences.
+- Génétiques
+- Vasculaires
+- Biologiques & cérébraux
+- Cognitifs
+- Exposome externe et interne
 
-![](/assets/Pasted image 20261001143151.png)
+![](/assets/facteurs_reservee_cog.png){width=80%}
 
-## 2. Triade diagnostique : stade (clinique)
+Les **maladies neurodégénératives cognitives (MNDC)** sont des pathologies du
+SNC altérant le comportement ou la cognition, généralement au-delà de 65 ans
+(facteur principal). Schéma :
 
-Il est imporant d'avancer dans le diagnostique de ces maladies car il est
-important de pouvoir identifier l'efficacité de traitements, ainsi qu'identifier
-les sypmtômes pour mieux expliquer aux patients.
+- 🥩 protéinopathies à l'origine de mort neuronale
+- 65 : facteurs principal est l'âge, sans facteur déclencheur particulier repéré
+- 🕊️🏥 : perte d'autonomie jusqu'à la dépendence et hopsitalisation
+- 🧩 : attiente des fonctions cognitives isolées puis diffusion à l'ensemble des
+  domaines
 
-4 stades :
+![](/assets/dev_mndc.png)
 
-- Pré-symptomatique : sans plainte, biochimie modifiée
-- Plainte cognitive isolée : remarque un changement dans le domaine cognitif,
-  subjective car on ne retrouve rien sur un bilan
-- Trouble cognitif mineur ou TCm : congitif léger, phase prodromale, altération
-  objectivée chez un patient autonome dans la vie quotidienne
-- Trouble cognitif majeur : altération avec autonomie altérée
+Les proteines accumulées sont la béta amyloïde (voies de signalisation des
+neurones), qui n'est pas correctement dégradée et donc s'accumule dans les
+plaques extracellulaires, causant **stress et inflammation neuronale** (c'est le
+cas dans Alzheimer). Cela cause l'autre anomalie, au niveau des **protéines
+Tau**, qui cause un dysfonctionnemnet des transports inter-cellulaires.
 
-On utilise stade et le score MMSE qui est une évaluation générale.
+Pourquoi être passé de "démence" à "trouble cognitif" ? Car :
 
-![](/assets/Pasted image 20261001144036.png)
+- Demande un **diagnostic plus précis**, car on a retrouvé énormément de faux
+  positifs et faux négatifs
+- Permet une formulation **plus précoce du diagnostic** pour profiter de la
+  **métacognition** des patients aux stades précoces, avant l'anosognosie.
+  Permet aussi de préparer l'arrivée de traitements curatifs qui ont des effets
+  **étiologiques**. La "démence" ne sait décrire qu'un stade très avancé
 
-## 3. Triade diagnostique: syndrome (clinique)
+### 4.2. Triade diagnostique
 
-Basée sur anamnèse, examen neurologie cognitif (tests) +/- BNPO selon sévérité
-MMSE
+#### 4.2.1. Stades cliniques
 
-- La présentation clinique est-elle à dominante cognitive ou comportementale ?
-- Si présentation cognitive : quel domaine ? isolé, mixte, diffus? Idem pour
-  comportementale
+Différents stades :
 
-Entre clinique peut être plus ou moins dur selon le stade de la maladie et peut
-nécessiter d'avoir un proche pour avoir des informations extérieures.
+- Pré-symptomatique : sans plainte
+- Plainte cognitive isolée : sans altération de scores
+- Troubles cognitifs mineurs : déficits légers mais objectivés, plainte,
+  autonomie préservée
+- Trouble cognitif majeur : autonomie altérée
 
-Entretien clinique : mode de vie/antécédents, anamnèse, autonomie et tests
-cognitifs de dépistage
+On fait toujours passer une MMSE, peu importe le stade.
 
-- Interroger patient et entourage (anosognosie, perte d'information du fait des
-  troubles)
-- Habitus :
-- Entourage familial
+![](/assets/evolution_mndc.png)
+
+#### 4.2.2. Syndrome (clinique)
+
+Basé sur l'anamnèse, on fait des examens neurocognitifs en fonctions des
+résultats de la MMSE :
+
+- Si la présentation est à dominante cognitive ou comportementale
+- Dans quel domaine ? Isolé, mixtes ou diffus ?
+  - Mnésique
+  - Non-mnésique
+    - Exécutif
+    - Langage
+    - Gnosies
+    - Praxies
+  - Comportemental
+
+L'entretien clinique peut être plus ou moins difficile selon le stade, et peut
+nécessiter d'avoir un prochep our avoir des informations extérieures. On se
+concentre sur :
+
+- Habitus
 - Logement
 - Profession précédente si retraité, NSPINSC
-- Antécédents personnels
+- Entourage familial
 - Facteurs de risque toxiques
-- Antécédents familiaux neurologiques, psychiatriques et arbre généalogique
 - Traitements actuels
+- Antécédents personnels
+- Antécédents familiaux neurologiques, psychiatriques et arbre généalogique
 
-![](/assets/Pasted image 20261001144724.png)
+![](/assets/Pasted image 20261001143151.png){width=30%}
 
-![](/assets/Pasted image 20261001145733.png)
+Histoire de la maladie :
 
-![](/assets/Pasted image 20261001150112.png)
+- Plainte du patient ou entourage
+  - Plainte cognitive
+  - Plainte psycho-comportementale
+- Mode d'installation (brutal / insidieux)
+- Mode d'évolution
 
-> WARN: Juste aller voire le diapo
+Autonomie :
 
-## 4. Triade diagnostique : maladie (étiologie)
+- Activité et vie quotidienne (voir @fig-autonomie)
+- Grille AGGIR : autonomie gérontologique "groupe-iso-ressrouces", évalue le
+  degré de perte
 
-## 5. Classification MNDC, quelques exemples de MNDC
+![](/assets/Pasted image 20261001145733.png){#fig-autonomie width=70%}
+
+Dans les tests de dépistages, on évalue le comportement général du patient lors
+de l'entretien (implication dans la consultation, fluence du discours,
+informativité, participation) :
+
+- MMSE (Mini Mental State Evaluation) : test global incluant OTS, mémoire,
+  calcul, langage, praxie, gnosies
+- MoCA (Montreal Cognitive Assessment) : test global incluant en plus, une
+  évaluation plus sensible pour les troubles cognitifs légers.
+- BREF (Batterie rapide du fonctionnement exécutif): test spécifique pour les
+  fonctions exécutives
+- 5 mots DUBOIS : test spécifique mémoire et profil (amnésique ou
+  sous-cortico-frontal)
+- Test HORLOGE : test plus spécifique fonctions exécutives, praxie, gnosie et
+  visuo- constructive
+- DENO BEC (/12) : test de dénomination ; DTLA : test global du langage
+- Praxies : épreuves spécifiques pour le schéma et répertoire moteurs
+- Fonctions visuo-perceptives : épreuves spécifiques pour l'identification
+  visuelle (gnosies) etzs les fonctions visuo-spatiales (voie du WHAT et du
+  WHERE)
+
+![MMSE](/assets/mmse.png)
+
+![MoCA](/assets/moca.png)
+
+![BREF](/assets/bref.png)
+
+![5 mots Dubois](../../assets/dubois.png)
+
+![Horloge](/assets/horloge.png)
+
+![Deno Bec](/assets/deno_bec.png)
+
+#### 4. Triade diagnostique : maladie (étiologie)
+
+rien lol ?
+
+#### 5. Classification MNDC, quelques exemples de MNDC
+
+On doit identifier lors de l'entretien clinique :
+
+- Troubles cognitifs
+- Troubles psycho-comportementaux
+- Répercussions sur l'autonomie
+- Autre signes généraux ou neurologiques
+
+Les troubles **psycho-comportementaux** peuvent résulter d'une combinaison de
+troubles de l'humeur, de la régulation émotionnelle, interaction anormale avec
+son environnement. C'est un syndrome anxieux et/ou dépressif, pouvant se
+manifester en TOC, PTSD, TCA, mais aussi **MNDC** :
+
+- Troubles émotionnels de l'humeur
+- Trouble du comportement social (désinhibition, agressivité, etc.)
+- Troubles du comportement moteur ou du contrôle des impulsions
+- Symptômes productifs (délires, hallucinations)
+- Pertubations du sommeil
