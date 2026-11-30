@@ -79,6 +79,34 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>
+  #scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0;
+    background: #007BFF;   /* change to your colour */
+    z-index: 9999;
+  }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const bar = document.createElement("div");
+    bar.id = "scroll-progress";
+    document.body.prepend(bar);
+
+    const update = () => {
+      const el = document.documentElement;
+      const max = el.scrollHeight - el.clientHeight;
+      bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + "%";
+    };
+
+    document.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  });
+</script>
 
 
 <link rel="stylesheet" href="../../styles.css">
@@ -465,6 +493,7 @@ Note
 <p>But des cours : présenter les syndromes neurologiques, on ne va pas beaucoup voir les modèles et on ne sera pas interrogés dessus. Examen en situations cliniques. On attend une maîtrise des termes de neuorpsycho et notre capacité à pousser et réfléchir. Peu d’attentes sur les tests.</p>
 <section id="généralités" class="level2">
 <h2 class="anchored" data-anchor-id="généralités">1. Généralités</h2>
+<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-11-30 next=2026-12-01 -->
 <p>La neuropsychologie s’inspire beaucoup de psychologie cognitive et la neurologie. On ne va pas étudier le fonctionnement normal ou la pathologie, mais particulièrement les dysfonctionnements des fonctions cognitives. Ingérence aussi de psychologie clinique, par le biais de l’importance des émotions qui peuvent perturber le fonctionnement cognitif.</p>
 <p>On va étudier troubles cognitifs conséquents à un dysfonctionnement cérébral chez l’adulte. Toutes celles-là donnent des dysfonctions cérébrales :</p>
 <ul>

@@ -79,6 +79,34 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>
+  #scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0;
+    background: #007BFF;   /* change to your colour */
+    z-index: 9999;
+  }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const bar = document.createElement("div");
+    bar.id = "scroll-progress";
+    document.body.prepend(bar);
+
+    const update = () => {
+      const el = document.documentElement;
+      const max = el.scrollHeight - el.clientHeight;
+      bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + "%";
+    };
+
+    document.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  });
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -483,6 +511,16 @@ window.Quarto = {
   <li><a href="#quelques-phénomènes-basiques-de-iac" id="toc-quelques-phénomènes-basiques-de-iac" class="nav-link" data-scroll-target="#quelques-phénomènes-basiques-de-iac">3.3.3. Quelques phénomènes basiques de IAC</a></li>
   <li><a href="#prédictions-en-amorçage-sémantique" id="toc-prédictions-en-amorçage-sémantique" class="nav-link" data-scroll-target="#prédictions-en-amorçage-sémantique">3.3.4. Prédictions en amorçage sémantique</a></li>
   </ul></li>
+  <li><a href="#difficultés-des-modèles-dans-lamorçage-par-répétition" id="toc-difficultés-des-modèles-dans-lamorçage-par-répétition" class="nav-link" data-scroll-target="#difficultés-des-modèles-dans-lamorçage-par-répétition">3.4. Difficultés des modèles dans l’amorçage par répétition</a>
+  <ul class="collapse">
+  <li><a href="#de-lamorçage-par-répétition-aux-modèles-hybrides" id="toc-de-lamorçage-par-répétition-aux-modèles-hybrides" class="nav-link" data-scroll-target="#de-lamorçage-par-répétition-aux-modèles-hybrides">3.4.1. De l’amorçage par répétition aux modèles hybrides</a></li>
+  <li><a href="#le-système-de-représentation-percpetive" id="toc-le-système-de-représentation-percpetive" class="nav-link" data-scroll-target="#le-système-de-représentation-percpetive">3.4.2. Le système de représentation percpetive</a></li>
+  </ul></li>
+  </ul></li>
+  <li><a href="#la-familiarité" id="toc-la-familiarité" class="nav-link" data-scroll-target="#la-familiarité">4. La familiarité ?</a>
+  <ul class="collapse">
+  <li><a href="#les-fonctions-de-la-mémoire" id="toc-les-fonctions-de-la-mémoire" class="nav-link" data-scroll-target="#les-fonctions-de-la-mémoire">4.1. Les fonctions de la mémoire</a></li>
+  <li><a href="#utiliser-sa-mémoire-comme-un-outil" id="toc-utiliser-sa-mémoire-comme-un-outil" class="nav-link" data-scroll-target="#utiliser-sa-mémoire-comme-un-outil">4.2. Utiliser sa mémoire comme un outil</a></li>
   </ul></li>
   </ul></li>
   </ul>
@@ -866,6 +904,7 @@ Note
 </div>
 <section id="une-architecture-en-trois-niveaux" class="level4">
 <h4 class="anchored" data-anchor-id="une-architecture-en-trois-niveaux">3.3.1. Une architecture en trois niveaux</h4>
+<p><img src="../../assets/modele_burton.png" class="img-fluid" style="width:70.0%"></p>
 <p>Le modèle IAC (<strong>Interactive Activation and Competition</strong>) de Burton, Bruce &amp; Johnston (1990) a deux intérêts : comprendre ce que sont les systèmes interactifs, et montrer qu’il n’y a pas de correspondance anatomo-clinique directe sans présupposés clairs. Il a été proposé parce que le modèle précédent ne fonctionnait pas et parce que ce type de modèle était à la mode à l’époque.</p>
 <p>En s’inspirant de la reconnaissance des mots (les mots sont décomposables en lettres), les auteurs supposent que les visages sont décomposables en nez, yeux, bouche, etc. : ce sont les UCV (unités des composantes des visages). Cette partie est à la fois incohérente et non testée ; on l’ignore dans la suite du cours.</p>
 <ul>
@@ -941,46 +980,65 @@ Note
 <p>On peut simuler une prosopagnosie en baissant l’efficacité des liens URV-NIS. On présente le visage de Charles puis le nom de Diana (V-N), ou le nom de Charles puis le nom de Diana (N-N). Chez les contrôles, V-N donne les résultats habituels. N-N donne les mêmes résultats, car l’amorçage sémantique est intermodal.</p>
 <p>Chez le modèle lésé, l’activation se propage dans tout le système si on présente le visage de Charles, mais elle <strong>ne dépasse jamais le seuil de conscience</strong> car les activations passent moins bien. Cela suffit à monter un peu l’activation du NIS « Diana » par propagation. À la présentation de son nom, il est plus facile d’atteindre le seuil : c’est l’amorçage sémantique sur la décision de familiarité du nom Diana.</p>
 <p>En N-N, le modèle lésé dépasse le seuil pour « Charles » et montre un effet d’amorçage sémantique. Globalement, on obtient la même chose qu’un sujet sain, car la prosopagnosie n’atteint pas les noms. Mais il faut plus de cycles qu’un sujet sain pour dépasser le seuil, et le gain d’amorçage est moins fort, alors que seuls les visages sont lésés.</p>
-<p>^-### 7.3. Conséquence : la correspondance anatomo-clinique</p>
-<p>On a donc un déficit comportemental sur les noms sans lésion du traitement des noms. L’idée d’une correspondance anatomo-clinique directe s’effondre : dès que le système est interactif, on ne peut plus faire correspondre directement un déficit à une lésion.</p>
+<p>On a donc un déficit comportemental sur les noms sans lésion du traitement des noms. <strong>L’idée d’une correspondance anatomo-clinique directe s’effondre</strong> : dès que le système est interactif, on ne peut plus faire correspondre directement un déficit à une lésion. Par exemple, on ne pourrait pas trouver un patient “lésé de l’interaction” uniquement.</p>
 <p>Pourquoi ce résultat n’est-il pas étonnant ? Chez un sujet contrôle, les allers-retours URV–NIS se mettent en place même en présentation du nom : le NIS bénéficie des allers-retours URN–NIS et URV–NIS. Chez un patient prosopagnosique, les allers-retours URV–NIS sont lésés. Le patient n’est donc pas totalement pathologique sur les noms, mais « seulement » très mauvais.</p>
-<p>^-## 8. Effet de surface dans l’amorçage par répétition : un problème en suspens</p>
-<p>^-### 8.1. Le renforcement synaptique</p>
-<p>Les modèles précédents expliquaient l’amorçage par répétition par une baisse d’activation des URV, où se faisait la décision de familiarité. Maintenant, la décision se fait au niveau des NIS. Or l’amorçage par répétition est intramodal et les NIS ne séparent pas les modalités.</p>
-<p>Les auteurs considèrent donc qu’on renforce les synapses entre deux unités quand on présente une stimulation : l’activation passe plus facilement. L’amorçage par répétition est expliqué par le renforcement de la connexion UR–NIS.</p>
-<p>Pratiquement, les prédictions sont exactement les mêmes que celles de la baisse de seuil dans Bruce &amp; Young. On peut donc rester sur une réflexion de baisse de seuil, plus simple.</p>
-<p>^-### 8.2. Le problème de l’intramodalité</p>
-<p>Si on pousse le modèle IAC, les allers-retours d’activation devraient renforcer de nombreuses synapses. La présentation du nom après un visage devrait donc faciliter la dénomination : le modèle prédit un amorçage par répétition intermodal, alors que les résultats montrent un effet intramodal.</p>
-<p>Dans ce cours, on reste donc sur Bruce &amp; Young pour expliquer l’amorçage par répétition : baisse à long terme du seuil d’activation de l’UR, qui est propre à une modalité, donc effet intramodal.</p>
-<p>Une expérience classique (Warren &amp; Morton, 1982) le montre : le seuil d’identification d’images baisse après un amorçage par la même image (35,7 ms), mais pas après un amorçage par le nom (43,6 ms, proche du non-amorcé à 43,8 ms).</p>
-<p>^-### 8.3. Ellis, Young, Flude &amp; Hay (1987)</p>
-<p>Dans le cadre de Bruce &amp; Young, on peut conclure, à partir des résultats de cette étude, qu’il existe des unités des visages. L’étude montre que l’amorçage par un visage est plus efficace que l’amorçage par un nom ou par un corps, ce qui soutient l’existence d’unités spécifiques aux visages.</p>
-<p>Dans l’expérience 1, la latence d’estimation de familiarité est de 774 ms après un amorçage par le visage, 850 ms après un nom écrit, 845 ms sans amorçage. Dans l’expérience 2, elle est de 788 ms après un visage, 897 ms après un corps, 909 ms sans amorçage.</p>
-<p>^-### 8.4. Bruce &amp; Valentine (1985)</p>
-<p>Tâche : estimer la familiarité d’un visage (oui/non). VI : correspondance de forme de surface entre l’amorçage et le test (même image, image similaire mais un peu différente, nom, pas d’amorce). VD : latence pour estimer la familiarité du visage en phase test.</p>
-<p>Si l’amorçage passait par la même unité de visage, même image et image similaire devraient donner le même effet. Les résultats montrent une différence de latence entre ces deux conditions (863 ms vs 952 ms), ce qui invalide Bruce &amp; Young.</p>
-<p>Une tâche avec des temps de présentation très brefs serait idéale, mais elle est très sensible à la contamination : les participants cherchent à voir quelque chose dans des stimuli présentés trop brièvement pour être perçus consciemment.</p>
-<p>^-### 8.5. Vers les modèles hybrides</p>
-<p>Les modèles hybrides apparaissent alors pour tenter de résoudre ce problème. Ils distinguent l’amorçage généralisateur (baisse de seuil des UR, abstrait, qui permet la généralisation et prouve l’existence des UR) et l’amorçage spécifique à la photographie (effet de bas niveau, mémoire picturale, qui ne peut pas généraliser). La suite — l’échec du modèle hybride et les systèmes de représentations perceptuelles (PRS) de Tulving &amp; Schacter (1990) — est traitée dans le CM6.</p>
-<hr>
+</section>
+</section>
+<section id="difficultés-des-modèles-dans-lamorçage-par-répétition" class="level3">
+<h3 class="anchored" data-anchor-id="difficultés-des-modèles-dans-lamorçage-par-répétition">3.4. Difficultés des modèles dans l’amorçage par répétition</h3>
+<section id="de-lamorçage-par-répétition-aux-modèles-hybrides" class="level4">
+<h4 class="anchored" data-anchor-id="de-lamorçage-par-répétition-aux-modèles-hybrides">3.4.1. De l’amorçage par répétition aux modèles hybrides</h4>
 <!-- source: 6_modeles_memoire.md -->
-<p>^-# CM6 modèle mémoire</p>
-<p>[[i_modeles_memoire]] [[ii_modeles_memoire]]</p>
-<p>^-### Unités de reconnaissance des visages ?</p>
-<p>Si on lèse la partie lésée, on lèse une partie qui fait de l’interaction. Donc dans ce genre de modèles, on ne peut pas faire d’hypothèses anatomo-cliniques, mais uniquement sur les mécanismes.</p>
-<p>Amorçage par répétition dans les modèles classiques est une baisse à long terme du seuil. Mais on verra que quand 2 neurones sont activés au dessus du seuil de conscience, alors la force de la synapse qui relie les deux neurones est augmentée. Dans Bruce &amp; Young on baisse le seuil, et dans l’autre on fait que ça peut partir plus facilement. Donc les deux ont les mêmes prédictions. Donc faut pas se casser la tête.</p>
-<p>Prédictions : a-t-on une seule ou plusieurs unités de reconnaissance ? On peut amorcer par le visage ou le corps, et on remarque qu’avec cible visage le corps n’amorce pas. Ça va dans le sens d’une unité unique du visage pour les visages.</p>
-<p>^-### Modèle hybride</p>
-<p>On va aller plus loin. On va faire une expérience (Bruce &amp; Valentine, 1985) ou le réslultat attendu n’est pas celui qu’on voit au ta bleau. Une condition où on est amorçee par visage, une par le nom, et dans le visage, soit ils voient exactement le même image en etst ou légèrement différente (“similaire”) ou de la même personne mais lpus différente (“différente”). Logiquement, dans les 2 cas de visage, la baiasse devrait être équivalent si elles sont liées à la même unité de reconnaissanc. Le résultat contredit le modèle : différence significative entre même image et image similaire.</p>
-<p>On va donc séparer l’amorçage par répétition en 2 parties : le “vrai”, la baisse de seuil, constituant un amorçage généralisateur, où les caractéristiques propres du stimulus ne comptent pas, mais ce qui compte est “ce que c’est”. L’autre est “pictural” : il sert à expliquer le résultat précédent, il y aurait également une facilitation de très bas niveau dû au fait qu’on présente exactement la même image. S’il existe, alors il faut que ça marche uniquement quand c’est la même image. Et ça marche très bien : non amorcé et nom pas de baisse, similaire baisse de seuil dû à la baisse de seuil et même image ça et mémoire de très bas niveau. Cette mémoire picturale est donc solide. <em>Mais elle ne peut pas généraliser : elle ne sait aller que d’une image à elle-même. On ne peut pas partir d’une image vers une image similaire, sinon les URv ne servent plus à rien : elles ont justement été inventées pour généraliser, c’est-à-dire pour reconnaître le même visage malgré ses caractéristiques de surface (maquillage, lunettes, noir et blanc). L’amorçage généralisateur repose uniquement sur les UR : il ne dépend pas des caractéristiques propres du stimulus, mais de « ce que c’est ». C’est lui qui prouve l’existence des UR.</em></p>
-<p><em>Le modèle hybride, c’est donc l’addition des deux : on garde le modèle de Bruce &amp; Young (l’URv et sa baisse de seuil, qui généralise) et on lui ajoute un second mécanisme, la mémoire picturale, qui n’intervient que sur une image identique. Une image identique cumule alors les deux effets (baisse de seuil + aide de bas niveau) ; une image similaire ne bénéficie que de la baisse de seuil.</em></p>
-<p>^-### Le système de représentations perceptives (PRS)</p>
-<p>Le modèle hybride ne marche pas, <em>parce qu’il prédit une égalité entre « photo similaire » et « photo différente » : aucune des deux ne profite de la mémoire picturale, et toutes les deux passent par la même URv, donc elles devraient amorcer pareil. Or les résultats montrent bien une différence entre les deux (Ellis, Young, Flude &amp; Hay, 1987 : 697 ms en similaire contre 726 ms en différente). Les UR sont donc sensibles à la similarité, alors qu’elles devraient généraliser.</em> Et c’est embêtant car c’est la base du modèle, et on a 2 choix possible : dire que le modèle de base est faux, soit essayer de l’accomoder pour que ça marche. On va rajouter un nouveau système de mémoire dans les années 2000. On peut plus dire que l’amorçage <em>prouve l’existence des unités de reconnaissance : s’il s’agit d’un effet d’apprentissage, il relèverait de la mémoire procédurale (on est meilleur en perception parce qu’on s’est entraîné), et pas de la sémantique. Du coup on n’a plus rien pour prouver les UR.</em> On dit qu’il est du à des phénomènes procéduraux de construction d’invariants, on aurait une meemiore procéedural particulière pour la construction de code invariant.</p>
-<p>Et ça serait le PRS, perceptual representation system. On va se baser sur une seule tâche, de décision d’objet. Est-ce que cet objet est possible ou impossible en 3 dimensions ? On défend qu’on peut construire un code structual, donc des invariants, sur les objets possibles uniquement. On devrait donc avoir un effet d’amorçage répétition sur les objets possibles, et non sur les impossibles en raison de la défaillance des processus de construction d’objet.</p>
-<p>Et ça marche très bien, les prédictions sont confirmées par les résultats. Mais, pour que ça marche, il faut qu’il y ait une tâche en première phase qui demande de décision, et le problème c’est que ça ressemble beaucoup à la tâche de test. Et ça pose problème, car on a une énorme chance de contamination par la mémoire épisodique ; de plus, les deux phases se ressemblent. On suspecte donc énormément ce risque. Enfin, la notion d’un objet “possible” revient presque à dire que cet objet existe et qu’on le connaît, soit la familiarité. Donc cette tâche se rapproche aussi d’une tâche de décision de familiarité.</p>
-<p>Analyse de tâche : on peut avoir plusieurs sources pour répondre : la familiarité, la récupération de l’information épisodique. Comment ça va jouer pour les items possibles ? En positif sur les deux. Cependant, ça va aussi faire tendre à dire “possible” pour les items impossibles par familiarité. Mais va aider à dire que c’est impossible par récupération de l’information épisodique. Donc si un sujet a ces deux sources, et si elles sont aussi importantes, alors pas d’amorçage pour les items impossibles, et si pas aussi importants, alors l’effet sera dans tous les cas plus faible que pour possible.</p>
-<p>En fait, il y a trois sources : la récupération épisodique, la dextérité perceptive (pouvoir manipuler mentalement l’objet) et le sentiment de familiarité. Pour un objet impossible, seule la familiarité pousse à répondre “possible”.</p>
-<p>On va tenter de démontrer que ça est vrai ? (Ratcliff et McKoon). Probabilité de répondre « possible » en phase 2 :</p>
+<p>Amorçage par répétition dans les modèles classiques est une baisse à long terme du seuil. Mais on verra que quand 2 neurones sont activés au dessus du seuil de conscience, <strong>alors la force de la synapse qui relie les deux neurones est augmentée</strong>. Dans Bruce &amp; Young, on baisse le seuil, et dans l’autre, on fait que ça peut s’activer plus facilement. Donc les deux ont les mêmes prédictions. Donc faut pas se casser la tête, autant prendre Bruce &amp; Young.</p>
+<p>Question : a-t-on une seule ou plusieurs unités de reconnaissance ? On peut amorcer par le visage ou le corps, et on remarque qu’avec cible visage le corps n’amorce pas. Ça va dans le sens d’une <strong>unité unique du visage</strong> pour les visages.</p>
+<p>Mais on fait l’hypothèse que cette unité n’existe pas, en montrant qu’elle fonctionne mal. On va faire une expérience (Bruce &amp; Valentine, 1985) avec une condition où on est amorcés soit par le nom, soit exactement la même image du visage, soit légèrement différente (“similaire”) de la même personne, soit très différente (“différente”, toujours la même personne). Logiquement, dans les 2 cas de visage, la baisse devrait être équivalente si elles sont liées à la même unité de reconnaissance. Le résultat contredit le modèle : <strong>différence significative entre même image et image similaire</strong>.</p>
+<p>On va donc séparer l’amorçage par répétition en 2 parties, sous le nom du “<strong>modèle hybride</strong>” :</p>
+<ul>
+<li>Le “vrai”, la baisse de seuil, constituant un amorçage généralisateur, où les caractéristiques propres du stimulus ne comptent pas, mais ce qui compte est “ce que c’est”</li>
+<li>L’autre est “<strong>pictural</strong>” : il sert à expliquer le résultat précédent, il y aurait également une facilitation de très bas niveau dû au fait qu’on présente exactement la même image</li>
+</ul>
+<p>Si le dernier existe, alors il faut que ça marche uniquement quand c’est la même image. Et ça marche très bien : non amorcé et nom pas de baisse, similaire baisse de seuil dû à la baisse de seuil et même image ça et mémoire de très bas niveau. Cette mémoire picturale est donc solide, mais elle doit se manifester seulement quand le stimulus est strictement le même. En aucun cas elle ne peut généraliser, ce qui est une propriété des unités de reconnaissance en raison de leur statut de haut niveau.</p>
+</section>
+<section id="le-système-de-représentation-percpetive" class="level4">
+<h4 class="anchored" data-anchor-id="le-système-de-représentation-percpetive">3.4.2. Le système de représentation percpetive</h4>
+<p>Sauf que tout est un mensonge, le modèle hybride ne marche pas, parce qu’il prédit une égalité entre “photo similaire” et “photo différente” : aucune des deux ne profite de la mémoire picturale, et toutes les deux passent par la même URV, donc elles devraient amorcer pareil. Or les résultats montrent bien une différence entre les deux. Les UR sont donc sensibles à la similarité, alors qu’elles devraient généraliser. Et c’est embêtant car c’est la base du modèle. On a 2 choix possible : dire que le modèle de base est faux, soit essayer de l’accommoder pour que ça marche. On va rajouter un nouveau système de mémoire dans les années 2000. On peut plus dire que l’amorçage prouve l’existence des unités de reconnaissance : s’il s’agit d’un effet d’apprentissage, il relèverait de la <strong>mémoire procédurale</strong> (on est meilleur en perception parce qu’on s’est entraîné), et pas de la sémantique. Du coup, on n’a plus rien pour prouver les UR. On dit qu’il est du à des phénomènes procéduraux de construction d’invariants, <strong>on aurait une mémoire procédurale particulière pour la construction de code invariant</strong>.</p>
+<div class="columns">
+<div class="column" style="width:67%;">
+<p>Et ça serait le PRS, <strong>perceptual representation system</strong>. On va se baser sur une seule tâche, de <strong>décision d’objet</strong>. Est-ce que cet objet est possible ou impossible en 3 dimensions ? On défend qu’on peut construire un code structural, donc des invariants, sur les objets possibles uniquement. On devrait donc avoir un effet d’amorçage répétition sur les objets possibles, et non sur les impossibles en raison de la défaillance des processus de construction d’objet.</p>
+</div><div class="column" style="width:33%;">
+<p><img src="../../assets/emboitement_prs.png" class="img-fluid"></p>
+<p><img src="../../assets/items_impossibles.png" class="img-fluid"></p>
+</div>
+</div>
+<p>Et ça marche très bien, les prédictions sont confirmées par les résultats. Mais, pour que ça marche, il faut qu’il y ait une tâche en première phase qui demande de décision, et elle ressemble beaucoup à la tâche de test. Et ça pose problème, car on a une énorme chance de <strong>contamination par la mémoire épisodique</strong>. Enfin, la notion d’un objet “possible” revient presque à dire que cet objet existe et qu’on le connaît, soit la <strong>familiarité.</strong> Donc cette tâche se rapproche aussi d’une tâche de décision de familiarité.</p>
+<p>Clarifions ça dans une <strong>analyse de tâche</strong>. On peut avoir plusieurs sources pour répondre, qui auront différents impacts sur la décision du participant en phase de test :</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 44%">
+<col style="width: 55%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>Effet sur la décision</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>La familiarité</td>
+<td>Pousse à dire « possible », même si l’objet est impossible</td>
+</tr>
+<tr class="even">
+<td>La récupération de l’information épisodique</td>
+<td>Aide à dire « impossible »</td>
+</tr>
+<tr class="odd">
+<td>Dextérité perceptive (capacité à manipuler mentalement l’objet, donc que si l’objet est possible)</td>
+<td>Aide à répondre correctement dans les deux sens</td>
+</tr>
+</tbody>
+</table>
+<p>Probabilité de répondre « possible » en phase 2 d’après une expérience :</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -1022,27 +1080,65 @@ Note
 </tr>
 </tbody>
 </table>
-<p>Ce qu’on a dans le total est que pour un item possible déjà vu, on a 67% de réponse “possible”. Pour un item possible pas vu en phase 1, 58% de réponses “possible”. Donc plus quand ils ont été amorcés que non. Pour un impossible vu en phase 1, 42% de “possibles”. <em>Pour un impossible pas vu en phase 1, 41%.</em> Il y aurait donc un petit effet d’amorçage où ils commettent un peu plus d’erreur sur les amorcés que sur les non-amorcés.</p>
-<p>On va donc faire condition où on force à répondre rapidement et lentement. On fait donc un pré-entrainement, les participants comprennent vite, et on recueilli des réponses rapides et lentes. Les rapides ont moins de risque de contamination, donc, par rapport au tableau précédent des sources, il n’y aurait pas a la partie épisodique. Sur les objets possibles, on a bien un effet positif. <em>Sur les objets impossibles, on a un amorçage négatif (42% contre 41%),</em> mais c’est bien un effet de mémoire, on a un amorçage.</p>
-<p>L’idée des PRS, qu’on a pas d’amorçage de répétition sur les objets impossibles, n’est pas validé. <em>Pour trancher, il faut des patients sans mémoire épisodique : chez eux, tout effet résiduel ne peut être qu’implicite.</em> Donc on va prendre des patients amnésiques antérograde (on pourrait aussi faire attention divisée mais bon), et on a amorçage positif pour les possibles et négatifs sur les impossibles. Mais ils n’obtiennent pas d’effet d’amorçage.</p>
+<p>Ce qu’on a dans le total est que pour un item possible déjà vu, on a 67% de réponse “possible”. Pour un item possible pas vu en phase 1, 58% de réponses “possible”. Donc plus quand ils ont été amorcés que non. Pour un impossible vu en phase 1, 42% de “possibles”. Pour un impossible pas vu en phase 1, 41%. Il y aurait donc un petit effet d’amorçage où ils commettent un peu plus d’erreur sur les amorcés que sur les non-amorcés.</p>
+<p>On va donc faire condition où on force à répondre rapidement et lentement pour mesurer l’effet que pourrait avoir la contamination. On fait donc un pré-entrainement, les participants comprennent vite, et on recueille des réponses rapides et lentes.</p>
+<ul>
+<li>Sur les objets possibles, on a bien un effet positif</li>
+<li>Sur les objets impossibles, on a un amorçage négatif (42% contre 41%), étrange mais reste un amorçage donc un effet de mémoire</li>
+</ul>
+<p>L’idée des PRS, qu’on n’a pas d’amorçage de répétition sur les objets impossibles, n’est pas validée. Pour trancher, il faut des patients sans mémoire épisodique : chez eux, tout effet résiduel ne peut être qu’implicite. Donc on va prendre des patients amnésiques antérograde (on pourrait aussi faire attention divisée mais bon), et on a amorçage positif pour les possibles et négatifs sur les impossibles. Mais ils n’obtiennent pas d’effet d’amorçage.</p>
 <p>Donc les unités de reconnaissances ont étées très importantes, utiles, ont été beaucoup de bases, et montrent que l’évaluation expérimentale de la réalité est pas facile facile.</p>
 <!-- td5 -->
+</section>
+</section>
+</section>
+<section id="la-familiarité" class="level2">
+<h2 class="anchored" data-anchor-id="la-familiarité">4. La familiarité ?</h2>
 <blockquote class="blockquote">
 <p>Examen : à la fin du TD, il met à la fois le contenu du cours et un sujet type examen pour pouvoir s’entraîner. On aura ptet une question sur la fluence, il faut qu’on soit capable d’expliquer ce qu’est la différence et l’appliquer.</p>
 </blockquote>
-<p>La familiarité : l’idée est qu’on a quelque chose dans la tête qui s’allume, qui veut dire qu’on connaît. Autre conception, qui existe depuis longtemps, propose que ce n’ait pas un reflet de quelque chose activé en mémoire, mais une attribution en fonction de la facilité de traitement du stimulus. Ça ressemble un peu aux PRS, c’est-à-dire que c’est plus un effet procédural.</p>
-<p>Cela fait appel à une distinction particulière : que la mémoire qui sert à deux grandes choses. Porter des jugements sur le passé, et traiter le monde. Est-ce qu’on connaît cet objet, est-ce que c’est un moment que j’ai vécu… La mémoire est l’objet de notre attention. Mais c’est aussi un outil. Ça nous permet de nous dire que tel stimulus a telle caractéristique et va donc modifier la manière dont on traite l’environnement. On espère que cette modification est bien adaptative. Donc le participant, face un phénomène, a soit un indicateur de fluence, soit sentiment épistémique de savoir, soit modifier la façon dont il traite l’environnement.</p>
-<p>On va donc créer la fluence ou dextérité : quand on est en train d’interagir dans l’environnement, on peut ressentir une facilitation dans le traitement. Peut arriver dans deux cas : le passé facilite le traitement, soit parce que le stimulus lui-même est facile à traiter. Ce n’est pas une comparaison entre avant et maintenant, car dans ce cas, il faudrait une récupération du passé. Ce n’est donc pas fluent par rapport à avant, mais par rapport à maintenant, c’est-à-dire que dans l’environnement quelque chose est plus simple à traiter que le reste. C’est donc une notion relative : on va ressentir que ces stimuli sont plus faciles à traiter.</p>
-<p>Ce qui est dur à comprendre est que cet indicateur n’est pas un état épisteemique (sentimenet du sujnet), ça va être transforém en sentimenet de familiarité si le participant s’interrogr sur sa mémoire, donc traite sa mémoire comme objet. S’il n’est pas en train de le faire, ce sentiment ne sera pas attribué à de la familiarité mais à une caractéristique du stimulus. C’est très dur de le voir dans notre vie quotidienne, mais dans une tache on deamnde juste au participant un question de mémoire dite “cognitive” (“avez vous déjà vu ça”, “qu’est-ce que cet objet”). L’attribution n’est donc pas du tout un phénomène délibéré, mais plutôt orienté par la situation : est-ce qu’on est plutôt en train d’attribuer en terme de mémoire comme objet ou mémoire comme outil.</p>
-<p>Dans une première phase, on va faire entendre des phrases aux participants. Dans une seconde, on présente des phrases soit déjà présentées (anciennes) ou nouvelles. On les présente avec un niveau de bruitage différent. Le participant doit dire si le bruitage est fort ou faible. On commence avec des phrases très bruitées (je crois pour cacher le vrai but de la tâche), puis on les présente exactement avec même niveau de bruitage, et ici, on aura des phrases soit anciennes, soit nouvelles, et on voit que les participants vont dire que les phrases. Ils sont en train d’utiliser leur mémoire pour juger l’environnement, donc mémoire comme outil, et ici, ils vont juger que le niveau de bruit des phrases anciennes est moins fort.</p>
-<p>Un autre type d’expérience est qu’on présente une première phase très rapide et difficile, où on présente pendant des temps variables des stimuli. La tache est de dire si le stimulus est présenté longtemps ou non. On présente au début longtemps, puis on baise de plus en plus. Quand ils ont vraiment du mal, on présente exactement le même temps, et on leur met à la fois des mots déjà présentés et nouvaux. Les anciens sont traités plus facilement (utilisation de la mémoire comme outil, attribution d’une caractéristique de stimuli directement à la fluence, connaître = sentiment que c’est présenté plus longtemps), ils vont donc répondre qu’ils sont présentés plus longtemps. Les participants, après leur avoir explique la tache, sont persuadés que la tache n’a pas marché pour eux, et que l’effet est indépendant des attentes.</p>
-<p>Autre expérience à prendre avec des pincettes car mal répliquée. Dans une première phase, ils présentent des octogones très rapidement (tant que le participant croit ne pas l’avoir vu). En test, ils vont présenter des octogones avec un ancien et un nouveau, et souvent comment on fait la tache, il y aura des effets. Suivant le groupe de participants, on leur posera des questions différentes. À certains on demande à utiliser la mémoire comme outil, et l’autre reconnaissance d’occurrence, “est-ce qu’on vous l’a présnté tout à lheure”, ou mémoire comme objet. On va demander 3 types de jugements selon les groupes :</p>
-<p>On se repose sur une théorie qu’on aurait un système plus primaire émotionnel distinct du cognitif, et qu’on mesure un effet du premier qui donne une valeur positive à tout ce qu’il a déjà enregistré. Donc en plus d’un effet cognitif, on mesurerait un effet émotionnel.d</p>
+<section id="les-fonctions-de-la-mémoire" class="level3">
+<h3 class="anchored" data-anchor-id="les-fonctions-de-la-mémoire">4.1. Les fonctions de la mémoire</h3>
+<p>Il y a deux idées majeures sur ce qu’est la familiarité :</p>
+<ul>
+<li>Quelque chose dans la tête qui s’allume, qui veut dire qu’on connaît</li>
+<li>Pas un reflet de quelque chose activé en mémoire, mais une attribution en fonction de la facilité de traitement du stimulus. Ça ressemble un peu aux PRS, c’est-à-dire que c’est plus un effet procédural</li>
+</ul>
+<p>Cela fait appel à une distinction sûr à quoi peut servir la mémoire :</p>
+<ul>
+<li><strong>Porter des jugements sur le passé</strong>, et traiter le monde. Est-ce qu’on connaît cet objet, est-ce que c’est un moment que j’ai vécu… La mémoire est l’objet de notre attention</li>
+<li>Un <strong>outil</strong> qui nous permet de nous dire que tel stimulus a telle caractéristique et va donc modifier la manière dont on traite l’environnement, de manière adaptative</li>
+</ul>
+<p>Donc le participant, face un phénomène, a soit un indicateur de fluence, c’est-à-dire un sentiment épistémique de savoir, soit va modifier la façon dont il traite l’environnement.</p>
+<p>On va donc créer la <strong>fluence ou dextérité</strong> : quand on est en train d’interagir dans l’environnement, on peut ressentir une facilitation dans le traitement. Peut arriver dans deux cas :</p>
+<ul>
+<li>Le passé facilite le traitement</li>
+<li>Le stimulus lui-même est facile à traiter</li>
+</ul>
+<p>Ce n’est <strong>pas une comparaison entre avant et maintenant</strong>, car dans ce cas, il faudrait une récupération du passé. Ce n’est donc pas fluent par rapport à avant, mais par rapport à maintenant, c’est-à-dire que dans l’<strong>environnement quelque chose est plus simple à traiter que le reste</strong>. C’est donc une notion relative : on va ressentir que ces stimuli sont plus faciles à traiter.</p>
+<p>Ce qui est dur à comprendre est que cet indicateur n’est pas un état épistémique (sentiment du sujet), ça va être transformé en “sentiment de familiarité” que si le participant s’interroge sur sa mémoire, <strong>donc traite sa mémoire comme objet</strong>. S’il n’est pas en train de le faire (donc mémoire comme <strong>outil</strong>), ce sentiment ne sera pas attribué à de la familiarité, mais à une <strong>caractéristique du stimulus</strong>. C’est très dur de le voir dans notre vie quotidienne, mais dans une tache on demande juste au participant une question de mémoire dite “cognitive” (“avez-vous déjà vu ça”, “qu’est-ce que cet objet”). L’attribution n’est donc pas du tout un phénomène délibéré, <strong>mais plutôt orienté par la situation</strong> : est-ce qu’on est plutôt en train d’attribuer en termes de mémoire comme objet ou mémoire comme outil.</p>
+<p>Donc pour résumer, 2 attributions possibles de la familiarité selon la fonction de la fluence dans la situation :</p>
+<ul>
+<li>Objet : sentiment de familiarité</li>
+<li>Outil : caractéristique du stimulus</li>
+</ul>
+</section>
+<section id="utiliser-sa-mémoire-comme-un-outil" class="level3">
+<h3 class="anchored" data-anchor-id="utiliser-sa-mémoire-comme-un-outil">4.2. Utiliser sa mémoire comme un outil</h3>
+<p>Donc, comme la situation doit influencer l’utilisation de la fluence, nous pouvons donc en faire une manipulation expérimentale. En plusieurs phases :</p>
 <ol type="1">
-<li>“Plait le plus” : la fluence incite à une meilleure évaluation hédonique du stimulus</li>
-<li>“Plus brillant”</li>
-<li>“Plus sombre”</li>
+<li>On va faire entendre des phrases aux participants</li>
+<li>On présente des phrases soit déjà présentées (anciennes) ou nouvelles, avec des niveaux de bruitage différents</li>
 </ol>
+<p>Le participant doit dire si le bruitage est fort ou faible. On commence avec des phrases très bruitées, puis on les présente exactement avec même niveau de bruitage (comme ça on cache le vrai but de la tâche), et ici, on aura des phrases soit anciennes, soit nouvelles. Ils sont en train d’utiliser leur <strong>mémoire pour juger l’environnement</strong>, donc mémoire comme outil, et ici, ils vont juger que le niveau de bruit des phrases anciennes est moins fort.</p>
+<p>Un autre type d’expérience est qu’on présente une première phase très rapide et difficile, où on présente pendant des temps variables des stimuli. La tâche est de dire si le stimulus est présenté longtemps ou non. On présente au début longtemps, puis on baisse de plus en plus. Quand ils ont vraiment du mal, on présente exactement le même temps, et on leur met à la fois des mots déjà présentés et nouveaux. Les <strong>anciens sont traités plus facilement</strong> (utilisation de la mémoire comme outil, attribution d’une caractéristique de stimuli directement à la fluence, connaître = sentiment que c’est présenté plus longtemps), <strong>ils vont donc répondre qu’ils sont présentés plus longtemps</strong>. Les participants, après leur avoir expliqué la tache, sont persuadés que la tache n’a pas marché pour eux, et que l’effet est indépendant des attentes.</p>
+<p>Autre expérience (à prendre avec des pincettes, car mal répliquée). Dans une première phase, ils présentent des octogones très rapidement (tant que le participant croit ne pas l’avoir vu). En test, ils vont présenter des octogones avec un ancien et un nouveau, et souvent comme on fait la tache, il y aura des effets. Suivant le groupe de participants, on leur posera des questions différentes : à certains, reconnaissance d’occurrence, “est-ce qu’on vous l’a présenté tout à l’heure”, autrement dit la mémoire comme objet. À l’autre, mémoire comme outil, on va demander 3 types de jugements selon les groupes :</p>
+<ol type="1">
+<li>“Lequel plait le plus” (la fluence incite à une meilleure évaluation hédonique du stimulus)</li>
+<li>“Lequel est le plus brillant”</li>
+<li>“Lequel est le plus sombre”</li>
+</ol>
+<p>On se repose sur une théorie qu’on aurait un système plus primaire émotionnel distinct du cognitif, et qu’on mesure un effet du premier qui donne une valeur positive à tout ce qu’il a déjà enregistré. Donc en plus d’un effet cognitif, on mesurerait un effet émotionnel.</p>
 <p>Si on est standard, brillant est positif et sombre est négatif. Si c’était émotionnel, on aurait donc un biais à dire plus brillant sur les stimuli déjà vus. Ils vont donc faire varier le niveau de gris sur les essais tests. Et le résultat est que sur les conditions “plus brillant”, on a des réponses plus hautes pour les stimuli anciens, et “plus sombre”, il y a aussi plus de réponses pour les stimuli ancien.</p>
 <p>Ces conditions sont tout à fait artificielles, mains intéressantes. Sur l’une, il y a indicateur de fluence. Ici on peut grâce à notre design la faire impacter une réponse ou une autre. Pourquoi c’est intéressant du point de vue expérimental ? Du point de vue du participant, la tache n’a aucun sens. On leur demande si ils ont vu ou pas des choses qu’ils n’ont pas pu voir.</p>
 <p>Nous, il faut toujours que nos taches aient un sens pour le sujet.</p>
@@ -1063,7 +1159,6 @@ Note
 <p>Fait d’avoir déjà vu aide à mieux traiter. Quand on fait un apprentissage, il est plus pertinent quand tout est dur à traiter. On a présenté des visages soit intacts, soit dégrédations percpetives très légères non détectables. ok c sur la feuille je vais pas noter en cours là.</p>
 
 
-</section>
 </section>
 </section>
 </section>

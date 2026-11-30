@@ -79,6 +79,34 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>
+  #scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0;
+    background: #007BFF;   /* change to your colour */
+    z-index: 9999;
+  }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const bar = document.createElement("div");
+    bar.id = "scroll-progress";
+    document.body.prepend(bar);
+
+    const update = () => {
+      const el = document.documentElement;
+      const max = el.scrollHeight - el.clientHeight;
+      bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + "%";
+    };
+
+    document.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  });
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -462,6 +490,11 @@ window.Quarto = {
   </ul></li>
   <li><a href="#c.-les-voies-sous-corticales" id="toc-c.-les-voies-sous-corticales" class="nav-link" data-scroll-target="#c.-les-voies-sous-corticales">C. Les voies sous-corticales</a></li>
   </ul></li>
+  <li><a href="#chapitre-2---perception-des-formes-des-objets-et-des-scènes" id="toc-chapitre-2---perception-des-formes-des-objets-et-des-scènes" class="nav-link" data-scroll-target="#chapitre-2---perception-des-formes-des-objets-et-des-scènes">Chapitre 2 - Perception des formes, des objets et des scènes</a>
+  <ul class="collapse">
+  <li><a href="#a.-caractéristiques-de-la-perception-visuelle" id="toc-a.-caractéristiques-de-la-perception-visuelle" class="nav-link" data-scroll-target="#a.-caractéristiques-de-la-perception-visuelle">A. Caractéristiques de la perception visuelle</a></li>
+  <li><a href="#b.-les-contraintes-anatomo-fonctionnelles-et-modularité-du-traitement-visuel" id="toc-b.-les-contraintes-anatomo-fonctionnelles-et-modularité-du-traitement-visuel" class="nav-link" data-scroll-target="#b.-les-contraintes-anatomo-fonctionnelles-et-modularité-du-traitement-visuel">B. Les contraintes anatomo-fonctionnelles et modularité du traitement visuel</a></li>
+  </ul></li>
   </ul></li>
   </ul>
 </nav>
@@ -766,11 +799,12 @@ Important
 <p>FIN DU COURS REPRIS CORRECTEMENT</p>
 </div>
 </div>
-<section id="perception-des-formes-des-objets-et-des-scènes" class="level5">
-<h5 class="anchored" data-anchor-id="perception-des-formes-des-objets-et-des-scènes">Perception des formes, des objets et des scènes</h5>
 </section>
-<section id="a.-caractéristiques-de-la-perception-visuelle" class="level5">
-<h5 class="anchored" data-anchor-id="a.-caractéristiques-de-la-perception-visuelle">A. Caractéristiques de la perception visuelle</h5>
+</section>
+<section id="chapitre-2---perception-des-formes-des-objets-et-des-scènes" class="level2">
+<h2 class="anchored" data-anchor-id="chapitre-2---perception-des-formes-des-objets-et-des-scènes">Chapitre 2 - Perception des formes, des objets et des scènes</h2>
+<section id="a.-caractéristiques-de-la-perception-visuelle" class="level3">
+<h3 class="anchored" data-anchor-id="a.-caractéristiques-de-la-perception-visuelle">A. Caractéristiques de la perception visuelle</h3>
 <p>La perception est :</p>
 <ul>
 <li>En 3D</li>
@@ -779,12 +813,11 @@ Important
 <li>FIX: un autre truc</li>
 </ul>
 </section>
-<section id="b.-les-contraintes-anatomo-fonctionnelles-et-modularité-du-traitement-visuel" class="level5">
-<h5 class="anchored" data-anchor-id="b.-les-contraintes-anatomo-fonctionnelles-et-modularité-du-traitement-visuel">B. Les contraintes anatomo-fonctionnelles et modularité du traitement visuel</h5>
+<section id="b.-les-contraintes-anatomo-fonctionnelles-et-modularité-du-traitement-visuel" class="level3">
+<h3 class="anchored" data-anchor-id="b.-les-contraintes-anatomo-fonctionnelles-et-modularité-du-traitement-visuel">B. Les contraintes anatomo-fonctionnelles et modularité du traitement visuel</h3>
 <p>On va traiter l’hypothèse qu’on ait des modules de traitements indépendants des autres.</p>
 <p>V1 accueille une multitude de cartes rétinotopiques, et on va devoir reconstruire la scène en réintégrant spatialement e dimensionnellement ces informations. Dans V1, les champs récpteurs augmentent le long de la hiéarchie du traitement visuel. Cela nous permet d’extraire des caractéristiques de plus en plus complexe. L’intégartion des mouvements locaux en un mouvement glboal peut être difficile.</p>
 <p>Ça fait qu’il y a des aires spécialisées. Par exemple, V4 est spécialisé dans la couleur (mais le traitement de la couleurs reste diffus dans un réseau, et V4 ne fait pas que de la couleur). On <strong>plusieurs aires spécialisées organisées en hiéararchie</strong>, ainsi que deux voies de traitements, appuyées sur ventrale et dorsale.</p>
-</section>
 <section id="double-voie-du-traitement-visuel" class="level5">
 <h5 class="anchored" data-anchor-id="double-voie-du-traitement-visuel">Double voie du traitement visuel</h5>
 </section>

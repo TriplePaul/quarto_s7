@@ -79,6 +79,34 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>
+  #scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0;
+    background: #007BFF;   /* change to your colour */
+    z-index: 9999;
+  }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const bar = document.createElement("div");
+    bar.id = "scroll-progress";
+    document.body.prepend(bar);
+
+    const update = () => {
+      const el = document.documentElement;
+      const max = el.scrollHeight - el.clientHeight;
+      bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + "%";
+    };
+
+    document.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  });
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -444,7 +472,7 @@ window.Quarto = {
    
   <ul>
   <li><a href="#partie-ii---mémoire-épisodique" id="toc-partie-ii---mémoire-épisodique" class="nav-link active" data-scroll-target="#partie-ii---mémoire-épisodique">Partie II - Mémoire Épisodique</a>
-  <ul class="collapse">
+  <ul>
   <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction">Introduction</a>
   <ul class="collapse">
   <li><a href="#i.-la-mémoire-épisodique-définitions" id="toc-i.-la-mémoire-épisodique-définitions" class="nav-link" data-scroll-target="#i.-la-mémoire-épisodique-définitions">i. La mémoire épisodique : définitions</a></li>
@@ -454,32 +482,70 @@ window.Quarto = {
   </ul></li>
   <li><a href="#la-familiarité" id="toc-la-familiarité" class="nav-link" data-scroll-target="#la-familiarité">1. La familiarité</a>
   <ul class="collapse">
-  <li><a href="#contexte-théorique" id="toc-contexte-théorique" class="nav-link" data-scroll-target="#contexte-théorique">1.1. Contexte théorique</a></li>
+  <li><a href="#contexte-théorique" id="toc-contexte-théorique" class="nav-link" data-scroll-target="#contexte-théorique">1.1. Contexte théorique</a>
+  <ul class="collapse">
+  <li><a href="#rappel-théorique" id="toc-rappel-théorique" class="nav-link" data-scroll-target="#rappel-théorique">1.1.1. Rappel théorique</a></li>
+  <li><a href="#modèle-intégratif-de-la-mémoire" id="toc-modèle-intégratif-de-la-mémoire" class="nav-link" data-scroll-target="#modèle-intégratif-de-la-mémoire">1.1.2. Modèle intégratif de la mémoire</a></li>
+  </ul></li>
   <li><a href="#corrélats-neuronaux-de-la-familiarité" id="toc-corrélats-neuronaux-de-la-familiarité" class="nav-link" data-scroll-target="#corrélats-neuronaux-de-la-familiarité">1.2. Corrélats neuronaux de la familiarité</a></li>
-  <li><a href="#phénomènes-quotidiens" id="toc-phénomènes-quotidiens" class="nav-link" data-scroll-target="#phénomènes-quotidiens">1.3. Phénomènes quotidiens</a></li>
+  <li><a href="#phénomènes-quotidiens" id="toc-phénomènes-quotidiens" class="nav-link" data-scroll-target="#phénomènes-quotidiens">1.3. Phénomènes quotidiens</a>
+  <ul class="collapse">
+  <li><a href="#effet-de-simple-exposition" id="toc-effet-de-simple-exposition" class="nav-link" data-scroll-target="#effet-de-simple-exposition">1.3.1. Effet de simple exposition</a></li>
+  <li><a href="#boucher-dans-le-bus" id="toc-boucher-dans-le-bus" class="nav-link" data-scroll-target="#boucher-dans-le-bus">1.3.2. Boucher-dans-le-bus</a></li>
+  <li><a href="#phénomène-de-déja-vu" id="toc-phénomène-de-déja-vu" class="nav-link" data-scroll-target="#phénomène-de-déja-vu">1.3.3. Phénomène de déja-vu</a></li>
+  </ul></li>
   </ul></li>
   <li><a href="#la-récollection" id="toc-la-récollection" class="nav-link" data-scroll-target="#la-récollection">2. La récollection</a>
   <ul class="collapse">
-  <li><a href="#contexte-théorique-1" id="toc-contexte-théorique-1" class="nav-link" data-scroll-target="#contexte-théorique-1">2.1. Contexte théorique</a></li>
-  <li><a href="#paradigmes-expérimentaux" id="toc-paradigmes-expérimentaux" class="nav-link" data-scroll-target="#paradigmes-expérimentaux">2.2. Paradigmes expérimentaux</a></li>
-  <li><a href="#phénomènes-quotidiens-1" id="toc-phénomènes-quotidiens-1" class="nav-link" data-scroll-target="#phénomènes-quotidiens-1">2.3. Phénomènes quotidiens</a></li>
+  <li><a href="#contexte-théorique-1" id="toc-contexte-théorique-1" class="nav-link" data-scroll-target="#contexte-théorique-1">2.1. Contexte théorique</a>
+  <ul class="collapse">
+  <li><a href="#modèle-bic" id="toc-modèle-bic" class="nav-link" data-scroll-target="#modèle-bic">2.1.1. Modèle BIC</a></li>
+  <li><a href="#interférence-et-mémoire-de-source" id="toc-interférence-et-mémoire-de-source" class="nav-link" data-scroll-target="#interférence-et-mémoire-de-source">2.1.2. Interférence et mémoire de source</a></li>
+  <li><a href="#modèle-intégratif-de-la-mémoire-1" id="toc-modèle-intégratif-de-la-mémoire-1" class="nav-link" data-scroll-target="#modèle-intégratif-de-la-mémoire-1">2.1.3. Modèle intégratif de la mémoire</a></li>
+  </ul></li>
+  <li><a href="#paradigmes-expérimentaux" id="toc-paradigmes-expérimentaux" class="nav-link" data-scroll-target="#paradigmes-expérimentaux">2.2. Paradigmes expérimentaux</a>
+  <ul class="collapse">
+  <li><a href="#paradigme-rememberknow-tulving-1985-gardiner-1988" id="toc-paradigme-rememberknow-tulving-1985-gardiner-1988" class="nav-link" data-scroll-target="#paradigme-rememberknow-tulving-1985-gardiner-1988">2.2.1. Paradigme “remember/know” (Tulving, 1985; Gardiner, 1988)</a></li>
+  <li><a href="#paradigme-de-dissociation-de-processus-jacoby-1991" id="toc-paradigme-de-dissociation-de-processus-jacoby-1991" class="nav-link" data-scroll-target="#paradigme-de-dissociation-de-processus-jacoby-1991">2.2.2. Paradigme de “dissociation de processus” (Jacoby, 1991)</a></li>
+  </ul></li>
+  <li><a href="#phénomènes-quotidiens-1" id="toc-phénomènes-quotidiens-1" class="nav-link" data-scroll-target="#phénomènes-quotidiens-1">2.3. Phénomènes quotidiens</a>
+  <ul class="collapse">
+  <li><a href="#faux-souvenirs" id="toc-faux-souvenirs" class="nav-link" data-scroll-target="#faux-souvenirs">2.3.1. Faux souvenirs</a></li>
+  <li><a href="#amnésie-infantile" id="toc-amnésie-infantile" class="nav-link" data-scroll-target="#amnésie-infantile">2.3.2. Amnésie infantile</a></li>
+  </ul></li>
   </ul></li>
   <li><a href="#la-mémoire-autobiographique" id="toc-la-mémoire-autobiographique" class="nav-link" data-scroll-target="#la-mémoire-autobiographique">3. La mémoire autobiographique</a>
   <ul class="collapse">
   <li><a href="#lempan-de-vie-et-le-pic-de-réminiscence" id="toc-lempan-de-vie-et-le-pic-de-réminiscence" class="nav-link" data-scroll-target="#lempan-de-vie-et-le-pic-de-réminiscence">3.1. L’empan de vie et le pic de réminiscence</a></li>
-  <li><a href="#le-soi---the-self" id="toc-le-soi---the-self" class="nav-link" data-scroll-target="#le-soi---the-self">3.2. Le soi - The Self</a></li>
+  <li><a href="#le-soi---the-self" id="toc-le-soi---the-self" class="nav-link" data-scroll-target="#le-soi---the-self">3.2. Le soi - The Self</a>
+  <ul class="collapse">
+  <li><a href="#effet-de-référence-à-soi" id="toc-effet-de-référence-à-soi" class="nav-link" data-scroll-target="#effet-de-référence-à-soi">3.2.1. Effet de référence à soi</a></li>
+  <li><a href="#sms-de-conway-système-de-mémore-du-soi" id="toc-sms-de-conway-système-de-mémore-du-soi" class="nav-link" data-scroll-target="#sms-de-conway-système-de-mémore-du-soi">3.2.2. SMS de Conway (système de mémore du soi)</a></li>
+  <li><a href="#perturbations-de-la-mémoire-autobiographique-et-le-soi" id="toc-perturbations-de-la-mémoire-autobiographique-et-le-soi" class="nav-link" data-scroll-target="#perturbations-de-la-mémoire-autobiographique-et-le-soi">3.2.3. Perturbations de la mémoire autobiographique et le soi</a></li>
+  </ul></li>
   </ul></li>
   <li><a href="#la-métamémoire" id="toc-la-métamémoire" class="nav-link" data-scroll-target="#la-métamémoire">4. La métamémoire</a>
   <ul class="collapse">
   <li><a href="#définitions" id="toc-définitions" class="nav-link" data-scroll-target="#définitions">4.1. Définitions</a></li>
-  <li><a href="#comment-mesurer-la-métamémoire" id="toc-comment-mesurer-la-métamémoire" class="nav-link" data-scroll-target="#comment-mesurer-la-métamémoire">4.2. Comment mesurer la métamémoire ?</a></li>
-  <li><a href="#théories-des-delayed-jol" id="toc-théories-des-delayed-jol" class="nav-link" data-scroll-target="#théories-des-delayed-jol">4.3. Théories des delayed JOL</a></li>
+  <li><a href="#comment-mesurer-la-métamémoire" id="toc-comment-mesurer-la-métamémoire" class="nav-link" data-scroll-target="#comment-mesurer-la-métamémoire">4.2. Comment mesurer la métamémoire ?</a>
+  <ul class="collapse">
+  <li><a href="#judgement-of-learning-jol" id="toc-judgement-of-learning-jol" class="nav-link" data-scroll-target="#judgement-of-learning-jol">4.2.1. Judgement of learning (JOL)</a></li>
+  <li><a href="#feeling-of-knowing-fok" id="toc-feeling-of-knowing-fok" class="nav-link" data-scroll-target="#feeling-of-knowing-fok">4.2.2. Feeling of knowing (FOK)</a></li>
+  </ul></li>
+  <li><a href="#théories-des-delayed-jol" id="toc-théories-des-delayed-jol" class="nav-link" data-scroll-target="#théories-des-delayed-jol">4.3. Théories des delayed JOL</a>
+  <ul class="collapse">
+  <li><a href="#théorie-de-laccessibilité" id="toc-théorie-de-laccessibilité" class="nav-link" data-scroll-target="#théorie-de-laccessibilité">4.3.1. Théorie de l’accessibilité</a></li>
+  </ul></li>
   </ul></li>
   <li><a href="#linhibition" id="toc-linhibition" class="nav-link" data-scroll-target="#linhibition">5. L’inhibition</a>
   <ul class="collapse">
   <li><a href="#loubli" id="toc-loubli" class="nav-link" data-scroll-target="#loubli">5.1. L’oubli</a></li>
   <li><a href="#quest-ce-que-linhibition" id="toc-quest-ce-que-linhibition" class="nav-link" data-scroll-target="#quest-ce-que-linhibition">5.2. Qu’est-ce que l’inhibition</a></li>
-  <li><a href="#inhibition-de-la-mémoire-épisodique" id="toc-inhibition-de-la-mémoire-épisodique" class="nav-link" data-scroll-target="#inhibition-de-la-mémoire-épisodique">5.3. Inhibition de la mémoire épisodique</a></li>
+  <li><a href="#inhibition-de-la-mémoire-épisodique" id="toc-inhibition-de-la-mémoire-épisodique" class="nav-link" data-scroll-target="#inhibition-de-la-mémoire-épisodique">5.3. Inhibition de la mémoire épisodique</a>
+  <ul class="collapse">
+  <li><a href="#oubli-induit-par-la-récupération" id="toc-oubli-induit-par-la-récupération" class="nav-link" data-scroll-target="#oubli-induit-par-la-récupération">5.3.1. Oubli induit par la récupération</a></li>
+  <li><a href="#oubli-dirigé" id="toc-oubli-dirigé" class="nav-link" data-scroll-target="#oubli-dirigé">5.3.2. Oubli dirigé</a></li>
+  </ul></li>
   </ul></li>
   </ul></li>
   </ul>
@@ -495,6 +561,20 @@ window.Quarto = {
 <!-- source: 1_chris_moulin.md -->
 <section id="partie-ii---mémoire-épisodique" class="level1">
 <h1>Partie II - Mémoire Épisodique</h1>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Estimation de l’intégrité de la prise de note :</p>
+<p><code>------------x-------</code> (mouais)</p>
+</div>
+</div>
 <p>Partie de l’examen où on regarde et explique les données d’une expérience, puis synthèse où on rédige quelque chose sur un thème. Exemples sur moodle.</p>
 <section id="introduction" class="level2">
 <h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
@@ -649,7 +729,7 @@ Note
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -658,7 +738,7 @@ Note
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><em>Tout cette explication est faite par IA car on y comprenait rien désolé :(</em></p>
 <p><strong>Comment lire les deux graphes (ROC).</strong> Chaque courbe correspond à une expérience (Exp #1 à 11) et chaque point d’une courbe à un <strong>critère de réponse</strong> différent. Le critère est le seuil de preuve/confiance à partir duquel on répond « ancien » plutôt que « nouveau » : un critère conservateur fait dire « ancien » seulement quand on est très sûr (peu de réponses « ancien », vraies comme fausses) ; un critère libéral fait dire « ancien » dès qu’on ressent quelque chose (beaucoup de réponses « ancien », vraies comme fausses).</p>
@@ -684,15 +764,17 @@ Note
 <ul>
 <li>Système <strong>représentationnel</strong> :
 <ul>
-<li>Stocke et reconstruit les traces mnésiques. Dommage de ce système = dégradation du contenu de la mémoire</li>
-<li>contient les sous-systèmes “cœurs” qui encodent et stockent les représentations spécifiques</li>
+<li>Construit, stocke et reconstruit les traces mnésiques. Dommage de ce système = dégradation du contenu de la mémoire</li>
+<li>Contient les sous-systèmes “cœurs” qui encodent et stockent les représentations spécifiques</li>
+<li>Critique pour la <strong>familiarité</strong> : système “cœur” des entités, car elle dépend principalement du sentiment de correspondance entre objet actuellement perçu et représentation existente en mémoire</li>
 </ul></li>
 <li>Système d’attribution/attention :
 <ul>
 <li>Plus haut niveau</li>
 <li>Module l’utlisation des traces mnésiques en fonction de la tâche, des objectifs</li>
-<li>Permet la réalisation des jugements explicites et la subjectivité des expériences</li>
+<li>Permet la réalisation des jugements explicites et la subjectivité des expériences. C’est ce système qui permet le <strong>sentiment de familiarité</strong>, qui sert à répondre aux tâches, à partir des signaux de fluence du système représentionnel</li>
 </ul></li>
+<li>Responsable de la <strong>recollection</strong> : système “cœur” relationnel (en jaune), car nécessite de récupérer non seulement représentation de l’objet, mais aussi relations le reliant à d’autres informations de l’expérience passée</li>
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -701,6 +783,7 @@ Note
 </figure>
 </div>
 <p><img src="../../assets/pomme_de_pin.png" class="img-fluid"></p>
+<p>Donc dans cette tâche, le système représentationnel identifie la forme, texture et caractéristiques d’une pomme de pin. Ces informations sont utilisées par le système d’attribution, afin de décider si l’objet est familier ou non. Il utilise notamment la métacognition et des mécanismes de surveillance et décision. La fluence a ici un rôle particuiler : un traitement rapide peut donnner une impression de familiarité, mais cette impression ne signifie pas forcément que l’objet a déjà été rencontré. Confondre la familiarité avec fluence est ici source de fausses alarmes. Quand le système réussi à prendre en compte qu’il y a pas assez de fluence malgré le sentiment de familiarité, alors rejet correct.</p>
 </section>
 </section>
 <section id="corrélats-neuronaux-de-la-familiarité" class="level3">
@@ -753,15 +836,18 @@ Note
 </section>
 <section id="la-récollection" class="level2">
 <h2 class="anchored" data-anchor-id="la-récollection">2. La récollection</h2>
+<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-11-30 next=2026-11-30 -->
+<!-- deck: i_modele_memoire_moulin__2_la_recollection.md -->
 <section id="contexte-théorique-1" class="level3">
 <h3 class="anchored" data-anchor-id="contexte-théorique-1">2.1. Contexte théorique</h3>
 <section id="modèle-bic" class="level4">
 <h4 class="anchored" data-anchor-id="modèle-bic">2.1.1. Modèle BIC</h4>
-<p>Le modèle “Binding of item and context” vient d’une revue de 30 études en neuroimagerie, cherchant des corrélats neuronaux derrière familiarité et récollection :</p>
+<p>Le modèle “<strong>Binding of item and context</strong>” vient d’une revue de 30 études en neuroimagerie, cherchant des corrélats neuronaux derrière familiarité et récollection :</p>
 <ul>
 <li>Récollection : activité forte dans l’hippocampe et gyrus parahippocampique postérieur</li>
 <li>Familiarité : activité forte dans le gyrus parahippocampique antérieur (<strong>cortex périrhinal</strong>)</li>
 </ul>
+<p>Il décrit, avec des corrélats neuronaux, les processus mis en œuvre pour récupérer une information et son contexte pour la récollection. Il s’appuie sur le système représentationnet du modèle intégratif de la mémoire pour fournir le “what”, qu’il associe aux informations contextuelles :</p>
 <p><img src="../../assets/modele_bic.png" class="img-fluid"></p>
 <div class="columns">
 <div class="column" style="width:50%;">
@@ -799,7 +885,7 @@ Note
 </ul>
 <p><img src="../../assets/resultats_trigrammes.png" class="img-fluid" style="width:50.0%"></p>
 <p>On propose que pour retrouver la <strong>source du souvenir</strong>, on doit retrouver le contexte. On fait une tâche de mémoire d’items (reconnaissance, familiarité et/ou récollection) puis tâche de mémoire de source (ou quand et comment l’ai-je vu, surtout récollection).</p>
-<p><img src="../../assets/source_item.png" class="img-fluid" style="width:50.0%"></p>
+<p><img src="../../assets/source_item.png" class="img-fluid" style="width:80.0%"></p>
 </section>
 <section id="modèle-intégratif-de-la-mémoire-1" class="level4">
 <h4 class="anchored" data-anchor-id="modèle-intégratif-de-la-mémoire-1">2.1.3. Modèle intégratif de la mémoire</h4>
@@ -808,8 +894,8 @@ Note
 <ul>
 <li>À l’encodage :
 <ul>
-<li>Chaque entité reçoit une <strong>représentation unique</strong>, construite de façon distribuée et hiérarchique</li>
-<li>Chaque épisode (même proche d’un autre) reçoit <strong>sa propre trace</strong> dans l’hippocampe</li>
+<li>Chaque entité reçoit une <strong>représentation unique</strong>, construite de façon distribuée et hiérarchique, au sein du <strong>système cœur des entités</strong></li>
+<li>Chaque épisode (même proche d’un autre) reçoit <strong>sa propre trace</strong> dans l’hippocampe, au cœur du <strong>système cœur relationnel</strong></li>
 </ul></li>
 <li>Au rappel :
 <ul>
@@ -818,7 +904,7 @@ Note
 <li>Décision finale : le <strong>système d’attribution</strong> (cortex préfrontal) juge la pertinence des détails récupérés</li>
 </ul></li>
 </ul>
-<p>Cependant ce qu’on a vu avant dépend de caractéristiques visuo-spatiales. Comment est-ce qu’on sépare les souvenirs en termes de temps ? On touche ici aux limites du modèle. On nous dit pas trop où est stocké le temps. Certains auteurs pensent qu’on a des régions spécifiques qui stockeraient le temps, d’autres pensent qu’il est distribué dans toutes les entités, qui permettrait de distinguer les souvenirs temporellement.</p>
+<p>Cependant, la formation de ces représentations dépend de caractéristiques visuo-spatiales. Comment est-ce qu’on sépare les souvenirs en termes de temps ? On touche ici aux limites du modèle. On nous dit pas trop où est stocké le temps. Certains auteurs pensent qu’on a des régions spécifiques qui stockeraient le temps, d’autres pensent qu’il est distribué dans toutes les entités, qui permettrait de distinguer les souvenirs temporellement.</p>
 </section>
 </section>
 <section id="paradigmes-expérimentaux" class="level3">
@@ -835,19 +921,19 @@ Note
 <li>Classification subjective (mesure indirecte)</li>
 <li>Critères personnels variables</li>
 <li>Des patients cérébrolésés peuvent avoir des souvenirs très précis mais faux</li>
-<li>Suejts sains peuvent avoir des souvenirs vifs et détaillés qu’ils non jamais vus</li>
+<li>Suejts sains peuvent avoir des souvenirs vifs et détaillés d’items qu’ils non jamais vus</li>
 </ol>
 </section>
 <section id="paradigme-de-dissociation-de-processus-jacoby-1991" class="level4">
 <h4 class="anchored" data-anchor-id="paradigme-de-dissociation-de-processus-jacoby-1991">2.2.2. Paradigme de “dissociation de processus” (Jacoby, 1991)</h4>
-<p>Dissociation de processus est une mesure un peu moins directe. On produit de contexte d’apprentissages différents, écrit ou verbalement. On présente aux participants deux lisets de mots consécutives :</p>
+<p>Dissociation de processus est une mesure un peu moins directe. On produit des contextes d’apprentissages différents, écrits ou verbaux. On présente aux participants deux listes de mots consécutives :</p>
 <ul>
 <li>Phase d’encodage :
 <ul>
 <li>Liste 1 : mots écrits présentés un par un</li>
 <li>Liste 2 : mots présentés verbalement</li>
 </ul></li>
-<li>Phase de reconnaissance : liset 1, liste 2, mots nouveaux
+<li>Phase de reconnaissance : liste 1, liste 2, mots nouveaux
 <ul>
 <li>Tâche d’<strong>inclusion</strong> : dire “ancien” pour tous les mots appris de la liste 1 et 2</li>
 <li>Tâche d’<strong>exclusion</strong> : dire “ancien” seulement pour les mots appris de la liste 2 (nécessite la récollection)</li>
@@ -858,11 +944,11 @@ Note
 <p>À partir de ça on peut calculer la part de récupération et familiarité dans ce paradigme :</p>
 <p><img src="../../assets/calcul_part_familiarite.png" class="img-fluid"></p>
 <p>On va donc reprendre le but de la première étude avec ce paradigme. On a donc deux groupes de patients, sains et Parkinson. On comparer l’utilisation des deux mémoires : pas de différence pour la récollection, mais les patients Parkinson utilsent beaucoup moins la <strong>familiarité</strong> (en <span class="math inline">\(d'\)</span>).</p>
+<p>Nos résultats sont donc assez robustes, avec 2 méthodes dfférentes on voit différentes observations. C’est donc une méthode un peu plus objective, car ce n’est pas les personnes qui jugent mais nous qui déduisons à partir des personnes.</p>
 </section>
 </section>
 <section id="phénomènes-quotidiens-1" class="level3">
 <h3 class="anchored" data-anchor-id="phénomènes-quotidiens-1">2.3. Phénomènes quotidiens</h3>
-<p>Nos résultats sont donc assez robustes, avec 2 méthodes dfférentes on voit différentes observations. C’est donc une méthode un peu plus objective, car ce n’est pas les personnes qui jugent mais nous qui déduisons à partir des personnes.//</p>
 <section id="faux-souvenirs" class="level4">
 <h4 class="anchored" data-anchor-id="faux-souvenirs">2.3.1. Faux souvenirs</h4>
 <section id="shopping-mall" class="level5">
@@ -881,9 +967,9 @@ Note
 </section>
 <section id="le-paradigme-drm" class="level5">
 <h5 class="anchored" data-anchor-id="le-paradigme-drm">Le paradigme DRM</h5>
-<p>16 listes de 15 mots entendus, tous associés à un mot critique jamais présenté. Reconnaissance : “ancien ou nouveau ?”, si ancien, remember/know. Résultat : le mot critique reçoit autant de réponses “remember” que les mots réellement entendus. Les mots de la liste activent le mot critique par association. Si le monitoring de sa source échoue, il est attribué à tort à la liste, soit une fausse récollection.</p>
-<p>On relie différents éléments en mémoire mais ce sont des situations probable, et imaginer des choses ferait des liens entre des éléments probables. Donc, plus on répète ces expériences, on rajoute des détails, on juge un évènement plausible. Donc plus c’est détaillé et probable plus on y fait confiance.</p>
 <p>Paradigme DRM qui montre qu’on peut avoir une sensation très forte de familiarité alors qu’on a pas vu un item.</p>
+<p>16 listes de 15 mots entendus, tous associés à un mot critique jamais présenté. Reconnaissance : “ancien ou nouveau ?”, si ancien, remember/know. Résultat : le mot critique reçoit autant de réponses “remember” que les mots réellement entendus. Les mots de la liste activent le mot critique par association. Si le monitoring de sa source échoue, il est attribué à tort à la liste, soit une fausse récollection.</p>
+<p>On relie différents éléments en mémoire, mais ce sont des situations probables, et imaginer des choses ferait des liens entre des éléments probables. Donc, plus on répète ces expériences, on rajoute des détails, on juge un évènement plausible. Donc plus c’est détaillé et probable plus on y fait confiance.</p>
 </section>
 </section>
 <section id="amnésie-infantile" class="level4">
@@ -929,7 +1015,7 @@ Note
 <p>On a une mémoire autobiographique qui serait une construction mentale très riche faite d’une combinaison de <strong>mémoire épisodique</strong> qui donne une image sensorielle très proche de ce qu’on a vécu, et du <strong>Self à Long Terme</strong>. Il y aurait un schéma d’organisation des mémoires autobiographiques, sur les périodes de vie (j’étais en thèse, en couple avec Tess…).</p>
 <p><img src="../../assets/Pasted image 20261121105824.png" class="img-fluid"></p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -938,7 +1024,7 @@ Note
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Comment lire les deux figures</strong> : (même modèle, deux niveaux : l’architecture à gauche, la récupération à droite). /!\ j’ai utilisé de l’ia sinon impossible de comprendre lol désolé……. /!\</p>
 <p>Figure de gauche, la construction : un souvenir autobiographique n’est pas stocké d’un bloc, il est assemblé. Le système de mémoire épisodique fournit une image sensorielle proche du vécu ; cette image est indexée par le Self à long terme, qui contient les connaissances autobiographiques de base (schéma historique personnel, périodes de vie, événements généraux) et le self conceptuel (script personnel, self possible, croyance). Les doubles flèches = circulation dans les deux sens.</p>
