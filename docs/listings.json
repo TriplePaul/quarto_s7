@@ -1,17 +1,22 @@
 [
   {
-    "listing": "/cours.html",
+    "listing": "/index.html",
     "items": [
-      "/matieres/dev/dev_cog.html",
-      "/matieres/dev/dev_cog_nombre.html",
-      "/matieres/cog_visu/cognition_visuelle_dup.html"
+      "/cours.html",
+      "/annales.html"
     ]
   },
   {
-    "listing": "/index.html",
+    "listing": "/cours.html",
     "items": [
-      "/annales.html",
-      "/cours.html"
+      "/matieres/neuro/neuro_partie_neuro.html",
+      "/matieres/neuro/neuro_partie_psycho.html",
+      "/matieres/cog_visu/cognition_visuelle_mermillod.html",
+      "/matieres/cog_visu/cognition_visuelle_dup.html",
+      "/matieres/dev/dev_cog.html",
+      "/matieres/dev/dev_cog_nombre.html",
+      "/matieres/memoire/modele_memoire_cours.html",
+      "/matieres/memoire/modele_memoire_moulin.html"
     ]
   }
 ]
