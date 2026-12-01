@@ -19,8 +19,7 @@ ne cherche pas a enseigner des savoirs, qui sont trop changeants, mais du
 savoir-faire. Pour comprendre le domaine il faut comprendre ses enjeux.
 
 Fortement conseillé de prendre des notes. Le cours est très lié au cours de
-l'année dernière. Il y aura des TD qui commencent tard et qui sont très
-importants.
+<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-09 last=2026-11-10 next=2026-12-18 history=2026-09-11:g, 2026-09-15:g, 2026-09-29:g, 2026-11-10:g -->
 
 ### 1.1. Quelles contraintes pour un modèle de la mémoire ?
 
@@ -289,6 +288,7 @@ c'est la création de nouveaux lien en mémoire sémantique plutôt que de nouve
 connaissances.
 
 ## 2. Comment faire appel à la mémoire ?
+<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-16 last=2026-11-11 next=2026-12-19 history=2026-09-17:g, 2026-09-22:g, 2026-10-06:g, 2026-11-11:g -->
 
 ### 2.1. Le point de vue de l'expérimentateur : direct/indirect
 
@@ -382,6 +382,7 @@ Une tâche de complétion de fragment est la présentation de stimuli et on doit
 poursuivre avec premier truc qu'on a en tête.
 
 ## 3. Les modèles de la mémoire sémantique
+<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-23 last=2026-11-17 next=2026-12-25 history=2026-09-24:g, 2026-09-29:g, 2026-10-14:g, 2026-11-17:g -->
 
 ### 3.1. Contraintes issues de la métaphore représentationnelle
 
@@ -502,7 +503,8 @@ permet de tester le reste du modèle.
 
 <!-- source: 4_amorcage_semantique.md -->
 
-# CM4 Modèles de la mémoire
+### 3.2. Modèle hiérarchique de Bruce & Young
+<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-30 last=2026-11-27 next=2027-01-04 history=2026-10-01:g, 2026-10-06:g, 2026-10-22:g, 2026-11-27:g -->
 
 - [[i_amorcage_semantique]]
 - [[ii_amorcage_semantique]]
@@ -719,7 +721,15 @@ notion de **seuil d'activation**.
 interactifs**. La notion de processus indépendants n'a plus de sens, et la
 logique des facteurs additifs devient difficile à appliquer.
 
-## 2. Le modèle interactif de Burton, Bruce & Johnston (1990)
+### 3.3. Le modèle interactif de Burton, Bruce & Johnston (1990)
+<!-- srs: stage=4 ease=2.35 interval=12 lapses=0 created=2026-10-14 last=2026-11-20 next=2026-12-01 history=2026-11-11:g, 2026-11-13:h, 2026-11-15:g, 2026-11-20:g -->
+<!-- deck: i_modele_memoire_cours__33_le_modele_interactif_de_burton_bruce.md -->
+
+::: {.callout-note}
+À partir de maintenant, j'ai pris des notes un peu n'importe comment. Cette
+partie est donc en partie construite sur des résumés de cours des années
+précédentes, parfois résumées par IA :(
+:::
 
 ### 2.1. Une architecture en trois niveaux
 
@@ -1063,56 +1073,7 @@ prosopagnosique, les allers-retours URV--NIS sont lésés. Le patient n'est donc
 pas totalement pathologique sur les noms, mais « seulement » très mauvais.
 
 ## 8. Effet de surface dans l'amorçage par répétition : un problème en suspens
-
-### 8.1. Le renforcement synaptique
-
-Les modèles précédents expliquaient l'amorçage par répétition par une baisse
-d'activation des URV, où se faisait la décision de familiarité. Maintenant, la
-décision se fait au niveau des NIS. Or l'amorçage par répétition est
-**intramodal et les NIS ne séparent pas les modalités**.
-
-Les auteurs considèrent donc qu'on **renforce les synapses** entre deux unités
-quand on présente une stimulation : l'activation passe plus facilement.
-L'amorçage par répétition est expliqué par le renforcement de la connexion
-UR--NIS.
-
-Pratiquement, les prédictions sont exactement les mêmes que celles de la baisse
-de seuil dans Bruce & Young. On peut donc rester sur une réflexion de baisse de
-seuil, plus simple.
-
-### 8.2. Le problème de l'intramodalité
-
-Si on pousse le modèle IAC, les allers-retours d'activation devraient renforcer
-de nombreuses synapses. La présentation du nom après un visage devrait donc
-faciliter la dénomination : le modèle prédit un amorçage par répétition
-**intermodal**, alors que les résultats montrent un effet **intramodal**.
-
-Dans ce cours, on reste donc sur **Bruce & Young** pour expliquer l'amorçage par
-répétition : baisse à long terme du seuil d'activation de l'UR, qui est propre à
-une modalité, donc effet intramodal.
-
-Une expérience classique (Warren & Morton, 1982) le montre : le seuil
-d'identification d'images baisse après un amorçage par la même image (35,7 ms),
-mais pas après un amorçage par le nom (43,6 ms, proche du non-amorcé à 43,8 ms).
-
-### 8.3. Ellis, Young, Flude & Hay (1987)
-
-Dans le cadre de Bruce & Young, on peut conclure, à partir des résultats de
-cette étude, qu'il existe des **unités des visages**. L'étude montre que
-l'amorçage par un visage est plus efficace que l'amorçage par un nom ou par un
-corps, ce qui soutient l'existence d'unités spécifiques aux visages.
-
-Dans l'expérience 1, la latence d'estimation de familiarité est de 774 ms après
-un amorçage par le visage, 850 ms après un nom écrit, 845 ms sans amorçage. Dans
-l'expérience 2, elle est de 788 ms après un visage, 897 ms après un corps, 909
-ms sans amorçage.
-
-### 8.4. Bruce & Valentine (1985)
-
-Tâche : estimer la familiarité d'un visage (oui/non). VI : correspondance de
-forme de surface entre l'amorçage et le test (même image, image similaire mais
-un peu différente, nom, pas d'amorce). VD : latence pour estimer la familiarité
-du visage en phase test.
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-10-15 last=2026-11-18 next=2026-12-02 history=2026-11-14:g, 2026-11-16:g, 2026-11-18:g -->
 
 Si l'amorçage passait par la même unité de visage, même image et image similaire
 devraient donner le même effet. Les résultats montrent une différence de latence
@@ -1276,3 +1237,4 @@ impossibles. Mais ils n'obtiennent pas d'effet d'amorçage.
 Donc les unités de reconnaissances ont étées très importantes, utiles, ont été
 beaucoup de bases, et montrent que l'évaluation expérimentale de la réalité est
 pas facile facile.
+<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-11-24 next=2026-11-25 -->

@@ -11,6 +11,7 @@ Partie de l'examen où on regarde et explique les données d'une expérience, pu
 synthèse où on rédige quelque chose sur un thème. Exemples sur moodle.
 
 ## Introduction
+<!-- srs: stage=4 ease=2.65 interval=53 lapses=0 created=2026-10-16 last=2026-11-19 next=2027-01-11 history=2026-10-21:g, 2026-10-27:g, 2026-10-30:e, 2026-11-19:g -->
 
 ### i. La mémoire épisodique : définitions
 
@@ -185,6 +186,7 @@ encodage et test favorise les performances.
 --------------------------------------------------------------------------------
 
 ## 1. La familiarité
+<!-- srs: stage=4 ease=2.65 interval=42 lapses=0 created=2026-10-23 last=2026-11-28 next=2027-01-09 history=2026-10-26:e, 2026-10-30:g, 2026-11-10:g, 2026-11-28:g -->
 
 ::: {.callout-note}
 Courbes ROC seront probablement à l'examen
@@ -398,6 +400,7 @@ awareness that this feeling of recognition is inappropriate".
 <!-- source: 3_familiarite_suite.md -->
 
 ## 2. La récollection
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-10 last=2026-11-30 next=2026-12-14 history=2026-11-28:g, 2026-11-29:g, 2026-11-30:g -->
 
 ### 2.1. Contexte théorique
 
@@ -636,6 +639,7 @@ l'hippocampe.
 --------------------------------------------------------------------------------
 
 ## 3. La mémoire autobiographique
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-20 last=2026-11-28 next=2026-12-13 history=2026-11-21:g, 2026-11-22:g, 2026-11-28:g -->
 
 ### 3.1. L'empan de vie et le pic de réminiscence
 
@@ -776,6 +780,7 @@ de tout perdre.
 --------------------------------------------------------------------------------
 
 ## 4. La métamémoire
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-23 last=2026-11-29 next=2026-12-06 history=2026-11-28:g, 2026-11-29:g -->
 
 ### 4.1. Définitions
 

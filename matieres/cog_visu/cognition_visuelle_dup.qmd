@@ -6,6 +6,7 @@ toc-depth: 4
 # Partie II - E. Dupierrix
 
 ## Introduction
+<!-- srs: stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-12 last=2026-11-18 next=2026-12-04 history=2026-11-13:e, 2026-11-16:g, 2026-11-18:g -->
 
 Il y a l'expérience phénoménologique consciente immédiate en 3D, riche,
 détaillée, unifiée, continue. Il y a plusieurs processsus qui produisent cette
@@ -202,6 +203,7 @@ Donc, pour faire la **conversion avec l'acuité de Snellen** :
 ![](/assets/conversion_snellen.png)
 
 #### 2. Les atteints visuelles périphériques et syndrome de Charles Bonnet
+<!-- srs: stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-17 last=2026-11-27 next=2026-12-13 history=2026-11-18:e, 2026-11-21:g, 2026-11-27:g -->
 
 Ces pathologies ont un impact sur le signal visuel envoyé au cerveau, et on veut
 savoir comment le cortex va s'y adapter et comment le cerveau va changer. (but
@@ -275,6 +277,7 @@ orientation, fréquence spatiale, mouvement, disparités. On a donc un codage
 d'une multitude de cartes rétinotopiques.
 
 #### 4. Atteintes des radiations optiques ou du cortex primaire
+<!-- srs: stage=1 ease=2.50 interval=1 lapses=0 created=2026-11-23 last=2026-11-27 next=2026-11-28 history=2026-11-27:g -->
 
 ##### Hémianopsie & Blindsight
 
@@ -534,7 +537,8 @@ association LGN/cortex extrastriés que chez patients sains.
 FIN DU COURS REPRIS CORRECTEMENT
 :::
 
-##### Perception des formes, des objets et des scènes
+## Chapitre 2 - Perception des formes, des objets et des scènes
+<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-11-24 next=2026-11-25 -->
 
 ##### A. Caractéristiques de la perception visuelle
 
@@ -615,6 +619,7 @@ passer par la voie ventrale.
 Maintenant, on va voir des limites des arguments présentés précédemment.
 
 ##### Arguments expérimentaux chez le sujet sain
+<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-01 next=2026-12-02 -->
 
 On va regarder, au lieu de l'effet d'une lésion, d'une condition expérimentale.
 

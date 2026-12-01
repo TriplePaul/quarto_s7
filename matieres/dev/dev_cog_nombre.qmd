@@ -10,6 +10,7 @@ Estimation de l'intégrité de la prise de note : `8/10`
 :::
 
 ## 1. Histoire du nombre
+<!-- srs: stage=4 ease=2.50 interval=28 lapses=0 created=2026-10-20 last=2026-11-21 next=2026-12-19 history=2026-10-22:g, 2026-10-26:e, 2026-11-10:h, 2026-11-21:g -->
 
 Chiffres : unités qui nous permettent d'écrire les nombres. Ils ont une histoire
 chaotique et mondiale. Les nombres n'ont longtemps pas existé. Les 3 premiers
@@ -341,6 +342,7 @@ logique. On peut donc conclure que faire des travaux juste centrés sur la
 logique ne sont pas si pertinentes que ça.
 
 ## 5. Nombres et langage
+<!-- srs: stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-14 last=2026-11-20 next=2026-12-06 history=2026-11-14:e, 2026-11-17:g, 2026-11-20:g -->
 
 Le nombre est un apprentissage qui se fait dans une culture donnée. Les nombres
 vont donc être rencontrés par l'enfant dans différents contextes :
@@ -465,6 +467,7 @@ du tout à l'école et ceux qui n'y vont pas (chez des enfants d'amazonie). Chez
 les premiers, la précision de l'approximate number sense.
 
 ## 7. Nombre, quantité et espace
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-14 last=2026-11-20 next=2026-12-04 history=2026-11-15:g, 2026-11-16:g, 2026-11-20:g -->
 
 ### 7.1. Effets Stroop
 
@@ -578,6 +581,7 @@ Qu'est-ce qui fait qu'un enfant choisit une stratégie plutôt qu'une autre ?
   anxiété
 
 ### 9.2. Compter sur les doigts
+<!-- srs: stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-18 last=2026-11-25 next=2026-12-11 history=2026-11-19:e, 2026-11-22:g, 2026-11-25:g -->
 
 Compter sur les doigts serait très adapté, car ça fait une bonne stratégie qui
 est tout le temps accessible. Il faut tout de même passer d'une stratégie
@@ -653,6 +657,7 @@ Résultats : dans l'écriture du nombre, QD est le meilleur prédicteur, mais po
 la quantité, score neuropsy.
 
 ## 11. Le nombre chez le bébé
+<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-01 next=2026-12-02 -->
 
 ### 11.1. Méthodes d'études comportementales chez l'enfant
 

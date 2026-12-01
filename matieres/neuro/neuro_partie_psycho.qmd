@@ -16,6 +16,7 @@ cliniques. On attend une maîtrise des termes de neuorpsycho et notre capacité 
 pousser et réfléchir. Peu d'attentes sur les tests.
 
 ## 1. Généralités
+<!-- srs: stage=4 ease=2.80 interval=87 lapses=0 created=2026-10-08 last=2026-12-01 next=2027-02-26 history=2026-10-20:g, 2026-10-26:e, 2026-10-28:e, 2026-12-01:g -->
 
 La neuropsychologie s'inspire beaucoup de psychologie cognitive et la
 neurologie. On ne va pas étudier le fonctionnement normal ou la pathologie, mais
@@ -98,7 +99,7 @@ FIX: diapo cécité corticale
 - [[iv_aphasies]]
 
 La spécialisation hémisphérique veut dire que certaines fonctions sont traitées
-préférentiellement par un hémisphère.
+<!-- srs: stage=5 ease=2.05 interval=8 lapses=0 created=2026-10-15 last=2026-11-17 next=2026-11-25 history=2026-10-21:g, 2026-10-27:h, 2026-10-30:h, 2026-11-10:g, 2026-11-17:h -->
 
 ### 1. Les aphasies
 
@@ -384,8 +385,7 @@ manipulation)
 <!-- source: 07_heminegligence.md -->
 
 - [[i_hemianopsie]]
-
-# CM7 Neuropsy
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-12 last=2026-11-27 next=2026-12-12 history=2026-11-13:g, 2026-11-18:g, 2026-11-27:g -->
 
 ## Troubles conséctutifs à la lésion de l'HD
 
@@ -499,11 +499,7 @@ Attentes pour l'examen :
 <!-- source: 08_deficits_hd.md -->
 
 # CM8 Neurpsy de l'adulte
-
-- [[i_deficits_hd]]
-- [[ii_deficits_hd]]
-
-### 2. Les troubles visuo-spatiaux
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-20 last=2026-11-27 next=2026-12-12 history=2026-11-21:g, 2026-11-22:g, 2026-11-27:g -->
 
 FIX: rattraper 15 minutes
 

@@ -211,6 +211,7 @@ images en 2 dimensions.
 <!-- source: 2_approche_neuro_freq.md -->
 
 ## CM2 Cognition Visuelle
+<!-- srs: stage=4 ease=2.65 interval=49 lapses=0 created=2026-09-15 last=2026-11-10 next=2026-12-28 history=2026-09-16:g, 2026-09-21:g, 2026-10-05:g, 2026-11-10:e -->
 
 - [[i_approche_neuro_freq]]
 - [[ii_approche_neuro_freq]]
@@ -379,6 +380,7 @@ blobs. Attention aux panneaux d'incendie. Le vélo, c'est très bien quand on es
 en ville.
 
 ## Chapitre 2
+<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-22 last=2026-11-14 next=2026-12-21 history=2026-09-24:g, 2026-09-28:g, 2026-10-12:g, 2026-11-14:g -->
 
 Vision est un quart du cortex.
 
