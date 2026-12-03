@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>dev_cog_nombre – S7</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../matieres/memoire/modele_memoire_cours.html" rel="next">
+<link href="../../matieres/dev/dev_cog.html" rel="prev">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-e6cc59758714b2aa815bfda697c58e79.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-68ffe45e66e65aaa3f585b3b079f1ead.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-e6cc59758714b2aa815bfda697c58e79.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+  #scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0;
+    background: #007BFF;   /* change to your colour */
+    z-index: 9999;
+  }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const bar = document.createElement("div");
+    bar.id = "scroll-progress";
+    document.body.prepend(bar);
+
+    const update = () => {
+      const el = document.documentElement;
+      const max = el.scrollHeight - el.clientHeight;
+      bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + "%";
+    };
+
+    document.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  });
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-sidebar floating nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">S7</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../../cours.html" aria-current="page"> 
+<span class="menu-text">Cours</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../annales.html"> 
+<span class="menu-text">Annales</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../matieres/dev/dev_cog.html">EC09 Développement Cognitif</a></li><li class="breadcrumb-item"><a href="../../matieres/dev/dev_cog_nombre.html">Partie II - Développement du Nombre</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Section">
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../cours.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Cours</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">EC07 Neurologie de l’adulte</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/neuro/neuro_partie_neuro.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Partie I - Neurologie</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/neuro/neuro_partie_psycho.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Partie II - Neuropsychologie</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">EC08 Cognition Visuelle</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/cog_visu/cognition_visuelle_mermillod.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Partie I - M. Mermillod</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/cog_visu/cognition_visuelle_dup.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Partie II - E. Dupierrix</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">EC09 Développement Cognitif</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/dev/dev_cog.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Partie I - Imitation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/dev/dev_cog_nombre.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Partie II - Développement du Nombre</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">EC10 Modèles de la Mémoire</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/memoire/modele_memoire_cours.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Partie I - Mémoire Sémantique</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/memoire/modele_memoire_moulin.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Partie II - Mémoire Épisodique</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active" data-toc-expanded="2">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#partie-ii---développement-du-nombre" id="toc-partie-ii---développement-du-nombre" class="nav-link active" data-scroll-target="#partie-ii---développement-du-nombre">Partie II - Développement du Nombre</a>
+  <ul class="collapse">
+  <li><a href="#histoire-du-nombre" id="toc-histoire-du-nombre" class="nav-link" data-scroll-target="#histoire-du-nombre">1. Histoire du nombre</a></li>
+  <li><a href="#approche-structuraliste-du-nombre-piaget" id="toc-approche-structuraliste-du-nombre-piaget" class="nav-link" data-scroll-target="#approche-structuraliste-du-nombre-piaget">2. Approche structuraliste du nombre (Piaget)</a>
+  <ul class="collapse">
+  <li><a href="#le-nombre-ordinal" id="toc-le-nombre-ordinal" class="nav-link" data-scroll-target="#le-nombre-ordinal">2.1. Le nombre ordinal</a></li>
+  <li><a href="#le-nombre-cardinal" id="toc-le-nombre-cardinal" class="nav-link" data-scroll-target="#le-nombre-cardinal">2.2. Le nombre cardinal</a></li>
+  </ul></li>
+  <li><a href="#approche-fonctionnaliste" id="toc-approche-fonctionnaliste" class="nav-link" data-scroll-target="#approche-fonctionnaliste">3. Approche fonctionnaliste</a>
+  <ul class="collapse">
+  <li><a href="#analyse-de-lactivité-de-dénombrement" id="toc-analyse-de-lactivité-de-dénombrement" class="nav-link" data-scroll-target="#analyse-de-lactivité-de-dénombrement">3.1. Analyse de l’activité de dénombrement</a></li>
+  <li><a href="#les-principes-du-comptage" id="toc-les-principes-du-comptage" class="nav-link" data-scroll-target="#les-principes-du-comptage">3.2. Les principes du comptage</a></li>
+  </ul></li>
+  <li><a href="#que-faut-il-privilégier-dans-les-apprentissages-activités-logico-mathématiques-ou-activités-numériques" id="toc-que-faut-il-privilégier-dans-les-apprentissages-activités-logico-mathématiques-ou-activités-numériques" class="nav-link" data-scroll-target="#que-faut-il-privilégier-dans-les-apprentissages-activités-logico-mathématiques-ou-activités-numériques">4. Que faut-il privilégier dans les apprentissages (activités logico-mathématiques ou activités numériques) ?</a></li>
+  <li><a href="#nombres-et-langage" id="toc-nombres-et-langage" class="nav-link" data-scroll-target="#nombres-et-langage">5. Nombres et langage</a></li>
+  <li><a href="#procédures-de-quantification" id="toc-procédures-de-quantification" class="nav-link" data-scroll-target="#procédures-de-quantification">6. Procédures de quantification</a>
+  <ul class="collapse">
+  <li><a href="#dénombrement-et-subitizing" id="toc-dénombrement-et-subitizing" class="nav-link" data-scroll-target="#dénombrement-et-subitizing">6.1. Dénombrement et subitizing</a></li>
+  <li><a href="#lestimation-système-du-nombre-approximatif-sna" id="toc-lestimation-système-du-nombre-approximatif-sna" class="nav-link" data-scroll-target="#lestimation-système-du-nombre-approximatif-sna">6.2. L’estimation : système du nombre approximatif (SNA)</a></li>
+  </ul></li>
+  <li><a href="#nombre-quantité-et-espace" id="toc-nombre-quantité-et-espace" class="nav-link" data-scroll-target="#nombre-quantité-et-espace">7. Nombre, quantité et espace</a>
+  <ul class="collapse">
+  <li><a href="#effets-stroop" id="toc-effets-stroop" class="nav-link" data-scroll-target="#effets-stroop">7.1. Effets Stroop</a></li>
+  <li><a href="#ligne-numérique-mentale" id="toc-ligne-numérique-mentale" class="nav-link" data-scroll-target="#ligne-numérique-mentale">7.2. Ligne numérique mentale</a></li>
+  </ul></li>
+  <li><a href="#modèles-développementaux" id="toc-modèles-développementaux" class="nav-link" data-scroll-target="#modèles-développementaux">8. Modèles développementaux</a></li>
+  <li><a href="#calcul" id="toc-calcul" class="nav-link" data-scroll-target="#calcul">9. Calcul</a>
+  <ul class="collapse">
+  <li><a href="#stratégies" id="toc-stratégies" class="nav-link" data-scroll-target="#stratégies">9.1. Stratégies</a></li>
+  <li><a href="#compter-sur-les-doigts" id="toc-compter-sur-les-doigts" class="nav-link" data-scroll-target="#compter-sur-les-doigts">9.2. Compter sur les doigts</a></li>
+  <li><a href="#les-multiplications" id="toc-les-multiplications" class="nav-link" data-scroll-target="#les-multiplications">9.3. Les multiplications</a></li>
+  </ul></li>
+  <li><a href="#approche-neuropsychologique" id="toc-approche-neuropsychologique" class="nav-link" data-scroll-target="#approche-neuropsychologique">10. Approche neuropsychologique</a>
+  <ul class="collapse">
+  <li><a href="#modèle-du-triple-code" id="toc-modèle-du-triple-code" class="nav-link" data-scroll-target="#modèle-du-triple-code">Modèle du triple code</a></li>
+  </ul></li>
+  <li><a href="#le-nombre-chez-le-bébé" id="toc-le-nombre-chez-le-bébé" class="nav-link" data-scroll-target="#le-nombre-chez-le-bébé">11. Le nombre chez le bébé</a>
+  <ul class="collapse">
+  <li><a href="#méthodes-détudes-comportementales-chez-lenfant" id="toc-méthodes-détudes-comportementales-chez-lenfant" class="nav-link" data-scroll-target="#méthodes-détudes-comportementales-chez-lenfant">11.1. Méthodes d’études comportementales chez l’enfant</a></li>
+  <li><a href="#discrimination-des-ensembles-discrets" id="toc-discrimination-des-ensembles-discrets" class="nav-link" data-scroll-target="#discrimination-des-ensembles-discrets">11.2. Discrimination des ensembles discrets</a></li>
+  <li><a href="#calculs-arithmétiques-précis" id="toc-calculs-arithmétiques-précis" class="nav-link" data-scroll-target="#calculs-arithmétiques-précis">11.3. Calculs arithmétiques précis</a></li>
+  </ul></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../matieres/dev/dev_cog.html">EC09 Développement Cognitif</a></li><li class="breadcrumb-item"><a href="../../matieres/dev/dev_cog_nombre.html">Partie II - Développement du Nombre</a></li></ol></nav></header>
+
+
+
+
+
+<!-- sourc : 4_dev_cog.md -->
+<section id="partie-ii---développement-du-nombre" class="level1">
+<h1>Partie II - Développement du Nombre</h1>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Estimation de l’intégrité de la prise de note : <code>8/10</code></p>
+</div>
+</div>
+<section id="histoire-du-nombre" class="level2">
+<h2 class="anchored" data-anchor-id="histoire-du-nombre">1. Histoire du nombre</h2>
+<!-- srs: stage=4 ease=2.50 interval=28 lapses=0 created=2026-10-20 last=2026-11-21 next=2026-12-19 history=2026-10-22:g, 2026-10-26:e, 2026-11-10:h, 2026-11-21:g -->
+<p>Chiffres : unités qui nous permettent d’écrire les nombres. Ils ont une histoire chaotique et mondiale. Les nombres n’ont longtemps pas existé. Les 3 premiers nombres ont un statut particulier et, pour les deux premiers, sont toujours nommés dans les cultures. En revanche, 3 veut souvent dire “plus que 2”. C’est un peu la limite de notre perception pour voir un en coup d’œil, au-delà duquel il faut faire un traiement séquentiel. En français, trois vient de très qui vient de trans (au-delà). En latin aussi, en anglais aussi, arabe.</p>
+<p><strong>Premier niveau : quantification agie</strong> : correspondance terme-à-terme, quand on fait correspondre à chaque élément d’une collection les éléments d’une autre collection. On utilise des moyens concrets en égalisant des collections de choses. Entailles dans la roche pour compter le bétail en Mésopotamie. On peut aussi compter avec le corps humain pour cette correspondance terme-à-terme. Ils vont nommer leurs parties du corps et les utiliser à la place de chiffres.</p>
+<p><strong>Deuxieme niveau : représentation concrète des nombres élevés.</strong> On va remplacer les cailloux par des bâtonnets, qui donne le niveau de représentations concrètes des nombres élevés (premiers par vers la symbolisation, apparition de la base). On va commencer à remplacer des grosses quantités de petits cailloux par des gros cailloux. Base 10 vient des doigts de la main. Base 60 en mésopotamie viendrait du croisement de deux populations utilisant la base 5 et l’autre 12 (provenant des articulations de la main) et on multiplie le tout. 12000 ans avant JC, on remplace cailloux par bâtons d’argile (calculies).</p>
+<p><strong>3e niveau : graphisme remplace les calculies.</strong> Civilisation de Sumer, où les comptables écrivent sur des tablettes d’argiles, où on représente des quantités par des signes.</p>
+<p><strong>4e niveau : quand on bascule des symboles (lien entre signifié et signifiant) vers les signes (pas de lien entre signifié et signifiant)</strong>. Les civilisations ont souvent des symboles jusqu’au 3. On développe alors des signes pour les quantités, ce qui nous renvoie à ce qu’on disait au début du cours sur les limites de la perception.</p>
+<p><strong>5 niveau : on a un signe pour chaque chiffre, le principe de position, et le 0</strong> qui apprait en 500 avanat jésus-christ au nord de l’Inde. Le principe de position est qu’on met les unités à droite, puis dizaines à gauche, et centaines encore à gauche etc. Les arabes vont après diffuser ces chiffres dans le reste du monde.</p>
+</section>
+<section id="approche-structuraliste-du-nombre-piaget" class="level2">
+<h2 class="anchored" data-anchor-id="approche-structuraliste-du-nombre-piaget">2. Approche structuraliste du nombre (Piaget)</h2>
+<p>Approche structuraliste : l’enfant doit construire ses structures cognitives, qui suivent toujours des mêmes règles.</p>
+<p>On a deux types de nombres : le <strong>nombre ordinal</strong> repose sur sériation et de relations asymétriques entre les quantités. Le <strong>nombre cardinal</strong> est la quantité, le nombre d’éléments dans un ensemble. Repose sur la notion d’inclusion de classes. Dans 7, il y a toutes les quantités jusqu’à 7 qui sont incluses.</p>
+<p>Piaget part de ces deux aspects du nombre, et regardent comment ils se construisent chez l’enfant. On aurait deux systèmes logiques propres à chacun. La logique du nombre sera acquise quand l’enfant maîtrise les deux. Celles-ci se construisent simultanément. Il met au point des épreuves sur la logique de l’enfant dans ces fonctions. Pour étudier la logique du nombre ordinal il étudie la sériation, et cardinal l’inclusion des classes. Il va aussi étudier le développement de la conservation du nombre. Le nombre d’éléments d’un ensemble est identique quelque soit la disposition spatiale des objets qui le compose.</p>
+<section id="le-nombre-ordinal" class="level3">
+<h3 class="anchored" data-anchor-id="le-nombre-ordinal">2.1. Le nombre ordinal</h3>
+<p><strong>Épreuve des jetons</strong> : on présente une ligne de jetons à l’enfant, on demande “est-ce qu’il y a la même chose de jetons dans les deux lignes ?”</p>
+<ul>
+<li>Intuition simple : 4-5 ans</li>
+<li>5-6 ans : intution articulée par correspondance terme-à-terme, mais si on écarte ou ressere les jetons et qu’on pose la question ils pensent qu’ils y en a plus</li>
+<li>Réussite opératoire : 7 ans, arguments d’identité (« c’est les mêmes, on n’a rien enlevé ni ajouté »), de réversibilité (« on peut remettre les jetons comme avant »), de compensation (« la ligne est plus longue mais les jetons sont plus espacés »)</li>
+</ul>
+<p><strong>Épreuve de sériation</strong> : ranger des baguettes de la plus petite à la plus grande. 3 niveaux de réussite :</p>
+<ul>
+<li>Intuition simple (avant 5 ans) : font des groupes de deux, avec une petite, une grande, mais n’utilise pas toute la série; ou rangent le haut des baguettes dans un ordre croissant sans prendre en compte leur taille réel (erreur perceptive)</li>
+<li>Intuition articulée (5 ans) : les enfants font la série par tâtonnement par essai/erreur</li>
+<li>Réussite opératoire (6 ans et plus) : utilisent des méthodes systématiques :
+<ul>
+<li>Algorithme extremum : met les plus extrêmes en premier</li>
+<li>Insertion : compare les baguettes en paires</li>
+</ul></li>
+</ul>
+<p>Ça lui permet de comprendre le <strong>principe de transitivité</strong> : si A &lt; B et B &lt; C alors A &lt; C.</p>
+</section>
+<section id="le-nombre-cardinal" class="level3">
+<h3 class="anchored" data-anchor-id="le-nombre-cardinal">2.2. Le nombre cardinal</h3>
+<p>Épreuve de <strong>classification et de quantification de l’inclusion des classes</strong>. On prend une classe (fleurs) avec deux types de fleurs (rose et marguerite). On vérifie qu’il sait bien que les deux sont des fleurs. On va mettre plus de marguerites que de roses. On lui demande de comparer le nombre de marguerites aux nombres de fleurs.</p>
+<p>Pour construire les classes logiques, l’enfant doit comprendre la relation entre compréhension et extension : les critères d’une classe et les objets qu’elle contient. Ces deux aspects varient en sens inverse : plus on ajoute de critères, plus la classe est restreinte (« fleur » a une extension large, « rose » une extension étroite).</p>
+<ul>
+<li><strong>Compréhension</strong> : ensemble des propriétés (ressemblances et différences) qui définissent la classe, c’est-à-dire les critères auxquels on reconnaît qu’un élément en fait partie.</li>
+<li><strong>Extension</strong> : ensemble des éléments qui satisfont ces critères, autrement dit la classe elle-même, dans sa portée.</li>
+</ul>
+<p>Chez l’enfant de moins de 8 ans, il répond qu’il y a plus de marguerites car il n’y a que 2 roses. Au lieu de comparer A à B (marguerites aux fleurs), il compare A à A’ (marguerites aux roses). Réussir cette épreuve veut dire qu’il peut réussir 2 opérations :</p>
+<ul>
+<li><strong>Réunion</strong> : A et A’ font partie de B (B = A + A’)</li>
+<li><strong>Dissociation</strong> : B - A’ = A</li>
+</ul>
+<p>Donc pour Piaget, qui s’intéresse à la logique, il y a 3 opérations nécessaires à la logique du monde. Décomposer les nombres est très important pour le calcul, il faut que l’enfant réussisse ces épreuves.</p>
+<!-- sourc : 6_nombres.md -->
+</section>
+</section>
+<section id="approche-fonctionnaliste" class="level2">
+<h2 class="anchored" data-anchor-id="approche-fonctionnaliste">3. Approche fonctionnaliste</h2>
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-30 last=2026-12-01 next=2026-12-07 history=2026-11-30:g,2026-12-01:g -->
+<!-- deck: i_dev_cog_nombre__3_approche_fonctionnaliste.md -->
+<section id="analyse-de-lactivité-de-dénombrement" class="level3">
+<h3 class="anchored" data-anchor-id="analyse-de-lactivité-de-dénombrement">3.1. Analyse de l’activité de dénombrement</h3>
+<p>Cette approche s’intéresse à la fonction des comportements de nombre.</p>
+<p><strong>Dénombrement</strong> : mise en correspondance terme à terme des éléments d’une collection avec les éléments de la suite conventionnelle des noms des nombres (correspondance terme à terme). Deux théories expliquent son développement.</p>
+<p>La première est la <strong>théorie innéiste de Gelman</strong> : théorie des principes en premier (83). Si les animaux sont capables de traiter les nombres, alors ça doit aussi exister chez l’homme. Chomsky (linguiste) dit qu’il y a un programme langage inné, grammaire universelle. Si ça existe pour les animaux, ça peut exister chez les enfants.</p>
+<p>On fait une expérience pour observer comment ça se passe chez les petits enfants (compétence basique de compter les petits objets) :</p>
+<ul>
+<li>Effet de la taille des collections (plus ils sont grands, plus taux d’erreur est grand)</li>
+<li>Effet de la manipulation (meilleure performance quand peuvent toucher les objets)</li>
+</ul>
+<p><img src="../../assets/2026-11-24-21-07-08.png" class="img-fluid" style="width:50.0%"></p>
+<p><strong>Conclusion</strong> : le dénombrement met en jeu d’<strong>autres activités que la simple énumération des nombres</strong> (pointage, contrôle visuel). De plus, la possibilité de garder la trace du déjà compté par rapport à ce qui reste à compter dépend d’éléments <strong>facilitateurs ou inhibiteurs</strong> : taille des collections, agencement spatial (si en ligne ça va mais si dispersé faut avoir une bonne stratégie pour pas compter 2x le même objet), accessibilité des éléments (si on peut les déplacer), stratégies dont dispose l’enfant…</p>
+<p>Il faut aussi faire la différence entre compétence et performance :</p>
+<ul>
+<li><strong>Compétence</strong> : potentialité qu’on a, ce qu’on est capable de faire de manière générale.</li>
+<li><strong>Performance</strong> : résultat à un moment donné, dans une tâche donnée (c’est ce qu’on mesure)</li>
+</ul>
+<p>Donc on peut avoir la compétence sans avoir la performance. Mais quand on est psychologue, il faut s’approcher au plus près de la compétence et pas que mesurer la performance (difficile). Retour à Gelman : ils approchent au plus près de la compétence, mettent dans des conditions optimales pour montrer que la compétence existe.</p>
+<p><strong>Expérience 2</strong> : une poupée compte à la place de l’enfant et il doit juste dire si le comptage est correct ou non.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/2026-11-24-21-06-26.png" class="img-fluid figure-img"></p>
+<figcaption>Pseudo correct : juste, mais c’est pas le comptage habituel (compte de droite à G par ex) = réussit plutôt bien : détecte tous les correct et une bonne partie des pseudo correct et incorrect.</figcaption>
+</figure>
+</div>
+<!-- WARN: attends donc c'est vraiment ça la conclusion ? -->
+<p>Conclusion : l’<strong>activité de dénombrement est susceptible d’être analysée et dissociée en composantes plus élémentaires</strong> (voir les 5 principes). Ces composantes concernent au moins&nbsp;:</p>
+<ul>
+<li>Le <strong>repérage spatial ou temporel du déjà compté</strong> par rapport à ce qui est encore à compter. Enfant avec difficultés visuo-spatiales en échec, même s’ils maîtrisent le dénombrement.</li>
+<li>L’<strong>énumération à bon escient de la série numérique</strong> (faut connaître la chaîne numérique verbale sans faire d’erreurs (1,2,3,4,5 etc et pas 1,2,6,4,8)</li>
+<li>La <strong>coordination de ces deux activités</strong> pour éviter le double comptage ou l’oubli (a et b)</li>
+</ul>
+<p>Toute aggravation des contraintes situationnelles liées à l’exécution de l’une ou l’autre de ces composantes entraîne chute de perf. À l’inverse, moins de contraintes révèle des compétences plus précoces. Ici, Gelman allège beaoup ses taches pour voir les compétences, Piaget faisait l’invers : il piège pour voir si la logique suit. Attention, dans une tâche, l’échec peut être à cause de la tâche ou de la compétence qui manque chez l’enfant.</p>
+</section>
+<section id="les-principes-du-comptage" class="level3">
+<h3 class="anchored" data-anchor-id="les-principes-du-comptage">3.2. Les principes du comptage</h3>
+<p>Les 5 principes fondamentaux de comptage (Gelman, 78) :</p>
+<ul>
+<li>Principe d’<strong>ordre stable de la chaîne verbal</strong> : les mots nombres doivent être engendrés dans le même ordre à chaque comptage</li>
+<li>Principe de <strong>stricte correspondance terme à terme entre objets comptés et les noms de nombre</strong> : chaque élément de collection doit être désigné par un mot-nombre et un seul</li>
+<li>Principe de <strong>cardinalité</strong> : le mot nombre qui désigne le dernier élément compté d’une collection représente le nombre total d’éléments.</li>
+<li>Principe d’<strong>abstraction</strong> : seules sont abstraites des éléments comptés, leurs caractéristiques d’entités distinctes. L’hétérogénéité des collections n’a aucune incidence sur le dénombrement. Quand on compte, on s’en fout de ce que c’est comme objet. compter jouet ou voiture c pareil si on doit compter des jouets</li>
+<li>Principe de <strong>non-pertinence de l’ordre des objets</strong> : l’ordre dans lequel les éléments d’une collection sont énumérés n’affecte pas le résultat du comptage, à condition que le principe de correspondance terme à terme soit respecté.</li>
+</ul>
+<p><img src="../../assets/comptage_gelman.png" class="img-fluid" style="width:80.0%"></p>
+<p>C’est une <strong>approche innéiste</strong>, car on pense que les enfants auraient très tôt la maîtrise de ces principes. Inné ne veut pas dire que la performance existe déjà à la naissance, mais plutôt que c’est programmé dans le développement et que ça va se découvrir seul. La compétence se dévoile en fonction de l’environnement (maturation, tâche).</p>
+<p>Résultat d’expérience sur cette théorie : les enfants maîtrisent-ils précocement ces principes (Briars et Siegler, 84) ? 3 groupes d’âges (3,4,5). Tâche : poupée qui compte et enfant doivent dire si comptage de la poupée est ok ou faux.</p>
+<p><img src="../../assets/2026-11-24-21-41-02.png" class="img-fluid"></p>
+<p>Les principes testés :</p>
+<div class="columns">
+<div class="column" style="width:67%;">
+<ul>
+<li>Stricte correspondance terme à terme : double comptage, mot oublié, mot en trop, objet sauté : poupée ne respecte pas le principe</li>
+<li><strong>Pas</strong> principe d’ordre stable : car elle dit toujours 123 dans l’ordre</li>
+<li>Principe de non-pertinence de l’ordre des objets : direction inverse, débute par le milieu, objets non adjacents.</li>
+<li><strong>Pas</strong> principe de cardinalité car on ne demande pas à l’enfant combien à des jetons en tout à la fin</li>
+</ul>
+</div><div class="column" style="width:33%;">
+<p><img src="../../assets/gelman_test_1.png" class="img-fluid"></p>
+</div>
+</div>
+<p>Résultats chez des adultes : <code>100, 100, 100, 100, 0, 0, 0, 0, 0</code></p>
+<p>Résusltats chez les enfants, par principe testé :</p>
+<ul>
+<li>Principe de stricte correspondance terme à terme : les enfants font de plus en plus de rejet correct au fur et à mesure de leur développement (au-dessus de 90% dans toutes les conditions à cinq ans)</li>
+<li>Principe de non-pertinence de l’ordre des objets : les enfants font beauoup de rejets incorrects : plus de 50% et augmentent avec l’âge (sauf sur direction inversée).</li>
+</ul>
+<p>Donc selon cette étude, <strong>les principes sont loin d’être innés à trois ans</strong>. Mais gros effet de l’âge (du développement) sur correspondance terme à terme. Les enfants progressent sur le principe : performance meilleure à trois ans qu’à quatre ans.</p>
+<p><strong>C’est à cause de l’environnement et de l’école que les performances baissent</strong> : ils apprennent à compter avec les procédures que tout le monde utilise. Ils intègrent que faire un bon comptage, c’est d’aller de gauche à droite. Donc quand on fait autrement, ils rejettent le comptage. Les performances remonteront par ailleurs. Donc ce principe pas inné non plus, mais on constate influence de l’école et de l’apprentissage.</p>
+<p>Expérience : Grégoire et Van Nieuwenhoven (95), sur une population de 439 enfants de 5 ans et 103 enfants de 6 ans (entrée en CP à six ans).</p>
+<p><img src="../../assets/etude_non_inneste.png" class="img-fluid"></p>
+<p>Principes testés :</p>
+<div class="columns">
+<div class="column" style="width:67%;">
+<ul>
+<li>Principe d’ordre stable : tout le premier bloc de comptage (production) + le premier bloc de détection</li>
+<li>Principe de stricte correspondance terme à terme : production bouchons alignés + dispersés + les 2 détections d’en dessous</li>
+<li>Cardinalité : dernier mot nombre alignés et dispersés en production + séquence verbale correcte et incorrecte en détection</li>
+<li>Principe d’abstraction : production</li>
+<li>Indifférence de l’ordre : alignés et dispersés en production.</li>
+</ul>
+</div><div class="column" style="width:33%;">
+<p><img src="../../assets/comptage_gelman.png" class="img-fluid"></p>
+</div>
+</div>
+<p>Meilleur performance en détection qu’en production (plus facile de détecter les erreurs des autres personnes). Globalement, meilleurs performance à six ans qu’à cinq ans. Donc globalement, <strong>l’école marque des changements importants dans les perfs</strong>.</p>
+<p><strong>Théorie des principes après</strong> (ou des procédures d’abord) : les principes seraient progressivement abstraits d’une pratique répétée des procédures de dénombrement acquises par imitation.</p>
+<p>Ce qu’il faut retenir : Travaux de Gelman très influents et importants. Complémentarité sur Piaget, car pas la même logique. Mis l’accent sur distinction compétence et perf et décomposé la tâche de dénombrement en pleins de principes.</p>
+<p>Aujourd’hui en test de dyscalculie : épreuve de logique, épreuve avec les principes de Gelman.</p>
+</section>
+</section>
+<section id="que-faut-il-privilégier-dans-les-apprentissages-activités-logico-mathématiques-ou-activités-numériques" class="level2">
+<h2 class="anchored" data-anchor-id="que-faut-il-privilégier-dans-les-apprentissages-activités-logico-mathématiques-ou-activités-numériques">4. Que faut-il privilégier dans les apprentissages (activités logico-mathématiques ou activités numériques) ?</h2>
+<p>Expérience de Clements (84) : Enfant de quatre ans, début d’apprentissage du nombre. Entraînement sur différentes tâches (numérique ou logico-mathématiques) : 3 séances de 20 minutes par semaine pendant 8 semaines. Les 2 types de tâches :</p>
+<ul>
+<li><strong>Activités numériques</strong> : activités avec des stratégies de comptage, trouver et produire des numérosités (combien d’éléments dans un ensemble)</li>
+<li><strong>Activités logiques</strong> : activités à propos de la sériation et classification.</li>
+</ul>
+<p>En post test, on donne les mêmes activités qu’en pré-test. Groupe contrôle : activité de lecture pour éviter l’effet Hawthorne. Résultats :</p>
+<ul>
+<li>Groupes expérimentaux ont un gain plus important que les contrôles</li>
+<li>Gains en épreuve logique identiques pour les deux groupes expérimentaux</li>
+<li>Gains beaucoup plus important pour le groupe numérique sur les épreuves numériques. Mais aussi sur les épreuves de conservation</li>
+</ul>
+<p><strong>Transfert du nombre vers la logique plus probable que l’inverse.</strong> Sur l’épreuve de conservation le groupe numérique avance plus vite que le groupe logique. On peut donc conclure que faire des travaux juste centrés sur la logique ne sont pas si pertinentes que ça.</p>
+</section>
+<section id="nombres-et-langage" class="level2">
+<h2 class="anchored" data-anchor-id="nombres-et-langage">5. Nombres et langage</h2>
+<!-- srs: stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-14 last=2026-11-20 next=2026-12-06 history=2026-11-14:e, 2026-11-17:g, 2026-11-20:g -->
+<p>Le nombre est un apprentissage qui se fait dans une culture donnée. Les nombres vont donc être rencontrés par l’enfant dans différents contextes :</p>
+<ul>
+<li>Mathématiques :
+<ul>
+<li>Cardinal</li>
+<li>Ordinal</li>
+<li>Mesure (quantité donnée avec unité)</li>
+</ul></li>
+<li>Renvoyant aux outils culturels
+<ul>
+<li>Contexte de séquence</li>
+<li>Contexte de dénombrement (combien est-ce qu’on va être à table pour les couverts ?)</li>
+<li>Contexte de lecture : quand l’enfant apprend à reconnaître les chiffres écrits</li>
+<li>Contexte de situations quasi numériques (lignes de bus, téléphone, heure)</li>
+</ul></li>
+</ul>
+<p>Étapes du développement de la chaîne numérique verbales :</p>
+<ul>
+<li>Niveau 1 : <strong>niveau du chapelet</strong> (2-4 ans), on répète je crois mais ça veut pas dire qu’on sait compter</li>
+<li>Niveau 2 : <strong>chaîne insécable</strong> (4 ans), les mots sont bien individualisés, commencent à être associés à des objets, commencent à être capables de compte jusqu’à un nombre donné, avec fort taux de contrôle. Mais ils ne peuvent pas compter à partir d’un nombre donné, d’où le terme “insécable”</li>
+<li>Niveau 3 : <strong>chaîne sécable</strong> (4-6 ans), est capable de partir d’un nombre donné, ou entre 2 nombres. Développent de la flexibilité dans l’utilisation de la chaîne numérique verbale</li>
+<li>Niveau 4 : <strong>chaîne terminale</strong> (7 ans), peut compter n à partir de x dans n’importe quel sens. Commence à comprendre le rapport entre les nombres</li>
+</ul>
+<p><img src="../../assets/nombre_langage.png" class="img-fluid"></p>
+<p>Il faut garder en tête que les nombres oraux ont des nombres de phonèmes assez importants. Deux façons principales d’écrire les nombres : chiffres indo-arabes ou alphabétique. Le lexique en français contient 26 mots permettant de construire tous les nombres. Il contient les nombres de 0 à 16. En français, c’est le bordel, donc l’enfant fait des erreurs. <strong>Surtout, les règles ne sont pas les mêmes à l’oral qu’à l’écrit, d’où les problèmes de transcodage, par exemple écrire “1002” quand on demande “102”.</strong> En chinois la chaîne verbale est beaucoup plus logique, ce qui les avantage.</p>
+</section>
+<section id="procédures-de-quantification" class="level2">
+<h2 class="anchored" data-anchor-id="procédures-de-quantification">6. Procédures de quantification</h2>
+<section id="dénombrement-et-subitizing" class="level3">
+<h3 class="anchored" data-anchor-id="dénombrement-et-subitizing">6.1. Dénombrement et subitizing</h3>
+<ul>
+<li><strong>Dénombrement</strong> : c’est la correspondance terme à terme des éléments d’une collection avec les éléments de la suite conventionnelle des noms de nombres.</li>
+<li><strong>Subitizing</strong> : processus permettant de déterminer très rapidement et aec exactitude de la numérosité de petites collections d’éléments (3-4). Dans les collections plus grandes, il faut utiliser des capacités intentionnelles pour faire un dénombrement</li>
+</ul>
+<p>Mandler et Shebo constatent que plus les collections augmentent, plus on met du temps à répondre et on fait des erreurs, alors que de 1 à 3, c’est identique, ce qui impliquerait que les processus attentionnels ne sont pas recrutés, ce sont pas les mêmes processus.</p>
+<p><strong>Mais comment est-ce que les enfants acquièrent le sens cardinal des petits nombres ?</strong> Par le comptage ou le subitizing ? On fait 2 tâches sur enfants de 3 à 5 ans où on présente des collections de 1 à 6 points.</p>
+<ul>
+<li><p>Dans une première tâche, la <strong>présentation est simultanée,</strong> les collections sont présentées rapidement sur un écran d’ordinateurs. L’enfant doit dire combien il y a de points.</p></li>
+<li><p>La seconde, en <strong>présentation successive</strong>, les éléments sont présentés séquentiellement. L’enfant doit compter les points au fur et à mesure de leur présentation et ensuite indiquer combien il y en a.</p></li>
+</ul>
+<p>Pour chacune des présentations, on va utiliser des configurations familières (dés) ou non familières. Taille des collections : petites numérosités (de 1 à 3) et grandes numérosités (de 4 à 6).</p>
+<p>L’essentiel des résultats est que :</p>
+<ul>
+<li>Présentation simultanée &gt; présentation séquentielle pour petites collections. Le subitizing permettrait ici aux enfants de déterminer les nombres d’éléments dans les petits ensembles</li>
+<li>À 4 ans, problème de la cardinalité après le comptage</li>
+<li>À 5 ans, pas de différence entre les tâches</li>
+</ul>
+<p>Effet du type de configuration (familière vs non familière) indépendamment de l’âge.</p>
+<p><strong>Le subitizing est donc important dans le comptage pour exprimer la cardinalité.</strong></p>
+</section>
+<section id="lestimation-système-du-nombre-approximatif-sna" class="level3">
+<h3 class="anchored" data-anchor-id="lestimation-système-du-nombre-approximatif-sna">6.2. L’estimation : système du nombre approximatif (SNA)</h3>
+<p><strong>L’estimation est une procédure peu précise sur des grandes collections.</strong> C’est un système universel présent chez les animaux, être humaine dès la naissance, chez l’adulte dans toutes les cultures.</p>
+<p>Il y a des illusions reliées, comme celle du solitaire : les points plus denses donnent une impression d’être plus nombreux que moins denses.</p>
+<p>Estimation dépend de la loi de Weber : la capacité à différencier deux quantités ne dépend pas de leur différence absolue, <strong>mais de leur différence relative (ratio)</strong>. Avec le développement, les enfants détectent des différences de quantités avec des rations de plus en plus proches de 1.</p>
+<p>Les enfants s’appuient-ils sur le <strong>système du nombre approximatif (SNA)</strong> pour réaliser des calculs symboliques approximatifs ? Étude sur enfants de 5 ans, ne savant donc pas faire de calcul exact, à qui on va raconter des petits scénarios dans lesquels on demande lequel de 2 personnages ont plus ou moins de bonbons. Réponses bien au-dessus du hasard qui veut dire que ces enfants sont <strong>capables de faire du calcul approximatif</strong>.</p>
+<p><img src="../../assets/Pasted image 20261103095225.png" class="img-fluid"></p>
+<p>C’est surprenant qu’il y ait ce système de nombre approximatif qui permet d’exprimer des quantités et peut faire du calcul approximatif. Et pourtant, quelques années plus tard, au terme d’une intense application, un écolier conclut sans sourcilier que 317 moins 81 fait 376, c’est qu’il y a un problème avec l’école française.</p>
+<!-- source : 7_nombres.md -->
+<p>Système du nombre approximatif meilleur = meilleur apprentissage des maths. Et inversement. Mais on constate une différence entre les individus qui ne vont pas du tout à l’école et ceux qui n’y vont pas (chez des enfants d’amazonie). Chez les premiers, la précision de l’approximate number sense.</p>
+</section>
+</section>
+<section id="nombre-quantité-et-espace" class="level2">
+<h2 class="anchored" data-anchor-id="nombre-quantité-et-espace">7. Nombre, quantité et espace</h2>
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-14 last=2026-11-20 next=2026-12-04 history=2026-11-15:g, 2026-11-16:g, 2026-11-20:g -->
+<section id="effets-stroop" class="level3">
+<h3 class="anchored" data-anchor-id="effets-stroop">7.1. Effets Stroop</h3>
+<p>On perçoit des quantités quand on perçoit des nombres. Quand on perçoit un nombre, le cerveau active une quantité. On fait un Stroop avec des chiffres où on fait varier leur taille physique. Effet de la congruité de la taille des nombres (décider si un nombre est plus grand qu’un autre, en présentation de paires de nombres). C’est pour ça qu’on l’a appelé effet Stroop-nombre. Mais chez les enfants, c’est dur à faire, car mesure de temps de réponse et doivent être familiers avec les nombres symboliques.</p>
+<p>3 effets importants :</p>
+<ul>
+<li><strong>Effet de distance</strong> : le temps nécessaire pour décider lequel de deux nombres est le plus grand diminue avec l’augmentation de la distance numérique avec ?? Cet effet de distance existe très tôt.</li>
+<li><strong>Effet de taille</strong> : plus les nombres à comparer sont grands, plus les temps de réponses sont lents. Cela s’expliquerait par la fréquence plus grande des petits nombre, qui leur confère une représentation plus précise. Ces deux derniers effets sont à rapprocher de la loi de Weber</li>
+<li><strong>Effet SNARC (Spatial Numerical Association Response Codes)</strong>, les petits nombres sont inconsciemment associés au côté gauche du corps et les grands au côté droit. La tâche est plus facile pour les suejts qui doivent dire petit avec la main gauche que l’inverse. Cela indique que la “ligne numérique mentale” est orientée</li>
+</ul>
+</section>
+<section id="ligne-numérique-mentale" class="level3">
+<h3 class="anchored" data-anchor-id="ligne-numérique-mentale">7.2. Ligne numérique mentale</h3>
+<p>On va associer aux nombres des quantités qui sont continues : quand on entend 65 on active 65 et les quantités environnantes.</p>
+<p>Travaux rendent compte de ligne numérique mentale, qui tentent de rendre compte comment les nombres sont représentés dans notre système cognitif, surtout représentation spatiale.</p>
+<p>On présente aux enfants une ligne numérique qui va par exemple de 0 à 100, qui ne sera pas graduée. On va demander à l’enfant “où est-ce que tu placerait 28 ?”. Les enfants ont des échelles logarithmiques.</p>
+<ul>
+<li>Enfant (entre GS et CE2) : échelle logarithmique → échelle linéaire</li>
+<li>Ligne de 0 à 10 : le % d’erreurs passe de 14% en fin de CP à 4% en fin de CE2.</li>
+<li>Ligne de 0 à 100 : le % d’erreurs passe de 19% en fin de CP à 8% en fin de CE2.</li>
+</ul>
+<p>Puis nouvelle tâche pour enfants au début du CP. Forme plus classique : position à mettre sur la ligne à partir d’un nombre donné. Que mesure cette épreuve ? Magnitude des nombres, mais évolution des stratégies avec l’âge.</p>
+<p><img src="../../assets/Pasted image 20261115151630.png" class="img-fluid"></p>
+<p>Il a été mis en valeur que le lien entre la qualité de la ligne numérique (donc avoir une représentation linéaire) est associé à la réussite en maths, surtout au CP et CE1.</p>
+<p>Représentation unifiée de la genèse et développement de la représentation de la quantité et du nombre :</p>
+<p><img src="../../assets/Pasted image 20261115151847.png" class="img-fluid"></p>
+</section>
+</section>
+<section id="modèles-développementaux" class="level2">
+<h2 class="anchored" data-anchor-id="modèles-développementaux">8. Modèles développementaux</h2>
+<p>Pas à apprendre par cœur donc je relis même pas bonne chance</p>
+</section>
+<section id="calcul" class="level2">
+<h2 class="anchored" data-anchor-id="calcul">9. Calcul</h2>
+<section id="stratégies" class="level3">
+<h3 class="anchored" data-anchor-id="stratégies">9.1. Stratégies</h3>
+<p>Les opérations arithmétiques sont des manipulations de symboles. Elles doivent aboutir aux mêmes résultats que la manipulation d’objets concrets. Il faut donc apprendre à manipuler des symboles.</p>
+<p>Pour mettre en œuvre les opérations arithmétiques, il faut :</p>
+<ul>
+<li>Des connaissances conceptuelles : analyser la situation, choisir la stratégie, mettre en œuvre</li>
+<li>Connaissance de certains faits arithmétiques : pour exécuter la stratégie choisie, il faut connaître certains faits numériques, utilisables sans calucules (par exemple : 3+3 font 6)</li>
+<li>Connaissance des algorithmes : suites d’étapes à appliquer suivant rigoureusement l’ordre et les règles (par exemple : additions avec retenues)</li>
+</ul>
+<p>Une <strong>stratégie</strong> est une procédure ou ensemble de procédure permettant d’atteindre un but cognitif. Le calcul mental est une activité fondamentale qui est mise en œuvre quotidiennement. Il y a plusieurs stratégies, surtout plus jeunes, qui disparaissent avec l’âge pour laisser place à des stratégies plus élaborées. Cette progression est illustrée dans le modèle des <strong>vagues qui se chevauchent</strong>. Ici, les stratégies sont en compétition, l’une va dominer les autres à un moment donné dans une situation donnée.</p>
+<p><img src="../../assets/Pasted image 20261115152716.png" class="img-fluid"></p>
+<p>Ce modèle est applicable au calcul mental, mais pas à d’autres compétences qui demandent des stratégies.</p>
+<!-- sourc : 8_nombres.md -->
+<p>Le temps de résolution diminue avec le temps (donc apprentissage) et la récupération sollicite beaucoup moins la mémoire de travail que d’autres stratégies. Donc plus on avance, moins on utilise la MdT pour ces calcules afin de la conserver pour autre chose.</p>
+<p><img src="../../assets/Pasted image 20261118134452.png" class="img-fluid"></p>
+<p>Qu’est-ce qui fait qu’un enfant choisit une stratégie plutôt qu’une autre ?</p>
+<ul>
+<li>Difficulté du problème</li>
+<li>Temps dont dispose l’enfant</li>
+<li>Facteurs cognitifs : sa base de connaissance en calcul (bon = récupération, mauvais = calcul)</li>
+<li>Facteurs conatifs : confiance que l’enfant a en lui et en ses réponses, anxiété</li>
+</ul>
+</section>
+<section id="compter-sur-les-doigts" class="level3">
+<h3 class="anchored" data-anchor-id="compter-sur-les-doigts">9.2. Compter sur les doigts</h3>
+<!-- srs: stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-18 last=2026-11-25 next=2026-12-11 history=2026-11-19:e, 2026-11-22:g, 2026-11-25:g -->
+<p>Compter sur les doigts serait très adapté, car ça fait une bonne stratégie qui est tout le temps accessible. Il faut tout de même passer d’une stratégie externalisée à une stratégie internalisée</p>
+<p><img src="../../assets/Pasted image 20261118140111.png" class="img-fluid"></p>
+<p>Les enfants entre 4 et 6 ans qui utilisent leurs doigts ont leurs perfs plus élevées en calcul et capacité élevée de MdT. À huit ans, c’est le contraire.</p>
+<p>On a fait un protocole pour entraîner les enfants au comptage sur les doigts. On entraîne par 2 stratégies différentes : la stratégie “tout”, ou par répétition par cœur des mêmes calculs (groupe contrôle actif). Entraînement dure sur 2 semaines, 6 * 10 minutes, 15 additions au total.</p>
+<p><img src="../../assets/Pasted image 20261118140547.png" class="img-fluid"></p>
+<p><img src="../../assets/Pasted image 20261118141357.png" class="img-fluid"></p>
+<p>Les enfants qui n’utilisaient pas leurs doigts l’utilisent plus, et ont aussi de meilleurs performances grâce à l’entraînement.</p>
+</section>
+<section id="les-multiplications" class="level3">
+<h3 class="anchored" data-anchor-id="les-multiplications">9.3. Les multiplications</h3>
+<p>On va plus utiliser la mémoire pour les multiplications. Cependant, les traces ne sont pas indépendantes, elles sont <strong>associatives</strong>, il peut donc y avoir des interférences entre elles. C’est délétère, car un calcul active plein de résultats différents (<span class="math inline">\(6 \times 7 = 42\ \text{or}\ 49\)</span>) par exemple.</p>
+<p>Cet effet se manifeste dans une tâche où on demande de sélectionner la bonne réponse pour <span class="math inline">\(6 \times 7\)</span> parmi 4 propositions. Tout le monde n’a pas la même sensibilité à l’interférence, ce qui va pénaliser certains à l’apprentissage des tables.</p>
+</section>
+</section>
+<section id="approche-neuropsychologique" class="level2">
+<h2 class="anchored" data-anchor-id="approche-neuropsychologique">10. Approche neuropsychologique</h2>
+<section id="modèle-du-triple-code" class="level3">
+<h3 class="anchored" data-anchor-id="modèle-du-triple-code">Modèle du triple code</h3>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/Pasted image 20261118143702.png" class="img-fluid figure-img"></p>
+<figcaption>Modèle du Triple code de Dehaene</figcaption>
+</figure>
+</div>
+<p>C’est un modèle très connu et utilisé, provenant de la neuropsy de l’adulte, sur des patients cérébro-lésés. On aurait différents codes ayant chacun un substrat anatomique particulier.</p>
+<ul>
+<li>Code analogique, ou des quantités, dans les zones pariétales bilatérales, souvent codé symboliquement, qu’on peut représenter de 2 manières différentes.
+<ul>
+<li>Par des quantités concrètes (points)</li>
+<li>Par une ligne numérique mentale</li>
+</ul></li>
+<li>Code verbal : mot “six”, oral ou écrit. Dans les aires du langage de l’HG</li>
+<li>Code arabe : nombre écrit en chiffres arabes. Zone occipito-temporale</li>
+</ul>
+<p>Code verbal et arabe sont des symboles, alors que le code analogique renvoie à l’aspect sémantique du nombre, c’est lui qui lui confère son sens. L’adulte fait très facilement du transcodage entre ces codes. Mais c’est plus dur pour les enfants. Ils développent en premier le code des quantités, puis verbal, puis arabe. Le plus important est le développement du transcodage, qui doit se faire vite et sans difficultés. C’est ce sur quoi on les fait beaucoup travailler.</p>
+<p>Lien entre maturation du lobe pariétal et de la représentation des quantités. On cherche un lien causal anatomo-fonctionnel entre le <strong>degré de maturation du lobe pariétal et les capacités de représentations des quantités</strong>. Plus précisément, on s’attend à ce que les <strong>performances perceptivo-tactiles permettent mieux de prédire les performances arithmétiques que le développement intellectuel</strong>. On a fait une étude longitudinale sur enfant de GS, CP et CE2. On leur a évalué :</p>
+<ul>
+<li>Le développement intellectuel</li>
+<li>Habiletés perceptivo-tactiles, gnosie digitale</li>
+<li>Arithmétique</li>
+<li>Épreuve de français au Ce2</li>
+</ul>
+<p>Résultats : dans l’écriture du nombre, QD est le meilleur prédicteur, mais pour la quantité, score neuropsy.</p>
+</section>
+</section>
+<section id="le-nombre-chez-le-bébé" class="level2">
+<h2 class="anchored" data-anchor-id="le-nombre-chez-le-bébé">11. Le nombre chez le bébé</h2>
+<!-- srs: stage=1 ease=2.50 interval=1 lapses=0 created=2026-12-01 last=2026-12-02 next=2026-12-03 history=2026-12-02:g -->
+<!-- deck: i_dev_cog_nombre__11_le_nombre_chez_le_bebe.md -->
+<section id="méthodes-détudes-comportementales-chez-lenfant" class="level3">
+<h3 class="anchored" data-anchor-id="méthodes-détudes-comportementales-chez-lenfant">11.1. Méthodes d’études comportementales chez l’enfant</h3>
+<ul>
+<li><strong>Préférence visuelle</strong> : compare le temps de regard pour connaître les préférences spontanées des enfants</li>
+<li><strong>Temps de fixation relatif</strong> : 2 stimuli identiques puis un nouveau et un ancien. On voit si le bébé discrimine le nouveau comparé à l’ancien</li>
+<li><strong>Habituation réaction à la nouveauté</strong> : phase d’habituation (baisse attention naturelle quand stimulus se répète) puis quand nouveauté : regain d’attention sur celui-la. Chez le bébé pour voir s’il discrimine le changement. Peut aussi s’appuyer sur le toucher ou l’audition.</li>
+<li>Transgression des attentes / paradigme de l’<strong>évènement impossible</strong> : on fait un évènement qui est impossible du point de vue des lois de la nature</li>
+</ul>
+</section>
+<section id="discrimination-des-ensembles-discrets" class="level3">
+<h3 class="anchored" data-anchor-id="discrimination-des-ensembles-discrets">11.2. Discrimination des ensembles discrets</h3>
+<section id="représentation-unimodale-objets-matériels-actions-physiques-etc." class="level4">
+<h4 class="anchored" data-anchor-id="représentation-unimodale-objets-matériels-actions-physiques-etc.">11.2.1. Représentation unimodale : objets matériels, actions physiques, etc.</h4>
+<p>On cherche ici à étudier la perception de la quantité, par un paradigme d’habituation/réaction à la nouveauté où on fait varier les quantités et les ratios :</p>
+<p><img src="../../assets/quantite_bebe.png" class="img-fluid" style="width:60.0%"></p>
+<p>On change la configuration spatiale pour être sûrs qu’il réagit à la nouveauté du nombre et pas e la configuration spatiale. Évolue avec l’âge.</p>
+<p>Autres études avec mêmes objectifs :</p>
+<ul>
+<li>On faisait sauter une poupée. À six mois, on peut différencier le nombre de sauts entre phase d’habituation et phase test</li>
+<li>Même chose pour les syllabes, il différencie 2 de 3 syllabes</li>
+</ul>
+<p>Maintenant, on va chercher à voir s’ils peuvent discriminer des grands nombres. On va mesurer la capacité d’estimation chez les bébés de 6 mois.</p>
+<p><img src="../../assets/bebe_grand_nombre.png" class="img-fluid" style="width:70.0%"></p>
+<p>Entre 8 et 12, ils ne discriminent pas, on revient donc à cette notion de ratio, car entre 8 et 16 ils savent discriminer. Le bébé est donc capable de discriminer les grandes quantités.</p>
+</section>
+<section id="représentation-amodale" class="level4">
+<h4 class="anchored" data-anchor-id="représentation-amodale">11.2.2. Représentation amodale</h4>
+<p>On était jusque-là dans des modalités uniques, ce qui est problématique, car on ne peut pas tout contrôler dans une seule modalité. Par exemple, pour les points, on ne peut pas dépasser un certain nombre représenté sans agrandir la taille du stimulus, ou augmenter la densité. On va donc s’appuyer sur le <strong>transfert intermodal</strong>, défini comme la communication des informations d’une modalité à une autre, qui doit forcément se faire par le biais d’une modalité abstraite. Son existence dès la naissance était un grand débat, et on se demandait surtout qu’est-ce qui est responsable de son développement s’il n’est pas inné.</p>
+<p>Première tâche en deux phases : une d’habituation, et une autre test où on le présente avec un autre dans une autre modalité. On mesure l’habituation. On a montré que ce <strong>transfert est possible dès la naissance</strong>, même si encore peu développé.</p>
+<p>Étude “toucher-vision” met en évidence des représentations amodales de petits nombres à travers les modalités visuo-tactiles chez les bébés de 5 mois. Plusieurs phases :</p>
+<ol type="1">
+<li>Familiarisation tactile :
+<ol type="1">
+<li>Groupe 1 : enfants reçoivent dans leur main droite deux objet successivement</li>
+<li>Groupe 2 : les enfants reçoivent dans leur main droite trois objets successivement</li>
+</ol></li>
+<li>Test : reçoivent soit successivement deux ou trois objets</li>
+</ol>
+<p>La quantité est basée sur le nombre de fois où on met un objet dans la main de l’enfant. On ne peut donc pas faire d’habituation contrôlée par le bébé (où il est libre avec l’objet). Aussi, notre objectif est la focalisation sur la quantité, et non la forme des objets, donc on met à chaque fois un objet différent dans la main.</p>
+<p>Les bébés familiarisés avec 2 objets vont plus regarder stimulus à 3 objets, et inversement. Ça nous montre que la discrimination des <strong>petites quantités est amodale</strong>, ce qui est un argument supplémentaire vers l’existence de capacité précoce de discrimination des enfants.</p>
+<p>Mais est-ce que les bébés discriminent aussi les grandes quantités de façon amodale ? Et est-ce que ça apparaît dans le développement ? Donc chez les nouveaux-nés, on utilise les modalités d’audition et vision.</p>
+<ul>
+<li>Phase de familiarisation de 2 minutes : syllabes qui se répètent, on fait varier le nombre de syllabes</li>
+<li>Phase test : on présente des stimuli visuels congruents ou non congruent avec nombre de syllabes entendues</li>
+</ul>
+<p>Les bébés regardent plus le stimulus congruent que non congruent. On y retrouve aussi un effet du ratio. Donc il y a bien une capacité à discriminer les grandes quantités de <strong>manière abstraite</strong> dès la naissance, <strong>à condition que la différence relative entre les deux quantités soit importante</strong>. La limite chez les adultes dans la même tâche est à peu près 10 vs 11.</p>
+</section>
+<section id="représentation-spatiale" class="level4">
+<h4 class="anchored" data-anchor-id="représentation-spatiale">11.2.3. Représentation spatiale</h4>
+<p>Pour investiguer la représentation spatiale des quantités chez les enfants, pas facile d’étudier l’effet SNARC chez un bébé, ne connaissant même pas l’écriture, donc on a utilisé des stimuli à la fois visuels et auditifs.</p>
+<ul>
+<li>Phase de familiarisation : on fait écouter des stimuli en les associant à des éléments visuels. Ces derniers peuvent être grands ou petits, représentant les quantités. Cette phase de dure 60 secondes, dans lesquelles le nombre de répétitions varie.</li>
+<li>Phase test : on fait entendre un nombre différent de stimulations auditives. On leur met 2 stimuli visuels identiques, et on mesure leur temps de fixation</li>
+</ul>
+<p>On fait donc l’hypothèse que quand la quantité diminue, ils regardent vers la gauche, et quand elle augmente, ils regardent vers la droite. Entre les deux phases, la quantité diminue à la fois visuellement et auditivement pour la condition A. Inversement sur la condition B.</p>
+<p><img src="../../assets/expe_2_stimuli.png" class="img-fluid"></p>
+<p>L’effet SNARC est donc présent dès la naissance, il y aurait une prédisposition pour les petites quantités à gauche et à droite.</p>
+<p>Ces résultats ont aussi étés montrés chez certains animaux, chez des poussins, qui ont une ligne numérique. On conditionne des poussins et on les fait rentrer dans un dispositif avec 2 stimuli, soit la quantité diminue (par rapport à la situation de conditionnement, les 2 stimuli ont les mêmes nombres), soit elle augmente. On mesure vers quel stimulus le poussin se dirige.</p>
+<p>Aussi avec abeilles ça marche.</p>
+</section>
+</section>
+<section id="calculs-arithmétiques-précis" class="level3">
+<h3 class="anchored" data-anchor-id="calculs-arithmétiques-précis">11.3. Calculs arithmétiques précis</h3>
+<p>Expérience de Wynn montre que les bébés savent faire des calculs précis. On présente un petit théâtre sur lequel il se passe des évènements. À la fin des évènements, il peut se passer un événement possible (l’écran révèle autant de petits gars que si ça avait fait une addition normale, donc 2) ou impossible (1). On fait la même chose pour la soustraction. On a vérifié que le bébé n’a pas de préférence spontanée pour un stimulus.</p>
+<p><img src="../../assets/theatre.png" class="img-fluid" style="width:70.0%"></p>
+<p>Les enfants regardent plus longtemps l’évènement impossible, que ce soit dans la condition d’addition ou de soustraction. Mais peut-être qu’ils ne font pas du calcul précis, que pour eux 1 + 1 = plus que 1 (et non pas exactement 2). Donc ils la refont, mais l’évènement impossible c’est 3 gars.</p>
+<p>2 conceptions se sont opposées sur l’interprétation des résultats :</p>
+<ul>
+<li><strong>Modèle du symbole-nombre</strong> : les bébés se représenteraient els nombres</li>
+<li><strong>Modèle du fichier d’objet</strong> : les bébés se représentent seulement les objets sans les nombres, ils se baseraient plus sur des notions spatio-temporelles.</li>
+</ul>
+<p>Pour trancher, on fait une tache ou on donne moins d’indices spatio-temporels</p>
+<p><img src="../../assets/spatio_temporele.png" class="img-fluid" style="width:80.0%"></p>
+<p>Chez les bébés de 8 mois, il y a différence entre les conditions. Dans la condition écran d’abord, ils échouent. À 10 mois ils sont capables, ils savent donc faire le calcul précis 1 + 1 = 2. Ça ne remet pas totalement en question que les bébés savent faire du calcul précis, car il y a dans cette tâche le traitement de l’information qui est assez difficile. Mais ça reste un gros argument contre.</p>
+
+
+</section>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../../matieres/dev/dev_cog.html" class="pagination-link" aria-label="Partie I - Imitation">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Partie I - Imitation</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../../matieres/memoire/modele_memoire_cours.html" class="pagination-link" aria-label="Partie I - Mémoire Sémantique">
+        <span class="nav-page-text">Partie I - Mémoire Sémantique</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
