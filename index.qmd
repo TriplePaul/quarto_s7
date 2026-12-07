@@ -1,6 +1,7 @@
 ---
-title: "s7"
+toc: false
 listing:
+  sort: false
   id: index-listing
   type: grid
   contents:

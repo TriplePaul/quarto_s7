@@ -1,14 +1,22 @@
 ---
-id: neuro_adulte
-aliases: []
-tags: []
+toc-depth: 4
 ---
+
+faire hypothese diagnostiques en terme neuropsycho defeinir les troubles, mais
+si qui est attendu c'es la demarche neuropsycho : observaoitn,s hyhpothess,
+analyses, mettre en pesresptcives. Ne pas que se focaliser sur ce qu'il ne veut
+pas. C'est pas tant la réponse que la démarche. pas du tout sur rééucation
 
 # Partie II - Neuropsychologie
 
-<!-- source: 5_neuro_dulte.md -->
+::: {.callout-note}
+Estimation de l'intégrité de la prise de note : `8/10`. Les bases de
+neurophysiologies qui ont déjà été vues en licence à Grenoble ne sont pas dans
+ce cours. La prise de note est aussi condensée sur ce qui passe à l'examen, et
+se passe du reste.
+:::
 
-## Partie II - Neurospychologie
+<!-- source: 5_neuro_dulte.md -->
 
 But des cours : présenter les syndromes neurologiques, on ne va pas beaucoup
 voir les modèles et on ne sera pas interrogés dessus. Examen en situations
@@ -25,7 +33,7 @@ aussi de psychologie clinique, par le biais de l'importance des émotions qui
 peuvent perturber le fonctionnement cognitif.
 
 On va étudier troubles cognitifs conséquents à un dysfonctionnement cérébral
-chez l'adulte. Toutes celles là donnent des dysfonctions cérébrales :
+chez l'adulte. Toutes celles-là donnent des dysfonctions cérébrales :
 
 - Maladies dégénératives et démences
 - AVC (par ischémie, hémorragie), transitoire ou constitué
@@ -81,27 +89,76 @@ Distinguer troubles :
 
 Différences entre trouble acquis évolutif ou non évolutifs.
 
+--------------------------------------------------------------------------------
+
 ## 2. Déficits consécutifs aux lésions des aires primaires
 
-Hémianopsie est une cécité du champs visuel de chaque œil
+En cas de lésion des aires motrices ou sensorielles, les déficits sont toujours
+contralatéraux, on dit que les voies sont croisées. Petit tour des lésions :
 
-FIX: diapo cécité corticale
+- Motricité : lésions frontales résultent en des hémiplégies, totale ou
+  partielle selon la localisation
+- Perception tactile : lésions pariétales résultent en des hémianesthésies,
+  totale ou partielle selon la localisation
+- Audition : lésion unilatérale cause des déficits d'écoute dichotique d'une
+  oreille (pas trop grave)
+- Vision : chaque œil a des fibres ipsilatérales et contralatérales. Lésion
+  d'aire visuelle primaire cause la perte d'un hémichamp visuel (hémianopsie)
+
+La **cécité corticale** est un trouble neurovisuel d'origine central, décrivant
+la perte de sensation visuelle dans l'ensemble du champ visuel lié à une
+**lésion bilatérale** atteignant les voies optiques en arrière du LGN et plus
+particulièrement les aires visuelles primaires dans les lobes occipitaux. Signes :
+
+- Abolition du clignement à la menace et lumière vive
+- Perte de sensation visuelle consciente dans l'ensemble du champ visuel
+- Patient se comporte comme un aveugle
+- Anosognosie (selon le stade)
+- Hallucinations visuelles, simples ou complexes
+- Trouble massif de la mémoire antérograde
+- Autres troubles témoignant de l'atteinte corticale
+- Confusion et troubles de la personnalité
+
+Évaluation par :
+
+- Examen ophtalmologique normal pour vérifier que rien d'oculaire n'explique
+  mieux
+- Bilan neuropsychologique et neurovisuel pour confirmer l'atteinte centrale et
+  évaluer les capacités visuelles résiduelles
+- Périmétrie pour déterminer l'étendue de l'amputation
+- EEG et imagerie pour détecter les foyrs
+
+Les **capacités visuelles résiduelles et blindsight** sont l'ensemble des
+capacités visuelles résiduelles inconscientes ou implicites dans des zones du
+champ visuel s'étant révélées "aveugles" lors de l'examen périmétrique.
+Différentes hypothèses l'expliquent :
+
+- Ilots fonctionnes de vision au sein du champs aveugle
+- Existence d'un réseau visuel qui contourne V1
+
+Évolution de la cécité corticale :
+
+- Stade 1 : sensation d'obscurité, parfois hallucinations
+- Stade 2 :Capacité de distinguer des différences dans lumière, mouvment,
+  jusqu'à vision floue et grise, couleurs vues comme sales et étalées
+- Stade 3 : Vision floue comme un myope, fatigabilité, risque de confusion avec
+  agnosie visuelle
+
+Elle n'est donc pas considérée comme irréversible. La rééducation se base sur
+l'hypothèse que la vision consciente altérée peut être récupérée par
+entraînement des capacités visuelles inconscientes résiduelles.
 
 --------------------------------------------------------------------------------
 
+## 3. Spécialisations hémisphériques
+
 <!-- source: 6_aphasies.md -->
 
-## Chapitre 5 : spécialisation hémisphérique - déficits consécutifs à des lésions de l'HG
+### 3.1. Déficits consécutifs à des lésions de l'HG
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-10-15 last=2026-12-02 next=2026-12-08 history=2026-10-21:g,2026-12-02:g -->
+<!-- deck: i_neuro_partie_psycho__3_1_deficits_consecutifs_lesions_hg.md -->
 
-- [[i_neuro_dulte]]
-- [[ii_neuro_dulte]]
-- [[iii_neuro_dulte]]
-- [[iv_aphasies]]
-
-La spécialisation hémisphérique veut dire que certaines fonctions sont traitées
-<!-- srs: stage=5 ease=2.05 interval=8 lapses=0 created=2026-10-15 last=2026-11-17 next=2026-11-25 history=2026-10-21:g, 2026-10-27:h, 2026-10-30:h, 2026-11-10:g, 2026-11-17:h -->
-
-### 1. Les aphasies
+#### 3.1.1. Les aphasies
 
 Les aphasies sont des troubles du langage oral et écrit résultant d'une lésion
 cérébrale acquise. Chez les droitiers, elle est consécutive à une lésion de
@@ -114,11 +171,9 @@ l'HG, et se distingue des :
 L'efficience intellectuelle est préservée. Grosse variabilité. On observeu ne
 dissociation **automatico-volontaire**..
 
-### 1.1. Les signes
+##### Caractéristiques générales
 
-#### 1.1.1. En production orale
-
-Général :
+Symptômes :
 
 - Anomalie du débit de l'expression orale (fluence, fluidité) réduction ou
   accélérations
@@ -149,32 +204,38 @@ Troubles de la répétitions :
   sémantiques
 - Dysphasie sémantique : répétition sans comprendre
 
-#### 1.1.2. En compréhension orale
+En compréhension orale :
 
 - Mauvais traitement phonétique du message
 - Trouble de l'extraction de la valeur sémantique de l'information
 
-### 1.2. Évaluation
+Évaluation :
 
-#### 1.2.1. Production orale
+- Discours spontané (dans le contexte conversationnel)
+- Discours provoqué ou narratif (récits)
+- Langage automatique : énumération des jours, mois, nombres... & complétion de
+  fins de phrases ("*je vais chez le boulanger acheter du ...*")
+- Dénomination d'images (objets, visages, actions...)
+- Évocation lexicale : fluence verbale catégorielle (énumération animal fruits)
+  ou alphabétique (en P, V, R)
+- Peut également remarquer avec ce test des troubles de la mémoire ou des
+  persévérations (trouble dysexécutif)
+- Répétition (simple et complexe) : de mots, de phrases, de logatomes (ful...
+  estrambigue)
 
-![](/assets/Pasted image 20261021152528.png)
-
-En compréhension orale
+En compréhension orale (je note pas j'ai trop la flemme)
 
 ![](/assets/Pasted image 20261021152639.png)
 
-### 1.3. Différents types d'aphasies de base
-
-Elles ont des points communs :
+Elles ont des points communs (@fig-aphasies) :
 
 - Présence d'un manque dem ot
 - Variabilité forte
 - Dissociation automatico-volontaire (langage sur-appris, automatique, est mieux
   préservé)
-- Persévérations ![[6_neuro_dulte 2026-10-30 13.52.23.excalidraw]]
+- Persévérations
 
-#### 1.3.1. Aphasie de Broca
+##### Aphasie de Broca
 
 Trouble de la production orale du langage. C'est une aphasie d'expression :
 déficit de la programmation des mouvements nécessaires à la production des sons
@@ -199,7 +260,7 @@ Signes associé :
 - Apraxie bucco-faciale
 - Dépression
 
-#### 1.3.2. Aphasie de Wernicke
+##### Aphasie de Wernicke
 
 C'est un trouble de la compréhension orale et de l'expression du langage.
 Trouble de compréhension et d'expression : réalisation des mots préservée, mais
@@ -229,7 +290,7 @@ Symptômes de paraphasie, néologismes, compréhension orale lexical et
 contextuelle commence à s'améliorer, altération majeure du graphisme. On dirait
 qu'elle comprend certaines choses
 
-#### 1.3.3. L'aphasie de conduction
+##### L'aphasie de conduction
 
 Conduction : hésitant, mais surtout paraphasies phonémiques avec conduites
 d'approche
@@ -239,9 +300,9 @@ La récupération se fait souvent sur la même temporalité que les AVC. Conduct
 
 ![](/assets/Pasted image 20261021155346.png)
 
-## 2. Les apraxies
+#### 3.1.2. Les apraxies
 
-### 2.1. Syndrome de Gerstmann
+##### Syndrome de Gerstmann
 
 Syndrome de Gerstmann, historiquement, correspond à 4 symptomse :
 
@@ -278,7 +339,7 @@ fonctionnelle du cerveau qui serait touchée.
 
 La tétrade clinique plus en détail :
 
-- L'agraphie peut es présenter de manière aphasie et apraxique
+- L'agraphie peut se présenter de manière aphasie et apraxique
   - Substitutions de lettres pour d'autres
   - Mauvais arrangements spatial des lettres dans le mot
   - Difficulté à former les lettres
@@ -297,7 +358,7 @@ La tétrade clinique plus en détail :
   - Mettre la main gauche sur l'oreille droite
   - test normé : personnage debout, couché, de face, de dos
 
-### 2.2. Autres apraxies
+##### Autres apraxies
 
 Trouble d'origine cognitive qui affecte l'exécution des gestes volontaires,
 appris ou élaborés dans un objectif donné. Plusieurs manifestations avec des
@@ -360,12 +421,13 @@ performances chez les sujest normaux.
 
 ![](/assets/Pasted image 20261021162340.png)
 
+*Je fais le choix pédagogique de pas écrire les détails*
+
 <!-- FIX: diapo Plusieurs types d'erreurs  -->
 
 <!-- FIX: diapo sémiologie -->
 
---------------------------------------------------------------------------------
-
+::: {.callout-tip title="Pour l'examen"}
 Étiologie, quelles sont les manifestations, localisations neuro-anatomiques,
 approche basée sur le processus, question du diagnostique différentiel (y'a une
 diapo)
@@ -373,38 +435,34 @@ diapo)
 Est-ce que le patient a un trouble pour réaliser des gestes volontaires ?
 
 - Non -> pas d'apraxie
-- Oui -> possible mais exclure aphasie et agnosie (comment ?)
-  - Agnosie visuel apr déficit d'identification d'objets
+- Oui -> possible, mais exclure aphasie et agnosie (comment ?)
+  - Agnosie visuelle par déficit d'identification d'objets
   - Co-occurence fréquente avec aphasie, assurer son indépendance
 
-Quel processus semble perturbé ? (Engrammes gsetuels, connaissance sur la
+Quel processus semble perturbé ? (Engrammes gestuels, connaissance sur la
 manipulation)
-
---------------------------------------------------------------------------------
+:::
 
 <!-- source: 07_heminegligence.md -->
 
-- [[i_hemianopsie]]
+### 3.2. Déficits consécutifs à des lésions de l'HD
 <!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-12 last=2026-11-27 next=2026-12-12 history=2026-11-13:g, 2026-11-18:g, 2026-11-27:g -->
 
-## Troubles conséctutifs à la lésion de l'HD
+#### 3.2.1. Héminégligence
 
-### 1. Héminégligence
+Pendant longtemps, on considérait l'hémisphère droite comme mineur et
+émotionnel. En vérité, il est spécialisé dans la cognition spatiale, naviguer un
+environnement 3D. Perception et action sont indssociables. Ensemble de capacités
+ayant un rôle essentiel dans le développement/fonctionnement moteur,
+cognitif, émotionnel et social. L'HD n'est donc pas du tout inutile.
 
-[[07_hemianopsie_transcription]]
-
-Pendant longtemps on le considérait mineur et émotionnel, en vérité plutôt la
-cognition spatiale, naviguer un environnement 3D. Perception et action sont ind
-ssociables. Ensemble de capacités ayant un rôle essentiel dans le
-développement/fonctoinnement moteur, cognitif, émotionnel et social. L'HD n'est
-donc pas du tout inutile.
-
-Héminégligence est la négligence de l'esapce gauche après lésion droite. C'est
-un trouble de l'utilisation et conscience de l'espace du côté opposé à la
+L'**héminégligence** est la négligence de l'espace gauche après lésion droite.
+C'est un trouble de l'utilisation et conscience de l'espace du côté opposé à la
 lésion, mais aussi modification des actions dirigées envers celui-ci. Ensemble
-de manifestations comportementaels reésultat de l'altération de la conscience
-qu'à le pateint de ces perturbations. "*Difficulté à détecter, répondre,
-s'orienter vers des stimuli signifiants ? ? ? ? ?*"
+de manifestations comportementales résultant de l'altération de la conscience
+qu'à le patient de ces perturbations. "*Difficulté à détecter, répondre,
+s'orienter vers des stimuli signifiants, du côté opposé à une lésion cérébrale,
+ne pouvant pas être attribué à un déficit sensoriel ou moteur*"
 
 On décrit différents sous-types selon différents facteurs :
 
@@ -429,23 +487,19 @@ manifestations.
 Dans les manifestations productives :
 
 - Persévérations
-- Allochirie : déplacement du côté de la lésion de la partie de l'objet qui
+- **Allochirie** : déplacement du côté de la lésion de la partie de l'objet qui
   aurait du être dessinée du côté contralésionel
 
 Types de négligences perceptives et motrices :
 
-- Négligence visuelle est l'absence de prise e ncompte des stimuli visuels de
+- **Négligence visuelle** : l'absence de prise en compte des stimuli visuels de
   l'espace gauche
-- Négligence auditive : patient ne réagir pas à une stimulation sonore ou
+- **Négligence auditive** : patient ne réagit pas à une stimulation sonore ou
   verbale provenant de l'hémi-espace gauche
-- Négligence motrice : sous utilisation de l'hémicorps gauche qui peut mimer une
-  hémiparésie ou une hémiplégie
-- Négligence personnelle ou corporelle : manque d'exploration ou de conscience
-  de la partie contralésionnelle du corps ou de la face
-
-![[0007_neuro_adulte 2026-11-12 16.30.16.excalidraw]]
-
-![[0007_neuro_adulte 2026-11-12 16.39.56.excalidraw]]
+- **Négligence motrice** : sous utilisation de l'hémicorps gauche qui peut mimer
+  une hémiparésie ou une hémiplégie
+- **Négligence personnelle ou corporelle** : manque d'exploration ou de
+  conscience de la partie contralésionnelle du corps ou de la face
 
   | Header               | Hémianopsie           | Négligence          |
   | -------------------- | --------------------- | ------------------- |
@@ -461,30 +515,38 @@ Types de négligences perceptives et motrices :
 70% des cas, il y a une comorbidité hémianopsie + négilgence. **Important
 d'apprendre comment les séparer.**
 
-![[0007_neuro_adulte 2026-11-12 16.44.34.excalidraw]]
+Il y a 3 types de théories pour expliquer le mécansime de ce trouble :
 
-Tout ça c'était pour la négligence personne ou coporelle je crois
-
-![[0007_neuro_adulte 2026-11-12 17.13.38.excalidraw]]
-
-![[0007_neuro_adulte 2026-11-12 17.44.20.excalidraw]]
-
-![[0007_neuro_adulte 2026-11-12 17.55.24.excalidraw]]
+![](/assets/theorie_negligence.png)
 
 Mais beaucoup de dissociations, on pense donc qu'il pourrait y avoir différents
 types de négligences.
 
-![[0007_neuro_adulte 2026-11-12 18.03.13.excalidraw]]
-
 J'ai pas écouté mais c'est pas grave je pense. En tout cas approche combinée de
 rééducation marche toujours mieux qu'un moyen d'action seul.
 
-![](/assets/Pasted image 20261112184428.png)
+Conclusion :
 
---------------------------------------------------------------------------------
+- Syndrome neuropsychologique fréquent
+- Syndrome neuropsychologique polymorphe...qui ne peut être résumé par une seule
+  explication
+- Syndrome neuropsychologique associé à une anosognosie: peu de compensation,
+  conduites à risque, frein pour la PEC thérapeutique
+- Syndrome neuropsychologique invalidant et ayant un impact fort sur la vie
+  quotidienne et l'autonomie:
+  - Lecture/écriture (aspect médico-légal) pour documents officiels
+    administratifs et financiers
+  - Repas, toilette-habillage
+  - Conduite automobile et déplacements à pied ou transports en commun \[
+  - Loisirs (sport, lecture, jeux,...)
+- Risque de mise en danger (oubli de fermer les robinets, d'éteindre les
+  lumières, d'éteindre le gaz,...)
 
-Attentes pour l'examen :
+Syndrome neuropsychologique étant un facteur péjoratif pour la récupération
+fonctionnelle (autonomie motrice, marche, posture). Enjeu principal de la
+rééducation neurologique du patient AVC.
 
+::: {.callout-tip title="Pour l'examen"}
 - Pas connaître par cœur les épreuves
 - Mais "Comment faire un diag différentiel entre négligence et hémianopsie ?" et
   on peut répondre par tâche expérimentale ou test clinique, même si on le sort
@@ -493,12 +555,11 @@ Attentes pour l'examen :
 - Manifestaitons
 - Différents espaces
 - Pas sur les prises en charges
-
---------------------------------------------------------------------------------
+:::
 
 <!-- source: 08_deficits_hd.md -->
 
-# CM8 Neurpsy de l'adulte
+#### 3.2.2. Les troubles visuo-spatiaux
 <!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-20 last=2026-11-27 next=2026-12-12 history=2026-11-21:g, 2026-11-22:g, 2026-11-27:g -->
 
 FIX: rattraper 15 minutes
@@ -512,7 +573,7 @@ Effets de précédence locale/globale sont les capacités à identifier petites
 lettres dans grandes lettres et inversement. On va manipuler la congruence. On
 n'est pas sur du tout ou rien, on est sur de l'épuisement.
 
-### 3. L'acalculie spatiale
+#### 3.2.3. L'acalculie spatiale
 
 Trouble du calcul consécutif à un défaut de la composante spatiale des calculs.
 Donc surtout les calculs posés.
@@ -531,17 +592,17 @@ peut-être conséquence d'AVC, de dégénérescence.
 
 Évaluation de la simultagnosie : épreuve de la scène là
 
-### 4. Apraxies par lésion droite
+#### 3.2.4 Les apraxies par lésion droite
 
-#### 4.1. Apraxie constructive
+##### Apraxie constructive
 
 **Habilités praxiques constructives** : capacité à construire des structures
 complexes en positionnant les éléments les constituant dans des rapports
 spatiaux correctes et réciproques. L'**apraxie constructive** serait une
 altération de ces capacités en l'absence de déficit perceptif ou moteur
 primaire. Mais il faut évaluer avant les déficits d'exploration visuelle tels
-que la **NSU ou simultagnosie**, qui n'exclue pas le trouble pour autant, mais
-pouvant se confondre.
+que la **NSU (négligence) ou simultagnosie**, qui n'exclue pas le trouble pour
+autant, mais pouvant se confondre.
 
 On évalue par des tâches de dessin copié ou spontané. La manière dont le patient
 fait la construction de son dessin donne des indications sur certains processus.
@@ -551,15 +612,15 @@ Je sais pas si j'ai bien pris la note la. Incapacité à construire une forme
 Persévération c'est une perturbation exécutive par excellence, même dans les
 aphasies. La patiente semble pouvoir identifier le visage
 
-#### 4.1. Apraxie d'habillage
+##### Apraxie d'habillage
 
 Apraxie d'habillage est une incapacité ou difficulté à s'habiller par perte de
 la composante spsatiale qui intervient dans l'habillage. Difficulté à
 **orienter** les vêtements / corps. Concerne que ça.
 
-### 5. Troubles des référentiels spatiaux
+#### 3.2.5. Troubles des référentiels spatiaux
 
-#### 5.1. Généralités
+##### Généralités
 
 Y'a pas de stimulus direct ou récepteur spatial spécifique pour déterminer la
 position dans l'espace. On utilise donc une intégration multisensorielle.
@@ -611,3 +672,417 @@ Dans Parkinson, on peut avoir le syndrome de Pise qui ont une inclinaison.
 
 Certains patients AVC ont un biais d'écriture où ils écrivent trop vers le haut,
 qui pourrait s'expliquer par un biais de verticalité.
+
+--------------------------------------------------------------------------------
+
+## 4. Troubles mnésiques
+<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-07 next=2026-12-08 -->
+
+::: {.callout-note}
+Très recopié du drive (❤️)
+:::
+
+HM cas d'épilepsie qui a subi une exérèse. Amnésie antérograde quasi-totale,
+mais capable de mémoriser les informations de manière imlpicite, notamment des
+informations matrices.
+
+### 4.1. Cadre théorique d'étude en neuropsychologie clinique de la mémoire
+
+::: {.callout-note}
+Je passe toute cette section sur la présentation des modèles de la mémoire pour
+des [raisons évidentes](/matieres/memoire/modele_memoire_cours.qmd).
+:::
+
+### 4.2. Évaluation neuropsychologique
+
+Il est important de prendre en compte l'état émotionnel du patient et l'ensemlbe
+des caractéristiques du fonctionnement cognitif :
+
+- Les capacités de vitesse du traitement de l'information
+- Les capacités en MdT
+- Les processus d'inhibition (intrusions de pensées)
+- Les ressources attentionnelles
+
+#### 4.2.1. Tests neuropsychologiques de la mémoire explicite
+
+1 --- **BEM 144** est un rappel immédiat et différé de matériel structuré et
+visuel. Sans contrôle de l'encodage
+
+2 --- **Rappel libre / Indicé 16 items** évalue la mémoire exlpicite verbale
+
+vsy c'est trop opur les nerds je passe tfaçon il faut pas savoir jpense
+
+### 4.3. Troubles mnésiques
+
+2 types de troubles mnésiqes :
+
+1. Le **syndrome amnésique** ou "amnésie pure" est un trouble mnésique sévère
+   disproportionné par rapport à tout autre déficit cognitif dans le profil
+   cognitif du patient.
+2. Les **troubles mnésiques "hors syndrome amnésique"** sont des troubles
+   mnésiques non purs, soit une baisse de l'efficience mnésique associée à un
+   tableau de déficits cognitifs hétérogènes.
+
+![](/assets/syndromes_amnesies.png)
+
+![](/assets/syndromes_amnesie_2.png){width=80%}
+
+#### 4.3.1. Syndrome amnésique permanent
+
+Le **syndrome amnésique permanent** : ensemble clinique caractérisé par un
+déficit mnésique sévère disproportionné par rapport à toute autre déficit
+cognitif. Perturbation massive de la mémoire épisodique par lésion du circuit
+hippocampo-mamillo-thalamique. Peut survenir sous deux formes :
+
+L'amnésie standard est une perturbation de la ME. Sa principale caractéristique
+est un "oubli à mesure" : impossibilité de mémoriser les événements --- oubli
+des faits dès qu'ils se sont produits. 2 types :
+
+- **Antérograde** : incapacité à apprendre de nouvelles informations ou épisodes
+  après l'atteinte cérébrale
+- **Rétrograde** : incapacité à se remémorer des informations ou épisodes acquis
+  avant l'atteinte cérébrale. À une portée variable, les souvenirs récents sont
+  moins conservés.
+
+Conséquences comportementales : désorientation temporo-spatiale, anosognosie,
+perte d'autonomie. Il y a cependant une **persévération de la mémiore
+procédurale pouvant être testée avec la tour de Hanoï**. Aussi de la **mémoire
+implicite**, montré par des amorçages normaux dans des tâches d'identification
+perceptive.
+
+1 --- Le premier trouble est le **syndrome amnésique hippocampique** ou amnésie
+pure:
+
+- Perturbation isolée de la mémoire épisodique avec :
+  - Difficultés d'apprentissage
+  - Désorientation temporo-spatiale
+  - Anosognosoie modérée ou asente
+  - Amnésie antérograde
+  - Amnésie rétrograde absente ou limité dans le temps
+
+La MCT (empan et effet de récence normaux), MP et MS (précédemment à l'accident)
+sont préservés.
+
+En tests :
+
+- Performances en reconnaissance > rappel libre (Scores faibles / nuls)
+- Efficacité des indices phonologiques vs inefficacité des indices sémantiques
+- Préservation de la MCT (empan normal, effet de récence normal)
+- Préservation des apprentissages procéduraux (piano, conduite, mots en miroir,
+  labyrinthes, tour de Hanoi,...)
+- Préservation de la MS pour les acquis sémantiques anciens (antérieurs à
+  l'accident neuro)
+
+Il peut être causé par une **encéphalite herpétique** : lié à l'herpès, troubles
+de la mémoire rétrograde affectant épisodique et sémantique.
+
+2 --- Le **syndrome amnésique diencéphalique** ou **syndrome de Korsakoff** est
+secondaire à une carence en vitamine B1, débutant souvent par un état
+confusionnel, avec problèmes de mouvements oculaires, confusion, somnolence.
+
+- Amnésie antérograde massive
+- Amnésie rétrograde plus étendue avec gradient temporel
+- Fabulations
+- Fausses reconnaissances
+- Anosognosie très forte et euphorie
+
+#### 4.3.2. Syndrome amnésique transitoire
+
+1 --- **L'ictus amnésique** ou **amnésie globale transitoire** surviennent dans
+l'installation habituellement brutale d'un syndrome amnésique, régressant
+spontanément après un délai variable et ne laissant habituellement pas de
+séquelle.
+
+- Oubli à mesure
+- Frange d'amnésie rétrograde variable
+
+L'épisode est marqué d'une perplexité anxieuse, questions itératives,
+désorientation temporelle. Vigilance, comportement, conduites automatiques,
+fonctions cognitives et examen neurologiques normaux.
+
+2 --- **Amnésie post-traumatique** : durée de quelques secondes à quelques
+semaines, survenant à partir traumatisme crânien. Se termine lorsque le patient
+a à nouveau le sentiment d'une continuité temporelle de son existence. Duré
+corrélée à la gravité.
+
+#### 4.3.3. Troubles mnésiques
+
+Les pathologies organiques, affections psychiatriques peuvent affecter la
+mémoire. Les **troubles mnésiques** sont des altérations cognitives plus
+diffusve avec une intensité variables. Ils ne sont **ni isolés, ni
+prédominants**.
+
+1 --- **Traumatisme crânien**, fréquent après un TC léger (coma inférieur à 20
+minutes). S'inscrit dans le cadre du syndrome subjectif des traumatisés
+crâniens, accompagné par d'autres symptômes. Rarement corroboré par des tests.
+C'est donc surtout par la plainte qu'on peut le connaître. **Troubles de mémoire
+persistants**, affectannt ME et/ou MS, peut être séquelle de TC sévère après que
+l'amnésie post-traumatique est régressé.
+
+2 --- **Pathologies sous-corticales**, comme les maladies dégénératives
+(**Parkinson**, **Huntington**) ou **lésions vasculaires**. MLT, MdT, attention,
+FE, visuo-spatiaux, humeur peuvent être affectés. Pas de désorientation
+temporo-spatiale et d'oubli à mesure.
+
+3 --- **Troubles mnésiques dans les pathologies psychiatriques** : anxiété par
+exemple, où c'est difficilement objectivable mais se traduit en une plainte et
+un vécu d'amnésie. Dans la dépression, difficultés de se concentrer, et trouble
+de la mémoire du passé lointain.
+
+4 --- **Amnésie psychogène** ou **amnésie dissociative** est une sidération de
+la mémoire par manifestations psychiatriques, avec début brutal et en réponse à
+un évènement stressant impossible à accepter par le sujet. Le sujet est peu
+angoissé par ses troubles, qui concernent surtout des aspects autobiographiques.
+Partiels ou total. Préservation de tout le reste, y compris personnalité
+antérieure, ce qui exclut la simulation. La **fugre dissociative** est un cas
+particulier.
+
+5 --- **Amnésie rétrograde focale** : déficit isolé de la mémoire rétrograde,
+surtout épisodique, sans trouble de la mémoire antérograde, de casue organique
+(et non psychogène comme dans le dernier trouble). Gradient temporel, avec
+préservation des vieux souvenirs.
+
+#### 4.3.4. Simulation
+
+Les simulateurs sont des sujets qui se plaignent de leur mémorie pour éviter à
+des activités auxquels ils ne veulent pas faire face. Ils se plaignent
+généralement de tout oublier, mais est adapté au quotidien, sans désorientation.
+Se souvient généralement du clinicien. Déficits surtout autobiographiques, et
+donnent des réponses peu plausibles sur des questions de connaissances
+générales.
+
+En tests, bien meilleurs performances en reconnaissances qu'en rappel, sans
+indiçage. Tendance à échouer aux tests mnésiques très simples habituellement
+réussis par des amnésiques. Il faut avoir le plus de types d'informations
+possibles sur le patient. Diagnostic doit être posé avec prudence.
+
+#### 4.3.5. Rééducation des troubles de la mémoire
+
+Pour prendre en charge, on va essentiellement :
+
+- Instaurer des aides externes et structuration de l'environnement
+- Approches environnementales
+- Apprentissage de connaissances spécifiques et stratégies internes en se basant
+  sur les compétences résiduelles
+
+Les stratégies de réstauration sont rarement efficaces
+
+Bien comprendre les modes de récupération.
+
+<!-- cm11 -->
+
+## 5. Identification d'objets et agnosies visuelles
+<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-07 next=2026-12-08 -->
+
+### 5.1. Modèles de l'identification visuelle d'objets
+
+Identification visuelle d'objets est capacité à reconnaître visuellement un
+stimulus visuel. Ce n'est pas dénommer. On possède des modèles du traitement de
+l'information visuelle, avec des étapes, et des épreuves pour tester les étapes.
+2 grandes classes de modèles :
+
+- **Non-abstractifs** : identification des objets comme une réactivation de
+  l'ensemble des épisodes d'apprentissages. Peu utilisés en neuropsy
+- **Abstractifs** : accès à la signihfication se fait par activation de ???
+
+Ce dernier se base sur une construction unitaire de la mémoire : il y a un seul
+stock, contenant des traces dans leur intégralité. Pas d'abstrait ou
+conceptualisation, le sens n'est pas stockée de manièr permanente sous unite de
+sens. Identifier serait ré-évoquer l'enseble /dfsad;f;kl asd;klf as;dlkkl; ?
+
+On a donc une banque de données d'épisodes, qui seraient chacun un pattern
+multimodal d'activation de propriétés sensorielles primitives. La situation
+actuelle activerait l'ensemble des traces mnésiques proportionnellement à la
+similiarité avec l'eépisode actuel. Elle renvoie un écho qui correspond à
+l'ensemble des activation des propriétés sensorilles activités par l'épsiodes
+actuel :
+
+2 caractéristiques del 'écho :
+
+- Intensité : fonction de l'activation totale de la mémoire
+- Contenu : partie commune à toutes les traces activées.
+  - 1 seule trqace activeee ; un souvenir épisodique
+  - Si beaucoup de traces : seul ce qui est commun ressort de manière
+    décontextuallisé, donne une connaissance sémantique
+
+Cet écho est réinjecté : le sens n'est pas figé les souvenirs ont donc des
+processus dynamiques. Le sens n'est jamais stocké, il se modifie à chaque écho.
+
+Dans ces modèles, on modélise donc l'identification visuelle par :
+
+- Situation actuelle
+- Activation de traces similaires
+- Écho : caractéristique commune à toutes les traces activeees //
+
+### Les modèles abstractifs
+
+Reconnaître un objet est accéder a des unités symboliques, stockées en mémoire
+sémantiques, et abstraites den os expéreinces antérieures. C'est le modèle qu'on
+connait avec traitement perceptif permettant d'activer des unités de sens. Donc
+3 grandes étapes : perception, reconnaissance de la forme, identification. Ces
+étapes sont divisbles en différents processus.
+
+#### Traitement perceptif :
+
+1. Traitement sensoriel : le cerveau extrait des caractéristqiues de bas niveau
+   aux étapes précoces.
+2. Processus perceptifs précoces : rraitement des cdarctérsitqies élémentaires
+   de la forme, ou primitives visuelle. Peut être fait à différentes échelles
+   spatiales (local et glboal)
+
+Ça donne des représentations indépendantes, constitutées par les primitives
+visuelles
+
+**Processus intermédiaires** permettent de coder les relations entre les traits
+détéctés et permettent de coordoner forme locale et globale en un tout
+structuré, et souvent dépendant du point de vue (souvent appelé "2.5D"). Il
+permet les mécanismes de discrimination figure/fond
+
+**Proceessus tardifs** permettent de construire une représentation invariante,
+en 3D, indépendante du point de vue. Permet la constance de la forme. Traitement
+des constances perceptives.
+
+#### Traitements associatifs :
+
+Le roduit du traitement percpetif doit contacter une représentation qui spécifi
+les caractéristiques physiques de l'objet apelé "représentation structurale" ou
+"pictogene" : représentation prototypique de l'apparence des objets connus.
+
+//
+
+Identification : activation de la répreésentaiotn sßemantique qui permet l'accès
+à la représentation sémantique correposndant à l'objet, stockée en mémoire
+sémantique. Impossible d'écouter y'a des bruits d'enfants désolé les gars.
+
+<!-- FIX: le diapo du modèle du téléphone -->
+
+Mémoire sémantique est un stock d'unités symboliques abstraites. Comment
+sont-elles organisées ? On sait pas trop et y'a une grosse controverse. A-t-on
+un seul gros stock ? Est-ce qu'ils contient plusieurs stocks ?
+
+Il y aurait un système sémantique verbal, et un visuel, qui sont en relation. Ce
+qui argumente ça sont les déficits sémantiques modalités-spécifiques : présenter
+une image de chian ne provoque pas de reconnaissance, mais mot si. Ça laisse
+penser que image et mot ne donne pas accès au même stock. D'autre ont répondu
+que ça pourrait plutôt être un problème d'accès. Pour ces auteurs, la mémoire
+sémantique serait multisensorielle et donc un stock unique,
+
+Ils vont donc interroger son organisation, car il est dur d'envisager un stock
+si gros et non organisé. On observe en pathologie des déficits
+catégorie-spécifique, quelque soit la modalité d'entrée, certains patients
+perdent les connaissances de certaines catégories uniquement. Problème : ces
+déficits ne tinnent pas compte des frontières catégorielles, mais plutôt des
+propriétés.
+
+Il y aurait donc des propriétés plus visuelles, et d'autres fonctionnelles. Les
+concepts seraient donc représentés par activation d'un sous-ensemble de ces
+propriétés. Lesp ropriétés n'auraien tpas le même poids dans la représentaiton
+des concepts des diffeerents catégories.
+
+### Agnosies visuelles
+
+C'est un touble de l'identification visuelle de stimuli connus, en l'absence
+d'un trouble sensorielle élémentaire, d'un déficit attention ou d'un trouble
+cognitif généralisé.
+
+- L'agnosie aperceptive est un déficit de l'identification visuelle dû à un
+  trouble du traitement perceptif. Impossibilité de construire une
+  représentation pereptive correcte
+- Agnosie associative : déficit de l'identification visuelle dû à une
+  impossibilité d'associer ?? ? ? ? ? ?//
+
+Il existe des modèles plus fins proposés sur le modèle H&R qui distnigue :
+
+- Agnosie aperceptive
+  - Agnosie de lafrome
+  - Agnosie intégartive
+  - Agnosie de transformation
+- Agnosie assocaitive
+  - Perte des RSS
+  - Agnosie d'accès sémantique
+  - Agnosie asémantique
+
+Avant de parler d'agnosie, il faut variment vérifier qu'il y a échec de
+l'identification des choses ivsuelles. On peut avoir trouble du traitment visuo
+spatial sans agnosie.
+
+Définition a 2 critères essentiels :
+
+- Critère dinclusion : trouble d'identification
+- Critère d'exclusion : absence de troubles sensoriels ou duomins leur
+  insuffisance à rendre compte à eux seuls du déficit
+
+Étapes de la démarche :
+
+1. Mettre en valeur trouble d'identification visuelle. Le patient échoue dans
+   une tâche de dénomination. Diagnostique différentiel important avec
+   l'aphasie, souvent co-occurents. Donc mimer l'objet peut pas être pris comme
+   identification. Donc ni dénomination ni déonstration de l'uitlsation d'objets
+   sont suffisant pour permettre ???. on doit passer par des tests non-verbaux
+   comme test d'appriment. Ils peuvent être fonctoinnels, d'identité. Si un des
+   tests est échoué, on peut parler d'agnosie visuelle, mais n'en précise pas le
+   type <!-- FIX: diapo test d'appariement -->
+2. Écarter un trouble sensoriel élémentaire. On utilise test de dépistage de
+   détection de forme : images bruyantes où il faut deetecter une lettre. Pas de
+   base théorique. Il faut que ce test soit réussi car ça veut dire que les
+   traitements de bas-niveaux vont bien, il "voit bien".
+
+On va maintenant étudier chaque étape du modèle du traitement de
+l'identification visuelle :
+
+<!-- FIX: diapo agnosies aperceptives téléphone violet -->
+
+Associative / aperceptive ?
+
+- Plainte : aperceptives se plaignent de perte d'acuité. Déficit limité à la
+  vision. <!-- FIX: diapo 1ere etape de la caractérisation d'une agnosie... -->
+
+Ne pas connaître par cœur les tests, on peut inventer, mais il faut savoir faire
+ces évaluations.
+
+<!-- FIX: diapo de toutes les étapes de l'agnosie -->
+
+//
+
+Dissociation catégorielles :
+
+//
+
+### Prosopagnosie
+
+Trouble d'identification d'un visage singulier. On ne sait pas attribuer une
+identité. Pas de familiaritee des gens qu'il connait. Diagnostique différentiel
+avec l'anomie des noms propres (ou prosopanomie), où le patient ne peut pas
+donner le nom d'individus mais fournit des informations biographiques correctes.
+
+Différent types :
+
+- Congénitale / dévelopementale
+- Progressive
+- Acquise (par lésion, la plus courante)
+
+Lésions bilatérales du cortex occipito-temporal.
+
+//
+
+Quelles questions posent la prosopagnosie pour la neuropsychologie cognitive ?
+
+- La percpetion et identification des viasges peut-elle être attiente
+  sélectivment
+
+//
+
+L'existence de ce troule spécifique suggère que le visage est un stimulus visuel
+spécifique. //
+
+Certains disent que c'est pas un trouble de l'identification des visages, mais
+l'ide;//
+
+questions type examen prises en photo
+
+Il faut réussir a bien traduire symptomes en langage neuropsycho. Il faut non
+seulement faire une liste, mais faut faire lien avec grand syndromes etc
+
+--------------------------------------------------------------------------------
+
+![Points communs entre les aphasies](/assets/points_communs_aphasies.png){#fig-aphasies}

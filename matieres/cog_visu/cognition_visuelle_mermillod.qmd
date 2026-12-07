@@ -8,6 +8,7 @@ tags: []
 # Partie I - M. Mermillod
 
 ## Présentation
+<!-- srs: stage=4 ease=2.65 interval=49 lapses=0 created=2026-09-08 last=2026-11-10 next=2026-12-28 history=2026-09-09:g, 2026-09-14:g, 2026-09-28:g, 2026-11-10:e -->
 
 Cours partagé avec Eve où on va parler de plein de choses, un peu complexe et
 technique, qui permet de comprendre le système visuel humain et créer des

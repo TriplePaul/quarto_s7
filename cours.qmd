@@ -1,16 +1,28 @@
 ---
+toc: false
 listing:
+  sort: false
   id: notes-listing
-  type: grid
+  type: default
   contents:
+    - "neuro_partie_neuro.qmd"
+    - "neuro_partie_psycho.qmd"
+    - "cognition_visuelle_mermillod.qmd"
+    - "cognition_visuelle_dup.qmd"
     - "dev_cog.qmd"
     - "dev_cog_nombre.qmd"
-    - "*dup.qmd"
+    - "modele_memoire_cours.qmd"
+    - "modele_memoire_moulin.qmd"
 ---
 
 # Cours
 
-Ici les cours qui sont à jour et correctement formatés :
+::: {.callout-important}
+Certaines parties du cours sont directement tirées de ceux du drive (merci bcp à
+eux)
+:::
+
+Ici les cours qui sont à jour et correctement formatés :
 
 ::: {#notes-listing}
 :::

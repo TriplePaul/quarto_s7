@@ -1,5 +1,5 @@
 ---
-toc-location: right-body
+toc-location: right
 ---
 <!-- sourc : 4_dev_cog.md -->
 
@@ -52,7 +52,16 @@ position est qu'on met les unités à droite, puis dizaines à gauche, et centai
 encore à gauche etc. Les arabes vont après diffuser ces chiffres dans le reste
 du monde.
 
-## 2. Approche structuraliste du nombre (Piaget)
+--------------------------------------------------------------------------------
+
+## 2. Approche structuraliste du nombre
+
+Approche structuraliste (Piaget) : l'enfant doit construire ses structures
+cognitives, qui suivent toujours des mêmes règles. À la différence de
+[l'approche fonctionnaliste](#approche_fonctionnaliste), il part de la
+définition du nombre donnée par les mathématiciens, et met au point des épreuves
+pour tester l'acquisition de ses axiomes. Les "**structures**" sont les outils
+de la logique.
 
 On a deux types de nombres : le **nombre ordinal** repose sur sériation et de
 relations asymétriques entre les quantités. Le **nombre cardinal** est la
@@ -69,9 +78,13 @@ la sériation, et cardinal l'inclusion des classes. Il va aussi étudier le
 développement de la conservation du nombre. Le nombre d'éléments d'un ensemble
 est identique quelque soit la disposition spatiale des objets qui le compose.
 
+### 2.1. La conservation du nombre
+
 **Épreuve des jetons** : on présente une ligne de jetons à l'enfant, on demande
 "est-ce qu'il y a la même chose de jetons dans les deux lignes ?"
 
+::: {.columns}
+::::: {.column width="50%"}
 - Intuition simple : 4-5 ans
 - 5-6 ans : intution articulée par correspondance terme-à-terme, mais si on
   écarte ou ressere les jetons et qu'on pose la question ils pensent qu'ils y en
@@ -80,6 +93,19 @@ est identique quelque soit la disposition spatiale des objets qui le compose.
   rien enlevé ni ajouté »), de réversibilité (« on peut remettre les jetons
   comme avant »), de compensation (« la ligne est plus longue mais les jetons
   sont plus espacés »)
+:::::
+
+::::: {.column width="50%"}
+![](/assets/jetons_arguments.png){width=70%}
+:::::
+:::
+
+Permet de comprendre le **principe de conservation** : le nombre doit demeurer
+identique quelle que soit la disposition spatiale des objets qui le composent.
+Ce principe est la condition permettant que les opérations suivantes soient
+stables. Le nombre est la synthèse de ces deux prochaiens opérations.
+
+### 2.2. Le nombre ordinal
 
 **Épreuve de sériation** : ranger des baguettes de la plus petite à la plus
 grande. 3 niveaux de réussite :
@@ -94,24 +120,35 @@ grande. 3 niveaux de réussite :
   - Algorithme extremum : met les plus extrêmes en premier
   - Insertion : compare les baguettes en paires
 
-Ça lui permet de comprendre le **principe de transitivité** : si A < B et B < C
-alors A < C.
+Ça lui permet de comprendre le **principe de transitivité** : si A < B et B < C
+alors A < C. Le nom transitivité est choisit pour indiquer que la relation A-C
+"traverse" l'intermédiaire B.
 
+### 2.3. Le nombre cardinal
+
+::: {.columns}
+::::: {.column width="67%"}
 Épreuve de **classification et de quantification de l'inclusion des classes**.
 On prend une classe (fleurs) avec deux types de fleurs (rose et marguerite). On
 vérifie qu'il sait bien que les deux sont des fleurs. On va mettre plus de
 marguerites que de roses. On lui demande de comparer le nombre de marguerites
 aux nombres de fleurs.
+:::::
+
+::::: {.column width="33%"}
+![](/assets/epreuve_roses.png){width=70%}
+:::::
+:::
 
 Pour construire les classes logiques, l'enfant doit comprendre la relation entre
-compréhension et extension : les critères d'une classe et les objets qu'elle
-contient. Ces deux aspects varient en sens inverse : plus on ajoute de critères,
-plus la classe est restreinte (« fleur » a une extension large, « rose » une
+compréhension et extension : les critères d'une classe et les objets qu'elle
+contient. Ces deux aspects varient en sens inverse : plus on ajoute de critères,
+plus la classe est restreinte ("fleur" a une extension large, "rose" une
 extension étroite).
 
-- **Compréhension** : ensemble des propriétés (ressemblances et différences) qui
-  définissent la classe, c'est-à-dire les critères auxquels on reconnaît qu'un
-  élément en fait partie.
+- **Compréhension** ou intension : ensemble des propriétés (ressemblances et
+  différences) qui définissent la classe, c'est-à-dire les critères auxquels on
+  reconnaît qu'un élément en fait partie.
 - **Extension** : ensemble des éléments qui satisfont ces critères, autrement
   dit la classe elle-même, dans sa portée.
 
@@ -124,15 +161,19 @@ peut réussir 2 opérations :
 - **Dissociation** : B - A' = A
 
 Donc pour Piaget, qui s'intéresse à la logique, il y a 3 opérations nécessaires
-à la logique du monde. Décomposer les nombres est très important pour le calcul,
-il faut que l'enfant réussisse ces épreuves.
+à la logique du monde : la conservation, sériation, et inclusion. Décomposer les
+nombres est très important pour le calcul, il faut que l'enfant réussisse ces
+épreuves.
 
 <!-- sourc : 6_nombres.md -->
 
-## 3. Approche fonctionnaliste
-<!-- srs: stage=1 ease=2.50 interval=1 lapses=0 created=2026-11-30 last=2026-11-30 next=2026-12-01 history=2026-11-30:g -->
+--------------------------------------------------------------------------------
 
-### 3.1. Analyser de l'activité de dénombrement
+## 3. Approche fonctionnaliste {#approche_fonctionnaliste}
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-30 last=2026-12-07 next=2026-12-22 history=2026-11-30:g,2026-12-01:g,2026-12-07:g -->
+<!-- deck: ii_dev_cog_nombre__3_approche_fonctionnaliste.md -->
+
+### 3.1. Analyse de l'activité de dénombrement
 
 Cette approche s'intéresse à la fonction des comportements de nombre.
 
@@ -154,7 +195,7 @@ On fait une expérience pour observer comment ça se passe chez les petits enfan
 - Effet de la manipulation (meilleure performance quand peuvent toucher les
   objets)
 
-![](/assets/2026-11-24-21-07-08.png)
+![](/assets/2026-11-24-21-07-08.png){width=50%}
 
 **Conclusion** : le dénombrement met en jeu d'**autres activités que la simple
 énumération des nombres** (pointage, contrôle visuel). De plus, la possibilité
@@ -183,6 +224,8 @@ dire si le comptage est correct ou non.
 ![Pseudo correct : juste, mais c'est pas le comptage habituel (compte de droite à G par ex) = réussit plutôt bien : détecte tous les correct et une bonne partie des
 pseudo correct et incorrect.](/assets/2026-11-24-21-06-26.png)
 
+<!-- WARN: attends donc c'est vraiment ça la conclusion ? -->
+
 Conclusion : l'**activité de dénombrement est susceptible d'être analysée et
 dissociée en composantes plus élémentaires** (voir les 5 principes). Ces
 composantes concernent au moins :
@@ -204,7 +247,8 @@ tâche ou de la compétence qui manque chez l'enfant.
 
 ### 3.2. Les principes du comptage
 
-Les 5 principes fondamentaux de comptage (Gelman, 78) :
+De ces trois composantes, on a fait 5 principes fondamentaux de comptage
+(Gelman, 78) :
 
 - Principe d'**ordre stable de la chaîne verbal** : les mots nombres doivent
   être engendrés dans le même ordre à chaque comptage
@@ -308,7 +352,9 @@ perfs**.
 
 **Théorie des principes après** (ou des procédures d'abord) : les principes
 seraient progressivement abstraits d'une pratique répétée des procédures de
-dénombrement acquises par imitation.
+dénombrement acquises par imitation. Au début, l'enfant ne comprend pas trop
+l'activité et apprend par imitation, puis il comprend les principes qu'au fur et
+à mesure de la praitique (d'où le nom de la théorie).
 
 Ce qu'il faut retenir : Travaux de Gelman très influents et importants.
 Complémentarité sur Piaget, car pas la même logique. Mis l'accent sur
@@ -317,6 +363,8 @@ de principes.
 
 Aujourd'hui en test de dyscalculie : épreuve de logique, épreuve avec les
 principes de Gelman.
+
+--------------------------------------------------------------------------------
 
 ## 4. Que faut-il privilégier dans les apprentissages (activités logico-mathématiques ou activités numériques) ?
 
@@ -341,8 +389,11 @@ l'épreuve de conservation le groupe numérique avance plus vite que le groupe
 logique. On peut donc conclure que faire des travaux juste centrés sur la
 logique ne sont pas si pertinentes que ça.
 
+--------------------------------------------------------------------------------
+
 ## 5. Nombres et langage
-<!-- srs: stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-14 last=2026-11-20 next=2026-12-06 history=2026-11-14:e, 2026-11-17:g, 2026-11-20:g -->
+<!-- srs: stage=2 ease=2.65 interval=6 lapses=0 created=2026-11-14 last=2026-12-06 next=2026-12-12 history=2026-11-14:e,2026-12-06:g -->
+<!-- deck: i_dev_cog_nombre__5_nombres_et_langage.md -->
 
 Le nombre est un apprentissage qui se fait dans une culture donnée. Les nombres
 vont donc être rencontrés par l'enfant dans différents contextes :
@@ -384,6 +435,8 @@ pas les mêmes à l'oral qu'à l'écrit, d'où les problèmes de transcodage, pa
 exemple écrire "1002" quand on demande "102".** En chinois la chaîne verbale est
 beaucoup plus logique, ce qui les avantage.
 
+--------------------------------------------------------------------------------
+
 ## 6. Procédures de quantification
 
 ### 6.1. Dénombrement et subitizing
@@ -407,7 +460,6 @@ nombres ?** Par le comptage ou le subitizing ? On fait 2 tâches sur enfants de 
 - Dans une première tâche, la **présentation est simultanée,** les collections
   sont présentées rapidement sur un écran d'ordinateurs. L'enfant doit dire
   combien il y a de points.
-
 - La seconde, en **présentation successive**, les éléments sont présentés
   séquentiellement. L'enfant doit compter les points au fur et à mesure de leur
   présentation et ensuite indiquer combien il y en a.
@@ -466,8 +518,11 @@ inversement. Mais on constate une différence entre les individus qui ne vont pa
 du tout à l'école et ceux qui n'y vont pas (chez des enfants d'amazonie). Chez
 les premiers, la précision de l'approximate number sense.
 
+--------------------------------------------------------------------------------
+
 ## 7. Nombre, quantité et espace
-<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-14 last=2026-11-20 next=2026-12-04 history=2026-11-15:g, 2026-11-16:g, 2026-11-20:g -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-14 last=2026-12-04 next=2026-12-10 history=2026-11-15:g,2026-12-04:g -->
+<!-- deck: i_dev_cog_nombre__7_nombre_quantite_et_espace.md -->
 
 ### 7.1. Effets Stroop
 
@@ -527,9 +582,13 @@ quantité et du nombre :
 
 ![](/assets/Pasted image 20261115151847.png)
 
+--------------------------------------------------------------------------------
+
 ## 8. Modèles développementaux
 
 Pas à apprendre par cœur donc je relis même pas bonne chance
+
+--------------------------------------------------------------------------------
 
 ## 9. Calcul
 
@@ -616,6 +675,8 @@ réponse pour $6 \times 7$ parmi 4 propositions. Tout le monde n'a pas la même
 sensibilité à l'interférence, ce qui va pénaliser certains à l'apprentissage des
 tables.
 
+--------------------------------------------------------------------------------
+
 ## 10. Approche neuropsychologique
 
 ### Modèle du triple code
@@ -656,8 +717,11 @@ On leur a évalué :
 Résultats : dans l'écriture du nombre, QD est le meilleur prédicteur, mais pour
 la quantité, score neuropsy.
 
+--------------------------------------------------------------------------------
+
 ## 11. Le nombre chez le bébé
-<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-01 next=2026-12-02 -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-01 last=2026-12-03 next=2026-12-09 history=2026-12-02:g,2026-12-03:g -->
+<!-- deck: ii_dev_cog_nombre__11_le_nombre_chez_le_bebe.md -->
 
 ### 11.1. Méthodes d'études comportementales chez l'enfant
 
@@ -790,7 +854,7 @@ Aussi avec abeilles ça marche.
 Expérience de Wynn montre que les bébés savent faire des calculs précis. On
 présente un petit théâtre sur lequel il se passe des évènements. À la fin des
 évènements, il peut se passer un événement possible (l'écran révèle autant de
-peitts gars que si ça avait fait une addition normale, donc 2) ou impossible
+petits gars que si ça avait fait une addition normale, donc 2) ou impossible
 (1). On fait la même chose pour la soustraction. On a vérifié que le bébé n'a
 pas de préférence spontanée pour un stimulus.
 
@@ -817,3 +881,112 @@ donc faire le calcul précis 1 + 1 = 2. Ça ne remet pas totalement en question
 que les bébés savent faire du calcul précis, car il y a dans cette tâche le
 traitement de l'information qui est assez difficile. Mais ça reste un gros
 argument contre.
+
+<!-- cm 10 -->
+
+--------------------------------------------------------------------------------
+
+## 12. Trouble spécifique des apprentissages en mathématiques (TSAM)
+
+Décalage de deux années scolaires dans les savoirs et savoir-faire de l'enfant
+dans le domaine numérique, alors que ses capcités intellectuelles sont normales,
+il a fréquenté régulièremnt (ou suffisamment) l'école, il est indemne de
+troubles envahissants du dévelopement, ses capacités dans les autres matièrs
+scolaires (lecture, écriture, connaissances générales) sont globaement
+concordantes avec son âge et la classe qu'il fréquence (Mazeau, 2003).
+
+Sauf qu'en principe trouble spécifique veut dire dans un domaine et pas les
+autre. Donc l'enfant dyscalculique ne doit pas être dyslexique ou dysphasique,
+etc. Sauf qu'en pratique il y a beaucoup de comorbiditéu dyscalculie secondaire
+à un autre trouble
+
+Dans le DSM-V , c'est l'ensemble de problèmes caractérisés par des difficultés à
+traiter des données numériques, à apprendre des faits arithmétiques et à
+réaliser des calculs exacts et fluide.
+
+- A : Difficultés à apprendre et à utiliser des compétences scolaires ou
+  universitaires avec symptômes 1 et/ou 2.
+  1. Difficultés à maitriser le sens des nombres, les données chifrées ou le
+     calcul
+  2. Difficultés avec le raisonnement mathématique. Persistance pendant au moins
+     6 mois malgré la mise en place de mesure ciblant ces difficultés (critère
+     surtout évalué par les orthophonistes, peu par les psychologues)
+- B. Performances scolaires perturbées nettement en dessous du niveau escompté
+  pour l'âge chronologique. Interférence de façon significative avec
+  performances scolaires, répercussion sur actxivités quotidiennes.
+- C. Début des difficultés au cours de la scolarité
+- D. Les difficultés ne peuvent pas être mieux exlpiquées par le handicap
+  intellectuel, l'acuité visuelle ou auditive non corrigée, les troubles
+  neurologiques ou mentaux, le trouble psychosocial, le manque de maîtrise de la
+  langue d'enseignement scolaire, la pédagogie inadéquate de l'enseignement
+
+Catégorisation de la sévérité du trouble :
+
+- Léger (compensation possible avec aménagements)
+- Moyen (nécessité d'avoir recours à une intervention spécialisée et intensive)
+- Ou grave (même avec interventions et aménagements, difficulté pour réaliser
+  des tâches requérant des mathématiques)
+
+Types de difficultés :
+
+- Avec les faits arithmétqiues, notament mémorisation des résultats
+- Difficultés dans le traitement numérqiue : symbolique, écriture et lecture des
+  nombres, transcodage
+- Difficultés de type procédural : maîtrise des algorithmes, résolution des
+  opérations écrites, planification et exeecution de calculs complexes
+- Difficultés visuo-spatiales : dénombrement, maîtrise du système positionnel,
+  alignement des chiffres dans les opérations écrites
+- Difficultés attentionnelles séquentielles : apprentissage et resitution des
+  faits arithmétiques, fautes dans algorithmes
+
+Comorbidités : troubles d'apprentissage de la lecture, trouble de l'attention
+
+Origines possibles :
+
+- Genétiques
+- Facteurs cognitifs generaux ou spécifiques
+- Dysfonctionnemnet neurologique (sillon intraparietal imlpique dans le
+  traitemnet de la magnitude des nombres)
+- Syndrome d'alcoolisation foetale
+
+Types de dyscalculies :
+
+- Primaire ou pure : relative au sens du nombre, deux hypothèses. Difficultés
+  dans apprentissages. 2 types correspondants aux grandes hypotheses :
+  - Sur nombre approximatif, noyau central des maths
+  - Déficit d'accès : système approximatif préservé, mais sait pas relier nombre
+    symoblique a quanittes.
+
+On peut différencier ça avec épreuve du nuage de points, et ligne numérique.
+Pour chaque hypothèse. Si enfant à mauvaise représentation de la magnitude des
+nombres, alors on peut penser à une dyscalculie primaire
+
+Dyscalculies secondaires sont consécutives à d'autres troubles. Dans la primaire
+c'est le nombre, ici c'est autre hcose pouis le nombre.
+
+Différences entre difficultés d'apprentissgae tarnsitoires et troubles durables.
+Tedi MATHS.
+
+TEDI-MATH : six facettes des compétences numériques sont examinées PAS A
+APPRENDRE MAIS SAVOIR CE QUE CA MESURE ET DSNS QUOI CA SINSCRIT :
+
+- Comptage : degré de maitrise de la séquence verbale numérique
+- Épreuve de compréhension du système de numération évaluée par quatre groupes
+  d'épreuves qui étudient le système numérique aravbe, le système numérique
+  oral, le système en vase 10 et le transcodage
+- Dénombrment : évaluent les cinq principes decirts par Gelman et Gallistel
+- Opéraations logiques piagétiennes évaluées dans des situatinos psécifiquement
+  numériques
+- Esimtaiton des grandeurs évaluée par une épreuve de coimparaison de aptterns
+  de ponits et une épreuve d'appréciation de l'aacceart relatif de deux nombre
+  pa rappoart à un cible
+- Oérations addition soustraction multiplciations
+
+Différences dans le domaine du nombre et du calcul (oe nombre est au milieu)
+
+<!-- FIX: DIAPO VERTE -->
+
+faut identifier la cause des sypmtomes observes pour prendre le probleme a la
+racine et pas multiplier les prises en charge
+
+soyez attentifs aux jsp quoi

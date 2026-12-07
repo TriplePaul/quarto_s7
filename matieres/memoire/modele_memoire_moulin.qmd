@@ -1,27 +1,32 @@
 ---
 id: modele_memoire_moulin
-aliases: []
-tags: []
+toc-depth: 4
 ---
-<!-- source: 1_chris_moulin.md -->
+<!-- source : 1_chris_moulin.md -->
 
 # Partie II - Mémoire Épisodique
+
+::: {.callout-note}
+Estimation de l'intégrité de la prise de note :
+
+`------------x-------` (mouais)
+:::
 
 Partie de l'examen où on regarde et explique les données d'une expérience, puis
 synthèse où on rédige quelque chose sur un thème. Exemples sur moodle.
 
 ## Introduction
-<!-- srs: stage=4 ease=2.65 interval=53 lapses=0 created=2026-10-16 last=2026-11-19 next=2027-01-11 history=2026-10-21:g, 2026-10-27:g, 2026-10-30:e, 2026-11-19:g -->
+<!-- srs : stage=4 ease=2.65 interval=53 lapses=0 created=2026-10-16 last=2026-11-19 next=2027-01-11 history=2026-10-21:g, 2026-10-27:g, 2026-10-30:e, 2026-11-19:g -->
 
-### i. La mémoire épisodique : définitions
+### i. La mémoire épisodique : définitions
 
-Important : l'organisation de la MLT qu'on connaît n'est pas un modèle, car ça
+Important : l'organisation de la MLT qu'on connaît n'est pas un modèle, car ça
 ne fait pas de prédictions.
 
-Les définitions de la mémoire :
+Les définitions de la mémoire :
 
-- Basé sur les **contenus** : la mémoire épisodique et sémantique sont 2 stocks
-  différents : le dernier de choses générales, et le premier, un stock des
+- Basé sur les **contenus** : la mémoire épisodique et sémantique sont 2 stocks
+  différents : le dernier de choses générales, et le premier, un stock des
   évènements personnellement vécus.
 - Basé sur les processus de récupération, particulièrement basé sur les
   **sentiments liés à la récupération**. Proposé par Tulving, qu'on a avec la
@@ -31,24 +36,24 @@ Les définitions de la mémoire :
   mémoire pour la qualifier.
 
 Mémoire implicite/explicite se différencie sur le mode de récupération. Incident
-revient au test de mémoire indirect : dans un test explicite, on demande de
+revient au test de mémoire indirect : dans un test explicite, on demande de
 rappeler des mots appris dans une phase précédente. Implicite on fait implicite
 quois.
 
 ### ii. Quelques modèles
 
-3 gros processus dans la mémoire :
+3 gros processus dans la mémoire :
 
 - Encodage
 - Stockage
 - Récupération
 
-Mais pose problème pour la falsification : pour pouvoir mesurer l'encodage il
+Mais pose problème pour la falsification : pour pouvoir mesurer l'encodage il
 faut passer aussi par les 3 autres étapes.
 
 Test d'apprentissage et rétention des abbréviations sur un enfant, CJ, qui a une
 tumeur qui a affecté son hippocampe et sa mémoire épisodique. Sa sœur était le
-contrôle. On trouve un résultat surprenant : on a une courbe typique pour la
+contrôle. On trouve un résultat surprenant : on a une courbe typique pour la
 sœur, et une semaine 2 elle se souvient de la moitié de la liste. Mais pour le
 frère, il a autant d'informations à la fin de la session 1 qu'au début de la
 session 2. Cependant son apprentissage est beaucoup plus lent. Il peut tout de
@@ -62,10 +67,10 @@ jsute des connaissances, qui donne un maintien très stable car c'est de la
 mémoire sémantique et non épisodique. Ça explique les résultats précédents, il
 apprendrait tout avec la mémoire sémantique.
 
-Modèle d'Atkinson & Shiffrin :
+Modèle d'Atkinson & Shiffrin :
 
 Modèle abandonné mais toujours utilisé par certaines personnes. C'est très
-inspiré des ordinateurs : on à un transferet d'informations des registres
+inspiré des ordinateurs : on à un transferet d'informations des registres
 sensoriels vers la MLT. Organisation basée sur la durée de stockage.
 
 Ce modèle a été appuyé par l'observation de patients amnésiques déficients en
@@ -76,7 +81,7 @@ inversement.
 
 ![dfasdf](/assets/2026-10-21-12-23-39.png)
 
-- HM: MCT intacte, mais pas MLT, ce qui correspond très bien avec transfert
+- HM : MCT intacte, mais pas MLT, ce qui correspond très bien avec transfert
   d'informations, car il pourrait pas mettre dans le stock permanent
 - Patient KF à eu l'inverse
 
@@ -84,9 +89,9 @@ Il y aurait donc un encodage parallèle, et non sériel, pour la MCT et la MLT.
 C'est aussi probablement le cas pour la mémoire épisodique et sémantique. Ce
 modèle est malgré tout utile en clinique.
 
-### iii. Un point de départ : rappel et reconnaissance
+### iii. Un point de départ : rappel et reconnaissance
 
-La dyslexie à un profil très similaire : scores très bas en MCT chez certain
+La dyslexie à un profil très similaire : scores très bas en MCT chez certain
 patient, donc y'a pas qu'une question de stockage et registre. On observe bien
 ça dans les expériences de rappel de longues listes montrant les effets de
 primauté et récence.
@@ -98,13 +103,13 @@ Maladie d'Alzheimer, qui est récemment étudiée par les neuropsychologues, ét
 considérée comme une maladie faisant oublier les informations de manière
 accélérée, d'une conversation à l'autre. Cette vision a été testée et mise à
 l'épreuve avec nos modèles, mais pour expliquer ça il faut comprendre le
-fonctionnement de la mémoire lors du rappel de liste de mots :
+fonctionnement de la mémoire lors du rappel de liste de mots :
 
-- Effet de récence : mémoire primaire (MCT)
-- Effet de primauté : mémoire secondaire (MLT)
+- Effet de récence : mémoire primaire (MCT)
+- Effet de primauté : mémoire secondaire (MLT)
 
 L'attribution de ces mécanismes est justifié par la forme que prennent les
-réponses des participants lors de ces tâches : les mots récents sont répétés
+réponses des participants lors de ces tâches : les mots récents sont répétés
 dans l'ordre (fonctionnement de la boucle phonologique de la MCT), alors que ce
 n'est pas le cas pour les mots de primauté.
 
@@ -151,7 +156,7 @@ demande si c'est des mots utiles pour la survie que non je crois. On s'est servi
 de ces résultats comme preuve évolutionnaire de l'utilité de la mémoire
 épisodique
 
-**Modèle de la trace mnésique** : si on a suffisamment d'activation, on peut
+**Modèle de la trace mnésique** : si on a suffisamment d'activation, on peut
 reconnaître une information, et si on en a encore plus, on peut le rappeler.
 
 Pour tous types de mémoire, on a la disponibilité de quelque chose quelque part
@@ -169,24 +174,24 @@ on identifie une information comme anciennce dans la reconnaissance. La
 reconnaissanc est toujours mieux que la reconnaissance, et si on observe
 l'inverse, faut tout revoir.
 
-4 phases dans l'expérience de Tulving et Thomson 1973 :
+4 phases dans l'expérience de Tulving et Thomson 1973 :
 
-- Phase d'encodage : paires de mots ("hope HIGH")
-- Génération : indice de mots très proches, comme "how" pour "high", "lake" pour
+- Phase d'encodage : paires de mots ("hope HIGH")
+- Génération : indice de mots très proches, comme "how" pour "high", "lake" pour
   "water"
-- Reconnaissance : on montre les mots et demande d'entourer les mots si vu
+- Reconnaissance : on montre les mots et demande d'entourer les mots si vu
   pendant la phase d'encodage. 24% de ces mots sont entourés.
-- Rappel : indicee, avec indices de la premières phases
+- Rappel : indicee, avec indices de la premières phases
 
-Contexte est donc important pour la mémoire épisodique : le chevauchement entre
+Contexte est donc important pour la mémoire épisodique : le chevauchement entre
 encodage et test favorise les performances.
 
-<!-- source: 2_familiarite.md -->
+<!-- source : 2_familiarite.md -->
 
 --------------------------------------------------------------------------------
 
 ## 1. La familiarité
-<!-- srs: stage=4 ease=2.65 interval=42 lapses=0 created=2026-10-23 last=2026-11-28 next=2027-01-09 history=2026-10-26:e, 2026-10-30:g, 2026-11-10:g, 2026-11-28:g -->
+<!-- srs : stage=4 ease=2.65 interval=42 lapses=0 created=2026-10-23 last=2026-11-28 next=2027-01-09 history=2026-10-26:e, 2026-10-30:g, 2026-11-10:g, 2026-11-28:g -->
 
 ::: {.callout-note}
 Courbes ROC seront probablement à l'examen
@@ -197,22 +202,22 @@ Courbes ROC seront probablement à l'examen
 #### 1.1.1. Rappel théorique
 
 On va voir la familiarité, sur quoi on se base pour dire qu'on a déjà vu quelque
-chose. Il y a deux mécanismes principaux :
+chose. Il y a deux mécanismes principaux :
 
-- **Recollection** : récupération consciente d'un souvenir dans son contexte
-- **Familiarité** : processus automatique qui permet la reconnaissance sans
+- **Recollection** : récupération consciente d'un souvenir dans son contexte
+- **Familiarité** : processus automatique qui permet la reconnaissance sans
   récupération de détails contextuels associés
 
 Cette distinction est proposée pour la première fois par Adams (1967), qui
-cherchait à parler de processus perceptuels et conceptuels :
+cherchait à parler de processus perceptuels et conceptuels :
 
 - Différents processus perceptuels qui permettent de capter des signaux er faire
   du **matching**, comparer ce qu'on est en train de vior à ce qu'on a en
   mémoire, et si c'est fait, on a la familiarité. C'est sensé être très rapide,
   ascendant, de bas niveau, sans contexte.
-- Processus conceptuels : de haut niveau, conscient, raisonnement, etc.
+- Processus conceptuels : de haut niveau, conscient, raisonnement, etc.
 
-**Yonelinas** (2002) propose :
+**Yonelinas** (2002) propose :
 
 - Que la **familiarité** est une sensation subjective d'avoir déjà vu le
   stimulus, sans récupération explicite du contexte initial d'apprentissage.
@@ -234,82 +239,101 @@ cherchait à parler de processus perceptuels et conceptuels :
 :::
 
 ::: {.callout-tip collapse=true title="Lecture du grahpique"}
-*Tout cette explication est faite par IA car on y comprenait rien désolé :(*
+*Tout cette explication est faite par IA car on y comprenait rien désolé :(*
 
 **Comment lire les deux graphes (ROC).** Chaque courbe correspond à une
 expérience (Exp #1 à 11) et chaque point d'une courbe à un **critère de
 réponse** différent. Le critère est le seuil de preuve/confiance à partir duquel
-on répond « ancien » plutôt que « nouveau » : un critère conservateur fait dire
-« ancien » seulement quand on est très sûr (peu de réponses « ancien », vraies
-comme fausses) ; un critère libéral fait dire « ancien » dès qu'on ressent
-quelque chose (beaucoup de réponses « ancien », vraies comme fausses).
+on répond « ancien » plutôt que « nouveau » : un critère conservateur fait dire
+« ancien » seulement quand on est très sûr (peu de réponses « ancien », vraies
+comme fausses) ; un critère libéral fait dire « ancien » dès qu'on ressent
+quelque chose (beaucoup de réponses « ancien », vraies comme fausses).
 
-Le critère n'est pas une propriété du stimulus ni d'un essai isolé : c'est une
+Le critère n'est pas une propriété du stimulus ni d'un essai isolé : c'est une
 règle de décision propre au participant, qui peut varier chez la même personne
 selon la tâche, la consigne, les gains/pénalités, la fatigue ou le niveau de
-confiance. Il n'est pas observé directement : on l'infère à partir des hits et
+confiance. Il n'est pas observé directement : on l'infère à partir des hits et
 des fausses alarmes. Dans les graphes, chaque point correspond à un critère
-(souvent un niveau de confiance) ; l'axe x n'est pas le critère lui-même, mais
+(souvent un niveau de confiance) ; l'axe x n'est pas le critère lui-même, mais
 le taux de fausses alarmes qu'il produit. Chaque courbe est une expérience
-agrégée sur plusieurs participants : les points sont des moyennes de groupe pour
+agrégée sur plusieurs participants : les points sont des moyennes de groupe pour
 chaque critère.
 
-- **Axe x** : `P('yes'|new)`, le taux de fausses alarmes, c'est-à-dire la
-  proportion d'items nouveaux jugés « ancien ». C'est l'indice du critère : plus
+- **Axe x** : `P('yes'|new)`, le taux de fausses alarmes, c'est-à-dire la
+  proportion d'items nouveaux jugés « ancien ». C'est l'indice du critère : plus
   il est élevé, plus le critère est libéral.
-- **Axe y** : la proportion de réponses relevant du processus considéré
+- **Axe y** : la proportion de réponses relevant du processus considéré
   (familiarité à gauche, récollection à droite).
-- **Graphe de gauche** : familiarité. **Graphe de droite** : récollection.
+- **Graphe de gauche** : familiarité. **Graphe de droite** : récollection.
 
-**Pourquoi ces formes ?**
+**Pourquoi ces formes ?**
 
-- **Familiarité : courbe en arc (concave).** La familiarité est un signal
+- **Familiarité : courbe en arc (concave).** La familiarité est un signal
   continu, gradué. Les items anciens et nouveaux ont des distributions de force
   qui se chevauchent. Quand on rend le critère plus libéral, on accepte des
-  items de plus en plus faibles : on gagne des hits, mais on prend aussi des
-  fausses alarmes. Le compromis n'est pas linéaire : au début on gagne surtout
+  items de plus en plus faibles : on gagne des hits, mais on prend aussi des
+  fausses alarmes. Le compromis n'est pas linéaire : au début on gagne surtout
   des hits, ensuite surtout des fausses alarmes. Pouvoir se déplacer le long
   d'une courbe continue = signature d'un processus gradué.
-- **Récollection : courbe plate.** La récollection est un seuil tout-ou-rien :
+- **Récollection : courbe plate.** La récollection est un seuil tout-ou-rien :
   on récupère ou on ne récupère pas. Changer le critère de réponse ne change pas
-  la probabilité de récupérer ; ça ne fait varier que les réponses basées sur la
-  familiarité ou le guessing. D'où une ligne plate : l'estimation de
+  la probabilité de récupérer ; ça ne fait varier que les réponses basées sur la
+  familiarité ou le guessing. D'où une ligne plate : l'estimation de
   récollection est invariante au critère. C'est la signature d'un processus à
   seuil.
 
-Donc la forme n'est pas un détail : elle teste directement si le processus est
+Donc la forme n'est pas un détail : elle teste directement si le processus est
 gradué (familiarité) ou tout-ou-rien (récollection). Si la reconnaissance
 n'était qu'un seul signal de force, les deux graphes auraient la même forme.
 :::
 
 #### 1.1.2. Modèle intégratif de la mémoire
 
-Modèle intégratif de la mémoire à 2 composants clé :
+Modèle intégratif de la mémoire à 2 composants clé :
 
-- Système **représentationnel** :
-  - Stocke et reconstruit les traces mnésiques. Dommage de ce système =
+- Système **représentationnel** :
+  - Construit, stocke et reconstruit les traces mnésiques. Dommage de ce système =
     dégradation du contenu de la mémoire
-  - contient les sous-systèmes "cœurs" qui encodent et stockent les
+  - Contient les sous-systèmes "cœurs" qui encodent et stockent les
     représentations spécifiques
-- Système d'attribution/attention :
+  - Critique pour la **familiarité** : système "cœur" des entités, car elle
+    dépend principalement du sentiment de correspondance entre objet
+    actuellement perçu et représentation existente en mémoire
+- Système d'attribution/attention :
   - Plus haut niveau
   - Module l'utlisation des traces mnésiques en fonction de la tâche, des
     objectifs
   - Permet la réalisation des jugements explicites et la subjectivité des
-    expériences
+    expériences. C'est ce système qui permet le **sentiment de familiarité**,
+    qui sert à répondre aux tâches, à partir des signaux de fluence du système
+    représentionnel
+- Responsable de la **recollection** : système "cœur" relationnel (en jaune),
+  car nécessite de récupérer non seulement représentation de l'objet, mais aussi
+  relations le reliant à d'autres informations de l'expérience passée
 
 ![Bonne chance](/assets/modele_integratif_memoire.png)
 
 ![](/assets/pomme_de_pin.png)
 
+Donc dans cette tâche, le système représentationnel identifie la forme, texture
+et caractéristiques d'une pomme de pin. Ces informations sont utilisées par le
+système d'attribution, afin de décider si l'objet est familier ou non. Il
+utilise notamment la métacognition et des mécanismes de surveillance et
+décision. La fluence a ici un rôle particuiler : un traitement rapide peut
+donnner une impression de familiarité, mais cette impression ne signifie pas
+forcément que l'objet a déjà été rencontré. Confondre la familiarité avec
+fluence est ici source de fausses alarmes. Quand le système réussi à prendre en
+compte qu'il y a pas assez de fluence malgré le sentiment de familiarité, alors
+rejet correct.
+
 ### 1.2. Corrélats neuronaux de la familiarité
 
-**Système cœur des entités** (familiarité) : cortex périrhinal, enthorinal
+**Système cœur des entités** (familiarité) : cortex périrhinal, enthorinal
 antolatéral, occipito-temporal et temporal antérieur (réseau distribué). Ce
 système intègre les traces en une représentation compelxe et unique, se
 distinguant d'autres représentation stockées
 
-**Système "cœur" relationnel** (recollection) : centré dans l'hippocampe,
+**Système "cœur" relationnel** (recollection) : centré dans l'hippocampe,
 subiculum, corps mamillaires et noyaux antérieurs du thalamus. Encodage rapide
 de représentations détaillée de l'item associé à l'information contextuelle.
 
@@ -318,10 +342,10 @@ de représentations détaillée de l'item associé à l'information contextuelle
 #### 1.3.1. Effet de simple exposition
 
 Les signaux de fluence arrivent à nous, et le **système de distribution** doit
-faire une décision. Parler d'effet de **simple exposition** peut nous aider : la
+faire une décision. Parler d'effet de **simple exposition** peut nous aider : la
 simple présentation d'un stimulus peut provoquer une préférence accrue vers
 celui-ci. Le modèle de **fluence perceptive** propose que la fluence est
-attribuée selon le contexte de la tâche ; et le modèle de **fluence hédonique**
+attribuée selon le contexte de la tâche ; et le modèle de **fluence hédonique**
 propose que l'expérience de fluence est considérée comme intrinsèquement
 plaisante.
 
@@ -340,13 +364,13 @@ On fait une étude où on voulait tester qu'est-ce qui change dans la spécifici
 d'encodage avec le vieillissement, sachant que les capacités évoquées déclinent
 avec l'âge. Tâche de **Remember/Know** avec phase d'apprentissage, puis phase de
 test où on demande si c'est totalement nouveau, si c'est un peu familier, ou
-s'il s'en souvient :
+s'il s'en souvient :
 
-- Apprentissage : 48 images "visage + contexte"
-- Test : 72 images (même visage + contexte; même visage dans contexte différent;
-  nouveaux visage + contexte)
+- Apprentissage : 48 images "visage + contexte"
+- Test : 72 images (même visage + contexte ; même visage dans contexte
+  différent ; nouveaux visage + contexte)
 
-Prédictions :
+Prédictions :
 
 - Personnes âgées moins performantes en recollection
 - Récupération plus forte dans le même contexte en recollection
@@ -369,9 +393,9 @@ l'effet de simple exposition, il y a bien un matching, donc familiairité
 représentationnelle. Ça créé une fluence, mais pas forcément de **sensations
 phénoménologique de familiarité**, mais par exemple de préférence.
 
-Mais est-ce qu'on peut avoir l'un sans l'autre ? On peut manipuler sensation de
+Mais est-ce qu'on peut avoir l'un sans l'autre ? On peut manipuler sensation de
 fluence avec différentes tˆåches. On peut faire apprendre des listes de mots,
-puis ???.
+puis ???.
 
 Par exemple le changement de police peut jouer sur la familiarité à partir d'une
 différence perceptive. On peut interpréter à tord que police moins lisible = mot
@@ -388,32 +412,38 @@ present moment with an undefine past". Chris propose plutôt "the
 phenomenological e xperience of recognizing a current situation and the
 awareness that this feeling of recognition is inappropriate".
 
-2 familles de théories explicant l'origine du déjà-vu : bottom-up et top-down.
+2 familles de théories explicant l'origine du déjà-vu : bottom-up et top-down.
 
-- Bottom-up : quelque chose matcherai vraiment dans l'environnemnet avec quelque
+- Bottom-up : quelque chose matcherai vraiment dans l'environnemnet avec quelque
   chose en mémoire, mais trop diffuse pour vraiment déclencher reconnaissance
-- Top-down : rien dans l'environnement, mais juste des phénomènes neuronaux
+- Top-down : rien dans l'environnement, mais juste des phénomènes neuronaux
   spontanés para-hippocampiques
 
 --------------------------------------------------------------------------------
 
-<!-- source: 3_familiarite_suite.md -->
+<!-- source : 3_familiarite_suite.md -->
 
 ## 2. La récollection
-<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-10 last=2026-11-30 next=2026-12-14 history=2026-11-28:g, 2026-11-29:g, 2026-11-30:g -->
+<!-- srs : stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-10 last=2026-11-30 next=2026-12-14 history=2026-11-28:g, 2026-11-29:g, 2026-11-30:g -->
+<!-- deck : i_modele_memoire_moulin__2_la_recollection.md -->
 
 ### 2.1. Contexte théorique
 
 #### 2.1.1. Modèle BIC
 
-Le modèle "Binding of item and context" vient d'une revue de 30 études en
+Le modèle "**Binding of item and context**" vient d'une revue de 30 études en
 neuroimagerie, cherchant des corrélats neuronaux derrière familiarité et
-récollection :
+récollection :
 
-- Récollection : activité forte dans l'hippocampe et gyrus parahippocampique
+- Récollection : activité forte dans l'hippocampe et gyrus parahippocampique
   postérieur
-- Familiarité : activité forte dans le gyrus parahippocampique antérieur
+- Familiarité : activité forte dans le gyrus parahippocampique antérieur
   (**cortex périrhinal**)
+
+Il décrit, avec des corrélats neuronaux, les processus mis en œuvre pour
+récupérer une information et son contexte pour la récollection. Il s'appuie sur
+le système représentationnet du modèle intégratif de la mémoire pour fournir le
+"what", qu'il associe aux informations contextuelles :
 
 ![](/assets/modele_bic.png)
 
@@ -421,13 +451,13 @@ récollection :
 ::::: {.column width="50%"}
 On va tester ce modèle avec une étude où les participants doivent faire du
 rappel indicé d'associations objet-scène. Dans la phase test, pour chaque
-indice, faire un jugement parmis quatre : nouveau, familier, rappel remémoré,
-autres détails remémorés sans rappel de l'associé. Deux phases :
+indice, faire un jugement parmis quatre : nouveau, familier, rappel remémoré,
+autres détails remémorés sans rappel de l'associé. Deux phases :
 
-1. Apprentissage : 180 paires objets + scènes, 3.5 s par paires
-2. Test sous IRMf : 216 essais tests divisés en 6 blocs (indices : objets
+1. Apprentissage : 180 paires objets + scènes, 3.5 s par paires
+2. Test sous IRMf : 216 essais tests divisés en 6 blocs (indices : objets
    anciens, scènes anciennes, objet nouveaux, scènes nouvelles)
-3. Post-test: 144 essais similaires
+3. Post-test : 144 essais similaires
 :::::
 
 ::::: {.column width="50%"}
@@ -435,17 +465,17 @@ autres détails remémorés sans rappel de l'associé. Deux phases :
 :::::
 :::
 
-Résultats par région d'intérêt :
+Résultats par région d'intérêt :
 
 ![](/assets/hippocampe_bic.png)
 
 ![](../../assets/parahippocampe_bic.png)
 
 On voit que chaque objet avait sa propre scène. Mais ça ne ressemble pas à la
-vraie vie : on se retrouve souvent dans les mêmes contextes et on doit retrouver
+vraie vie : on se retrouve souvent dans les mêmes contextes et on doit retrouver
 des informations dans ces mêmes contextes. Comme retrouver notre voiture sur un
 parking particulier. Donc comment on fait pour distinguer des souvenirs issus du
-même contexte ? Il peut se produire des interférences quand des souvenirs
+même contexte ? Il peut se produire des interférences quand des souvenirs
 partagent des éléments de contextes.
 
 #### 2.1.2. Interférence et mémoire de source
@@ -454,21 +484,21 @@ L'**interférence** est le fait que des souvenirs partagent les mêmes indicse d
 récupération se font concurrence au moment du rappel, ce qui produit l'oublie ou
 des confusions. Elles sont rétroactives (RI) ou proactives (PI).
 
-On va utiliser une tâche de **rappel ou apprentissage par anticipation** : dans
+On va utiliser une tâche de **rappel ou apprentissage par anticipation** : dans
 un test de mémoire, on s'attend à des présentations des mots. Ici, on va devoir
-anticiper ce qu'il y aura par la suite : "est-ce que vous vous souvenez du mot
-qu'on a appris ?", "non on n'a pas appris", "ok normal c chat", et on continue
+anticiper ce qu'il y aura par la suite : "est-ce que vous vous souvenez du mot
+qu'on a appris ?", "non on n'a pas appris", "ok normal c chat", et on continue
 comme ça, et quand on refait un passage, on sait répondre vu qu'on a appris
 normalement. Au début, on n'a rien à anticiper, on a juste des trigrammes
 ("XCM", "KTQ"...). On fait 5 passage pour chaque liste.
 
 ![](/assets/trigrammes.png)
 
-La similarité de deux types de listes apprises (A et B) est manipulée :
+La similarité de deux types de listes apprises (A et B) est manipulée :
 
 ![Conditions d'interférences](/assets/conditions_trigrammes.png)
 
-Résultats :
+Résultats :
 
 - Effet du type d'interférence, plus élevé dans la condition rétroactive
 - Effet de la similarité des listes, plus élevé pour les listes similaires
@@ -480,44 +510,44 @@ contexte. On fait une tâche de mémoire d'items (reconnaissance, familiarité
 et/ou récollection) puis tâche de mémoire de source (ou quand et comment l'ai-je
 vu, surtout récollection).
 
-![](/assets/source_item.png){width=50%}
+![](/assets/source_item.png){width=80%}
 
 #### 2.1.3. Modèle intégratif de la mémoire
 
 ![](/assets/modele_integratif_memoire.png){width=70%}
 
 On peut donc distinguer dans ce modèle comment distinguer des souvenirs
-contextuellement similaires :
+contextuellement similaires :
 
-- À l'encodage :
+- À l'encodage :
   - Chaque entité reçoit une **représentation unique**, construite de façon
-    distribuée et hiérarchique
+    distribuée et hiérarchique, au sein du **système cœur des entités**
   - Chaque épisode (même proche d'un autre) reçoit **sa propre trace** dans
-    l'hippocampe
-- Au rappel :
-  - Récollection : une partie de l'épisode peut suffire à réactiver l'épisode
+    l'hippocampe, au cœur du **système cœur relationnel**
+- Au rappel :
+  - Récollection : une partie de l'épisode peut suffire à réactiver l'épisode
     complet
   - Les détails de l'épisode sont ensuite relayés vers le système d'attribution
-  - Décision finale : le **système d'attribution** (cortex préfrontal) juge la
+  - Décision finale : le **système d'attribution** (cortex préfrontal) juge la
     pertinence des détails récupérés
 
-Cependant ce qu'on a vu avant dépend de caractéristiques visuo-spatiales.
-Comment est-ce qu'on sépare les souvenirs en termes de temps ? On touche ici aux
-limites du modèle. On nous dit pas trop où est stocké le temps. Certains auteurs
-pensent qu'on a des régions spécifiques qui stockeraient le temps, d'autres
-pensent qu'il est distribué dans toutes les entités, qui permettrait de
-distinguer les souvenirs temporellement.
+Cependant, la formation de ces représentations dépend de caractéristiques
+visuo-spatiales. Comment est-ce qu'on sépare les souvenirs en termes de temps ?
+On touche ici aux limites du modèle. On nous dit pas trop où est stocké le
+temps. Certains auteurs pensent qu'on a des régions spécifiques qui stockeraient
+le temps, d'autres pensent qu'il est distribué dans toutes les entités, qui
+permettrait de distinguer les souvenirs temporellement.
 
 ### 2.2. Paradigmes expérimentaux
 
-#### 2.2.1. Paradigme "remember/know" (Tulving, 1985; Gardiner, 1988)
+#### 2.2.1. Paradigme "remember/know" (Tulving, 1985 ; Gardiner, 1988)
 
 On présente aux participants une liste de mots à mémoriser. Durant la phase de
 test, on leur demande d'identifier des items préalablement étudiés, parmis les
-distracteurs, selon deux types de jugements :
+distracteurs, selon deux types de jugements :
 
-1. "**Remember**" : indique que le participant se souvient du contexte
-2. "**Know**" : sentimenet de familiarité sans récupération explicite des
+1. "**Remember**" : indique que le participant se souvient du contexte
+2. "**Know**" : sentimenet de familiarité sans récupération explicite des
    détails contextuels précis
 
 On va voir ce paradigme dans une étude de Davidson qui veut comparer les
@@ -526,50 +556,50 @@ phase d'apprentissage de mots, puis de test après 10 minutes, où ils
 auto-évaluent leur réponse remember/know/new aux mots présentés. Récollection
 pas de différence, mais familiarité les sains ont des meilleurs scores. Mais il
 y a plusieurs problèmes avec cette étude, surtout avec le fait de faire une
-auto-évaluation des réponses :
+auto-évaluation des réponses :
 
 1. Classification subjective (mesure indirecte)
 2. Critères personnels variables
 3. Des patients cérébrolésés peuvent avoir des souvenirs très précis mais faux
-4. Suejts sains peuvent avoir des souvenirs vifs et détaillés qu'ils non jamais
-   vus
+4. Suejts sains peuvent avoir des souvenirs vifs et détaillés d'items qu'ils non
+   jamais vus
 
 #### 2.2.2. Paradigme de "dissociation de processus" (Jacoby, 1991)
 
-Dissociation de processus est une mesure un peu moins directe. On produit de
-contexte d'apprentissages différents, écrit ou verbalement. On présente aux
-participants deux lisets de mots consécutives :
+Dissociation de processus est une mesure un peu moins directe. On produit des
+contextes d'apprentissages différents, écrits ou verbaux. On présente aux
+participants deux listes de mots consécutives :
 
-- Phase d'encodage :
-  - Liste 1 : mots écrits présentés un par un
-  - Liste 2 : mots présentés verbalement
-- Phase de reconnaissance : liset 1, liste 2, mots nouveaux
-  - Tâche d'**inclusion** : dire "ancien" pour tous les mots appris de la liste
+- Phase d'encodage :
+  - Liste 1 : mots écrits présentés un par un
+  - Liste 2 : mots présentés verbalement
+- Phase de reconnaissance : liste 1, liste 2, mots nouveaux
+  - Tâche d'**inclusion** : dire "ancien" pour tous les mots appris de la liste
     1 et 2
-  - Tâche d'**exclusion** : dire "ancien" seulement pour les mots appris de la
+  - Tâche d'**exclusion** : dire "ancien" seulement pour les mots appris de la
     liste 2 (nécessite la récollection)
 
 Utilisation de familiarité / récollection en fonction de la tâche et de la
-justesse :
+justesse :
 
 ![](/assets/jacoby_reponses.png){width=70%}
 
 À partir de ça on peut calculer la part de récupération et familiarité dans ce
-paradigme :
+paradigme :
 
 ![](/assets/calcul_part_familiarite.png)
 
 On va donc reprendre le but de la première étude avec ce paradigme. On a donc
 deux groupes de patients, sains et Parkinson. On comparer l'utilisation des deux
-mémoires : pas de différence pour la récollection, mais les patients Parkinson
+mémoires : pas de différence pour la récollection, mais les patients Parkinson
 utilsent beaucoup moins la **familiarité** (en $d'$).
-
-### 2.3. Phénomènes quotidiens
 
 Nos résultats sont donc assez robustes, avec 2 méthodes dfférentes on voit
 différentes observations. C'est donc une méthode un peu plus objective, car ce
 n'est pas les personnes qui jugent mais nous qui déduisons à partir des
-personnes.//
+personnes.
+
+### 2.3. Phénomènes quotidiens
 
 #### 2.3.1. Faux souvenirs
 
@@ -590,15 +620,15 @@ les faux souvenirs restent moins détaillés.
 ##### Imaginer un évènement puis s'en souvenir
 
 Autre expérience, "**inflation par l'imagination**", où on fait 2 séances
-espacées de 2 semaines :
+espacées de 2 semaines :
 
-1. 40 événements, "est-ce que c'est arrivé y'a 10 ans ?" jugé de 1 à 8, dont 8
+1. 40 événements, "est-ce que c'est arrivé y'a 10 ans ?" jugé de 1 à 8, dont 8
    improbables
 2. Imaginer 4 événements jugés improbables, puis remplir à nouveau le
    questionnaire (car le premier était "perdu")
 
 La certitude que l'évènement s'est déjà produit augmente plus souvent pour les
-événements imaginés. Comment ça pourrait marcher ? On propose qu'imaginer et se
+événements imaginés. Comment ça pourrait marcher ? On propose qu'imaginer et se
 souvenir sont toutes des simulations construites à partir des mêmes éléments
 stockés (détails d'expériences passées, schémas). On pourrait donc faire une
 **confusion de source**. Une fausse récollection n'est pas équivalente à
@@ -606,20 +636,20 @@ l'absencde du contenu en mémoire.
 
 ##### Le paradigme DRM
 
+Paradigme DRM qui montre qu'on peut avoir une sensation très forte de
+familiarité alors qu'on a pas vu un item.
+
 16 listes de 15 mots entendus, tous associés à un mot critique jamais présenté.
-Reconnaissance : "ancien ou nouveau ?", si ancien, remember/know. Résultat : le
+Reconnaissance : "ancien ou nouveau ?", si ancien, remember/know. Résultat : le
 mot critique reçoit autant de réponses "remember" que les mots réellement
 entendus. Les mots de la liste activent le mot critique par association. Si le
 monitoring de sa source échoue, il est attribué à tort à la liste, soit une
 fausse récollection.
 
-On relie différents éléments en mémoire mais ce sont des situations probable, et
-imaginer des choses ferait des liens entre des éléments probables. Donc, plus on
-répète ces expériences, on rajoute des détails, on juge un évènement plausible.
-Donc plus c'est détaillé et probable plus on y fait confiance.
-
-Paradigme DRM qui montre qu'on peut avoir une sensation très forte de
-familiarité alors qu'on a pas vu un item.
+On relie différents éléments en mémoire, mais ce sont des situations probables,
+et imaginer des choses ferait des liens entre des éléments probables. Donc, plus
+on répète ces expériences, on rajoute des détails, on juge un évènement
+plausible. Donc plus c'est détaillé et probable plus on y fait confiance.
 
 #### 2.3.2. Amnésie infantile
 
@@ -634,12 +664,12 @@ L'hypothèse principale est que la maturation du cerveau fait que des zones se
 développent de manière hétérogène, surtout pour le cortex préfrontal et
 l'hippocampe.
 
-<!-- source: 4_memoire_autobiographique.md -->
+<!-- source : 4_memoire_autobiographique.md -->
 
 --------------------------------------------------------------------------------
 
 ## 3. La mémoire autobiographique
-<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-20 last=2026-11-28 next=2026-12-13 history=2026-11-21:g, 2026-11-22:g, 2026-11-28:g -->
+<!-- srs : stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-20 last=2026-11-28 next=2026-12-13 history=2026-11-21:g, 2026-11-22:g, 2026-11-28:g -->
 
 ### 3.1. L'empan de vie et le pic de réminiscence
 
@@ -668,18 +698,18 @@ donc un effet systématique du pic de réminiscence. Et ce n'est pas un test de
 mémoire autobiographique. Pareil pour les connaissances de culture générale.
 Pareil si on demande aux gens leurs albums préférés et plein de trucs.
 
-Mais pourquoi ? 5 théories.
+Mais pourquoi ? 5 théories.
 
 - Combinaison des effets de nouveauté et primauté
-- **Explication neuropsychologique** : lié à la maturation du cerveau, on a pas
+- **Explication neuropsychologique** : lié à la maturation du cerveau, on a pas
   de très bonnes de structures de stockage avant 20 ans
-- **Explication d'identité** : la période de pic de réminiscence est importante
+- **Explication d'identité** : la période de pic de réminiscence est importante
   pour la formation du soi. Théorie stadiste pour expliquer le développement de
   la personalité. Et c'est débile
-- **Explication adaptative** : c'est l'âge important pour la reproduction
-- **Approche narrative** : prend en compte le récit de notre vie. Un **script
+- **Explication adaptative** : c'est l'âge important pour la reproduction
+- **Approche narrative** : prend en compte le récit de notre vie. Un **script
   culturel de vie** désigne un ensemble de repères temporels et d'événements de
-  vie socialement partagés (par exemple : tomber amoureux, se marier, avoir un
+  vie socialement partagés (par exemple : tomber amoureux, se marier, avoir un
   enfant), considérés comme typiques et normatifs dans une culture donnée. Ces
   scripts influencent la façon dont nous organisions et rappelons nos souvenirs
   autobiographiques.
@@ -695,11 +725,11 @@ Le "soi" à différentes définitions, et en recherche c'est plutôt une défini
 objective, de choses qui nous définissent. Il y a plusieurs manières de le
 mesurer dans le contexte dans la mémoire.
 
-**Effet de référence à soi** : test où on encode les informations où on encode
+**Effet de référence à soi** : test où on encode les informations où on encode
 en relation à autre ou soi. Encoder par rapport à nous-même nous permet de
 beaucoup mieux organiser les informations. Participants encodent 80 adjectifs (2
-conditions d'encodage bloqués) : référence aux autres ("est-ce que ce mot
-décxrit Einstein ?" -> yes/no) ou à soi ("est-ce que ce mot me décrit ?"
+conditions d'encodage bloqués) : référence aux autres ("est-ce que ce mot
+décxrit Einstein ?" -> yes/no) ou à soi ("est-ce que ce mot me décrit ?"
 yes/no). Les résultats yes/no ne sont pas importants, mais quelle catégorie
 d'information, on a le plus encodé. Et on se souvient donc beaucoup des choses
 encodées par rapport à soi.
@@ -718,7 +748,7 @@ clés de la formation d'identité, quelque soit l'âge.
 
 ![](/assets/Pasted image 20261121110608.png){width=70%}
 
-**Modèle self-memory systeme de Conway** : on a une base de données
+**Modèle self-memory systeme de Conway** : on a une base de données
 autobiographiques, et le "soi de travail" en ref blague à Baddeley. Ça serait un
 soi temporaire. C'est un modèle constructiviste de la mémoire, mais c'est un
 problème, car il y a des liens bidirectionnels donc le soi va impacter les
@@ -734,58 +764,59 @@ de vie (j'étais en thèse, en couple avec Tess...).
 ![](/assets/Pasted image 20261121105824.png)
 
 ::: {.callout-tip title="Lecture des figures" collapse=true}
-**Comment lire les deux figures** : (même modèle, deux niveaux : l'architecture
+**Comment lire les deux figures** : (même modèle, deux niveaux : l'architecture
 à gauche, la récupération à droite). /!\\ j'ai utilisé de l'ia sinon impossible
 de comprendre lol désolé....... /!\\
 
-Figure de gauche, la construction : un souvenir autobiographique n'est pas
+Figure de gauche, la construction : un souvenir autobiographique n'est pas
 stocké d'un bloc, il est assemblé. Le système de mémoire épisodique fournit une
-image sensorielle proche du vécu ; cette image est indexée par le Self à long
+image sensorielle proche du vécu ; cette image est indexée par le Self à long
 terme, qui contient les connaissances autobiographiques de base (schéma
 historique personnel, périodes de vie, événements généraux) et le self
 conceptuel (script personnel, self possible, croyance). Les doubles flèches =
 circulation dans les deux sens.
 
-Figure de droite, la récupération, à lire par le bas :
+Figure de droite, la récupération, à lire par le bas :
 
 - le **working self** est le moteur de la recherche, entre mémoire de travail et
-  self à long terme ;
+  self à long terme ;
 - la recherche remonte la hiérarchie périodes de vie → événements généraux →
   détails spécifiques (flèches roses), avec des allers-retours (flèches rouges)
-  ;
-- le format du souvenir dépend du niveau où on s'arrête : souvenir spécifique
+   ;
+- le format du souvenir dépend du niveau où on s'arrête : souvenir spécifique
   (détails), souvenir répété (événement vécu plusieurs fois), souvenir étendu
-  (qui couvre une période de vie) ;
+  (qui couvre une période de vie) ;
 - l'**accès direct** permet de tomber directement sur les détails spécifiques,
   sans remonter la hiérarchie.
 
-Les diapos ne légendent pas les flèches roses et rouges : le sens ci-dessus est
+Les diapos ne légendent pas les flèches roses et rouges : le sens ci-dessus est
 une lecture de la figure, pas du cours.
 :::
 
 #### 3.2.3. Perturbations de la mémoire autobiographique et le soi
 
-- Confabulation : génération de faux souvenirs, pour combler trous de la mémoire
+- Confabulation : génération de faux souvenirs, pour combler trous de la mémoire
   ou identité
 - Fugue dissociative
-- Alzheimer : lien entre fonctions exécuives et la mémoire autobiographique.
+- Alzheimer : lien entre fonctions exécuives et la mémoire autobiographique.
   Impact sur l'identité, on trouve des baisses sur une mesure de "l'intensité de
   l'identité". Mais c'est corrélationnel.
 
 Mais l'identité à une composante sémantique et épisodique, il est très très rare
 de tout perdre.
 
-<!-- source: 5_process_haut_niveau.md -->
+<!-- source : 5_process_haut_niveau.md -->
 
 --------------------------------------------------------------------------------
 
 ## 4. La métamémoire
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-23 last=2026-11-29 next=2026-12-06 history=2026-11-28:g, 2026-11-29:g -->
+<!-- srs : stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-23 last=2026-12-06 next=2026-12-12 history=2026-11-28:g,2026-12-06:g -->
+<!-- deck : i_modele_memoire_moulin__4_la_metamemoire.md -->
 
 ### 4.1. Définitions
 
 Bons exemples de métamémoire est le mot sur le bout de la lampe qui est deux
-choses : Échec de la récupération, mais avec une recherche de celle-ci. On
+choses : Échec de la récupération, mais avec une recherche de celle-ci. On
 utilise ce sentiment pour orienter la recherche en mémoire. C'est la petite voix
 de la **métamémoire**.
 
@@ -802,7 +833,7 @@ générales acquises, et les **expériences métacognitive**, qui sont les
 connaissances en rapport avec une tâche en cours. Ces dernières comprennent
 fluence, déjà-vu.
 
-Modèle très connu de la métamémoire :
+Modèle très connu de la métamémoire :
 
 ![](/assets/Pasted image 20261123082300.png){width=70%}
 
@@ -810,12 +841,12 @@ Entre les deux niveaux de mémoire, ce sont les processus représentant les flux
 d'informations entre les niveaux de traitements. Cette boucle a donc la capacité
 d'optimiser les processus de mémorisation.
 
-### 4.2. Comment mesurer la métamémoire ?
+### 4.2. Comment mesurer la métamémoire ?
 
-Pour mesurer ces processus dans le cadre de la reconnaissance :
+Pour mesurer ces processus dans le cadre de la reconnaissance :
 
 - Pour le **monitoring**, on utilise estimation/prédictions. On compare toujours
-  celles-ci aux vraies performances : l'idée est que mesurer la performance est
+  celles-ci aux vraies performances : l'idée est que mesurer la performance est
   le niveau objet, et avoir une représentation de la performance est au niveau
   méta
 - Pour le **contrôle**, on va mesurer les capacités des individus à
@@ -832,46 +863,60 @@ le fait item par item en paires de mots
 
 Nos prédictions avec les JOLs sont beaucoup plus précises après un délai. Et cet
 effet est la base de beaucoup de théories en métamémoire. Donc pour la mesurer
-dans cette situation, il faut avoir une mesure de précision : un bon niveau est
+dans cette situation, il faut avoir une mesure de précision : un bon niveau est
 de savoir prédire notre performance, quels sont les mots mieux encodés que les
 autres. On peut donc faire une corrélation ("gamma score") qui regarde
 association entre prédictions et performances pour chaque individu. Et ce gamma
 score est bien plus haut après un délai.
 
-Comment ça fonctionne ? C'est évident : si on doit aller vite, l'information
+Comment ça fonctionne ? C'est évident : si on doit aller vite, l'information
 reste en MdT donc il est dur de savoir si on va la perdre ou pas, alors que le
-JOL différée se base uniquement sur la MLT (plus précis). Le JOL est basé sur la
-récupération de l'information.
+JOL différée se base uniquement sur la MLT (plus précis car c'est la MLT qu'on
+va utiliser pour le rappel). Le JOL est basé sur la récupération de
+l'information.
 
 #### 4.2.2. Feeling of knowing (FOK)
 
-FOK est la prédiction de reconnaissance d'items non récupérés en mémoire. // Le
-mot sur le bout de la langue en est un cas extrême. Elle nous aide à orienter
-une recherche pour pouvoir retrouver l'item.
+FOK est la prédiction de reconnaissance d'items non récupérés en mémoire. Le mot
+sur le bout de la langue en est un cas extrême. Elle nous aide à orienter une
+recherche pour pouvoir retrouver l'item.
+
+On demande aux participants de prédire la reconnaissance des mots non récupérés
+lors d'un test de mémoire. On cherche donc à produire uen situation assez
+similaire au TOT (tip of tongue).
+
+Paradigme **recall-judgment-recognition** :
+
+- En mémoire épisodique : apprentissage de nouvelles informations
+- En mémoire sémantique : connaissances générales
 
 ![](/assets/Pasted image 20261123083826.png)
 
-Mode de prédiction : échelle de pourcentage, ou prédiction binaire. C'est une
-bonne mesure car ça représente quelque chose de la vie quotidienne, mais on
-retrouve la même chose que pour le JOL : on a une prédiction item par item et
-personne par personne ???
+Quand on est pas capable de rappeler la réponse, on va nous demander de prédire
+à quel point on pense pouvoir econnaître la réponse. Puis on donne plusieurs
+réposnes possibles, et on compare la prédiction à la reconnaissance réelle.
 
-On peut faire exactement la même chose dans la mémoire sémantique (avant,
-épisodique). C'est un paradigme idéal.
+En général, on peut prédire la reconnaissance pour un mot qui n'est pas
+récupérable. Il y a donc des processus de haut niveau qui permttent de prédire
+la probabilité de reconnaître le mot plus tard.
+
+Le JOL est donc pour la phase d'encodage, FOK pour la récupération.
 
 ### 4.3. Théories des delayed JOL
 
 #### 4.3.1. Théorie de l'accessibilité
 
+<!-- Hein ? il manque quelque chose et c'est pas dans le drive
 On a des prédictions très peu précises, un gamma même légèrement négatif. Mais
-il y a une différence entre mémoire sémantique et épisodique : uniquement la
+il y a une différence entre mémoire sémantique et épisodique : uniquement la
 mémoire épisodique est altérée. Mais comment expliquer tout ça en termes de
-théories ?
+théories ?
+-->
 
 L'**approche d'accessibilité** de Koriat dit que pour les JOLs il y a plusieurs
 indices qu'on peut utiliser pour nos jugements métacognitifs. Certains sont plus
 ou moins intéressants pour la mémoire et plus ou moins en lien avec les
-expériences métacognitives :
+expériences métacognitives :
 
 - On a des indices **intrinsèques** comme les caractéristiques des items. On
   peut donc pendant une phase d'encodage utiliser ces facteurs pour évaluer
@@ -879,35 +924,30 @@ expériences métacognitives :
 - Indices **extrinsèques** (est-ce qu'il y a du bruit, combien d'items j'ai à
   mémoriser...)
 
-Ces deux indices sont de la métacognition car c'est un contrôle de haut niveau
-mais moins cool car pas de retour direct de la trace dans la mémoire. Les
-**indices mnémoniques** sont l'évaluation du niveau d'apprentissage des items,
-ressentis donnés par la trace en direct.
+Ces deux indices sont de la métacognition, car c'est un contrôle de haut niveau,
+mais moins cool, car pas de retour direct de la trace dans la mémoire.
 
-Deux possibilités pour l'origine des JOL et FOK dans ce modèle. Il y aurait 3
-types d'indices sur lesquels on se base :
-
-1. Intrinsèques : caractéristiques des items
-2. Extrinsèques : caractéristiques de la tache
-3. Mnémoniques : évaluation du niveau d'apprentissage des items
+- Les **indices mnémoniques** sont l'évaluation du niveau d'apprentissage des
+  items, ressentis donnés par la trace en direct.
 
 ![](/assets/Pasted image 20261123084858.png){width=70%}
 
-Le modèle a 2 possibilités :
+Deux possibilités pour l'origine des JOL et FOK dans ce modèle. Il y aurait 3
+types d'indices sur lesquels on se base :
 
 1. Impact des facteurs intrinsèques et extrinsèques médiés par les indices
    mnémoniques
 2. Impact des facteurs intrinsèques et extrinsèques par médiation des indices
    mnémoniques, et direct
 
-Les indices mnémoniques :
+Les indices mnémoniques :
 
-- La **familiarité avec l'indice** : dans une tentative de rappel où il faut
+- La **familiarité avec l'indice** : dans une tentative de rappel où il faut
   faire une prédiction pour la suite, on va utiliser la familiarité pour faire
   une prédiction du rappel de cette information. Permet une réponse rapide.
-- La **facilité perçue d'encodage et de récupération** (fluente : "encoding and
+- La **facilité perçue d'encodage et de récupération** (fluente : "encoding and
   retrieval fluency")
-- **Informations partielles** : même si on sait pas vraiment, on peut relier
+- **Informations partielles** : même si on sait pas vraiment, on peut relier
   quelque chose de relié. Ça fait appel à la remémoration.
 
 Patients d'alzheimer ne peuvent pas préidre la reconnaissance future d'un item
@@ -927,16 +967,17 @@ jugements métacognitifs utilisent des processus disponibles.
 --------------------------------------------------------------------------------
 
 ## 5. L'inhibition
+<!-- srs : stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-06 next=2026-12-07 -->
 
 ### 5.1. L'oubli
 
-Idées importantes cherchant à exlpiquer l'oubli :
+Idées importantes cherchant à exlpiquer l'oubli :
 
 1. La trace se dégrade avec le temps
 2. Perturbation de la récupération - disponibilité (car on peut pas être sûr
    qu'on "oublie" pour de vrai)
 3. L'oubli serait une interférence
-4. Inhibition : processus actif de suppression
+4. Inhibition : processus actif de suppression
 
 ### 5.2. Qu'est-ce que l'inhibition
 
@@ -956,44 +997,56 @@ items en mémoire.
 
 #### 5.3.1. Oubli induit par la récupération
 
-Oubli induit par la récupération (RIF) : paradigme montre que processus de
+Oubli induit par la récupération (RIF) : paradigme montre que processus de
 récupération d'une chose inhibe récupération d'autres informations. On apprend
 des items de différentes catégories sémantique. On va rappeler en continu des
 informations dans une liste, et pour assurer. J'ai écouté mais le but c'est
 juste de récupérer certaines informations.
 
-Paradigme RIF :
+Paradigme RIF :
 
 ![](/assets/Pasted image 20261123092311.png)
 
-Pendant le rappel indicé, il y a trois types d'items :
+Pendant le rappel indicé, il y a trois types d'items :
 
-- RP+ : items entrainés des catégories entraînés (pomme)
-- RP- : des items non-entraînés des catégories entrainés (orange)
-- U : items non-entraînés des catégories non-entrainés (argent)
+- RP+ : items entrainés des catégories entraînés (pomme)
+- RP- : des items non-entraînés des catégories entrainés (orange)
+- U : items non-entraînés des catégories non-entrainés (argent)
 
-Les résultats vont dans ce sens : $\text{RP+} > \text{U} > \text{RP-}$, ce qui
-va dans le sens des hypothèse. En effet, on cherchait à montrer que les mots RP-
-seraient inhibés par les traces mnésiques plus forte des RP+, en raison de leur
-entrainemnet. Les mots U eux ne sont pas inhibés ou activés. Mais cette
-expérience ne montre pas forcément que cette inhibition est faite sur les
-représentations mnésqiues, car on teste le rappel grâce aux mêmes items que ceux
-sur lesquels on les a entraîné.
+Les résultats vont dans ce sens : $\text{RP+} > \text{U} > \text{RP-}$, ce qui
+confirme les hypothèses. En effet, on cherchait à montrer que les mots RP-
+seraient inhibés par les traces mnésiques plus fortes des RP+, en raison de leur
+entraînement. Les mots U, eux, ne sont ni inhibés ni activés. Mais cette
+expérience ne montre pas forcément que l'inhibition porte sur les
+représentations mnésiques, car on teste le rappel avec les mêmes items que ceux
+utilisés à l'entraînement.
 
-**Modèle de suppression des caractéristiques** : on trouve des chevauchements
-entre les catégories, qiu montre par exemple que tomate peut rentrer dans la
-catégorie "fruits" ou "choses rouges". Sang et tomates étaient étudiés dans la
-phase d'encodage comme choses rouges. Dans la phase test, on doit générer tous
-les fruits qui étaient dans la liste initiale. On teste l'activation de tomate
-avec l'indice fruit (et non rouge qui été utilisé pour sang dans
-l'entraînement). On a une inhibition du rappel de tomate même avec l'autre
-indice. L'inhibition est donc propre à la représentation mnésique.
+**Modèle de suppression des caractéristiques** : les catégories se chevauchent.
+Par exemple, « tomate » peut appartenir à la catégorie « fruits » ou à la
+catégorie « choses rouges ». Le chevauchement vient des caractéristiques
+partagées entre les items.
+
+Dans l'expérience :
+
+1. À l'encodage, les participants étudient notamment « tomate » et « sang »
+   comme exemples de « choses rouges ».
+2. Pendant l'entraînement, ils récupèrent « sang » avec l'indice « rouge ». Cela
+   inhibe les autres items qui partagent cette caractéristique, dont « tomate ».
+3. Au test, on demande de générer tous les fruits de la liste initiale, avec
+   l'indice « fruit » (et non « rouge », utilisé pour « sang » à
+   l'entraînement).
+
+Le rappel de « tomate » reste inhibé même avec ce nouvel indice. L'inhibition ne
+dépend donc pas de l'indice utilisé à l'entraînement : ce n'est pas
+l'association indice-item qui est affaiblie, mais la représentation mnésique de
+« tomate » elle-même. Elle peut traverser les catégories en suivant les
+caractéristiques partagées.
 
 ![](/assets/suppression_caracteristiques.png)
 
-Donc l'inhbition eput travers les catégories, peu importe l'indice. C'est la
-représentation qui est inhibée, et ça va traverser les catégories elon els
-caractéristiques.
+Donc l'inhibition peut traverser les catégories, peu importe l'indice. C'est la
+représentation qui est inhibée, et cela se propage selon les caractéristiques
+partagées.
 
 #### 5.3.2. Oubli dirigé
 
@@ -1009,3 +1062,210 @@ liste, il y a donc bien eu un oubli de la première liste.
 - Il existe des modèles de ces processus, pertinents pour comprendre le
   fonctionnement de la mémoire épisode
 :::
+
+<!-- nouveau cm -->
+
+## 6. La mémoire automatique et involontaire
+<!-- srs : stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-06 next=2026-12-07 -->
+
+La mémoire est toujours active, elle est porté par les sensations subjectives.
+La fluence joue un rôle très important dans l'attribution de mémoire. On peut
+envsiager un continuum entre la mémoire implicite et explicite.
+
+### 6.1. Souvenirs involontaires
+
+Étude où on a provoqué des souvenirs en stimulant le lobe temporal qui provoque
+le rappel d'épisodes
+
+Les **souvenirs involontaires** arrivent surtout quand l'attention est diffuse,
+qu'on est pas concentré. Des contenus arrivent dans l'esprit ?
+
+Ebbinghaus a proposee qu'il y a 3 types de souvenirs :
+
+1. Volontaires (explicites épisodiques je crois)
+2. Inconscients (implicites)
+3. Non-volontaire, intéressant et particulier dans l'histoire de l'étude de la
+   mémoire. Bersten porpose que c'est le mode basique du système mnésique, qu'il
+   en est la base. C'est sur ce mode uniquement qu'on envisage la mémoire chez
+   les animaux par exemple.
+
+  | Sujet          | Propos / constat                                                                                  |
+  | ---            | ---                                                                                               |
+  | Universalité   | Les souvenirs involontaires sont expérimentés par tout le monde                                   |
+  | Fréquence      | Ils sont aussi fréquents que les souvenirs volontaires                                            |
+  | Système        | Ils partagent le même système : encodage et maintenance identiques, seule la récupération diffère |
+  | Fonctionnalité | Ils servent à quelque chose, mais ont aussi des effets indésirables                               |
+
+Un paradigme a permis de relancer les études sur le sujet, qui permet de
+provoquer des souvenirs involontaires. On présente ce genre de barres, et de
+temps en temps il y aura des lignes horizontales ou verticales. C'est très
+ennuyeux, 800 stimuli :
+
+- 785 non cibles = lignes horizontales
+- 15 stimuli cibles = lignes verticales -> appuyer sur le bouton rouge
+- Chaque diapositive présentée pendant 2 secondes
+
+18 arrêts (méthode "probe-caught") ou plusieurs auto-interruptions (méthode
+"self-caught") -> description de la pensée. Je crois qu'il me manque un truc il
+utilse des images du campus
+
+::: {.columns}
+::::: {.column width="50%"}
+![](/assets/tache_barres_relou_1.png)
+:::::
+
+::::: {.column width="50%"}
+![](/assets/tache_barre_relou_2.png)
+:::::
+:::
+
+C'est extrêmement ennuyeux donc on va avoir des souvenirs. Mais est-ce que c'est
+des choses aléatoires qui surgissent dans l'esprit ? Non : sur 238 souvenirs
+involontaires, la moajorité ont été rapportés comme ayant des déclencheurs
+identifiables. Dans le cerveau, les souvenirs involontaires sont associés à
+moins d'activité préfrontale par rapport aux souvenirs volontaires.
+
+Dans la mémoire on aurait un système de base pour mémoire et sensation de
+familiairité
+
+![](/assets/curot_memoire.png)
+
+::: {.columns}
+::::: {.column width="67%"}
+Ici avec le modele de conway (SMS) : plutôt que la recherche de haut en bas pour
+les informations, c'est un traitement ascendant qui part des épisodes pour
+déclencher les souvenirs invontaires. Système automatique surveille la scène et
+va déclencher les souvenirs à partir des choses qui émergent dans la percpetion,
+souvent ce qui est pertinent pour la scène actuel.
+
+Mais alors pourquoi est-ce qu'on a **pas des souvenirs involontaires en
+continu** ? Trois solutions :
+
+1. Inhibition
+2. "Attentionnal switch"
+3. Processus de seuil
+:::::
+
+::::: {.column width="33%"}
+![](/assets/conway_involontaire.png)
+:::::
+:::
+
+#### Inhibition
+
+Il y aurait des processus d'inhibition qui vont supprimer l'activation de choses
+non pertinentes. On souligne le rôle du "soi" pour mettre en place ce seuil. En
+preuve empirique : le TSPT. En effet, quadn il y a un attentat, pas tout le
+monde a un TSPT. Beaucoup ont des souvenirs intrusifs, d'autres non. On va
+tenter de comprendre qui est à risque ou non, en explorant le rôle de
+l'inhibition : ce types d'évènements seraient super pertinents pour le soi des
+personnes, et celles qui ont des rappels involontaires ont moins d'inhibition.
+
+On a fait une tâche de Stroop.
+
+![](/assets/tache_inhibition_ptsd.png){width=70%}
+
+#### "Attentionnal Switch"
+
+On ne peut pas avoir l'attention qui est toujours portée à l'intérieur, car on
+fait des trucs dans le monde. On a un modèle neurocognitif : différence entre le
+Default Mode Network (DMN) et Dorsal Attentional Network (DAN). Le DMN est
+utilisé pour l'attention interne et pour les souvenirs. Le "attentional switch
+to memory (ASM)" arrive en même temps que les mémoires involontaires. Dans notre
+notre tâche de tout à l'heure, on peut utiliser des indices comportementaux
+comme le détournement du regard comme signe que le switch est en cours.
+
+![L'ASM active le DNM](/assets/dnm_dan_switch.png){width=60%}
+
+On a varié des difficultés de questions de rappel, et mesuré le % de temps que
+la personne passe à détourner le regard. On ne voit rien dans la phase
+d'élaboration : dès qu'on a l'information, l'élaborer ne cause pas plus d'effort
+selon la difficulté de la question.
+
+![](/assets/detournement_regard.png){width=70%}
+
+#### Processus de seuil
+
+On a en continue l'activation des souvenirs dans le système de base, et parfois
+certains dépassent un seuil. Dans notre tache chiante, le seuil descend, donc on
+récupère des souvenirs car on aurait rien de mieux à faire. On peut donc moduler
+deux seuils : un de familiarité, un de rappel. Dans les souvenirs involontaires,
+on aurait une activation rapide qui dépasse vite les deux seuils. Ça fait donc
+deux modes d'activation pour le rappel : recherche volontaire qui active
+lentement, ou ça.
+
+![](/assets/resultats_seuil_episode.png){width=60%}
+
+::: {.callout-tip title="Résumé intermédiaire"}
+Mémoire est donc un système automatique sous contrôle. On peut chercher un
+souvenir, ou le laisser émerger dans la conscience sans l'avoir appelé. L'idée
+de seuil met en valeur une continuité entre sensations subjectives et la
+récupération complète. C'est donc un phénomène métacognitif.
+:::
+
+### 6.2. La fluence
+
+::: {.columns}
+::::: {.column width="67%"}
+La fluence peut être un signal que quelque chose est pertinent pour le système
+mnésique.
+
+AssBuzz chair est une chaise qui donne des vibrations subliminales car ce sont
+des très basse fréquences. L'hypothèse de base est que ces vibrations vont
+donner l'impression qu'on est en train de faire quelque chose de pertinent pour
+la mémoire. C'est un signal, et dans le contexte de la tâche de reconnaissance,
+c'est qu'on est en train de reconnaître quelque chose dans l'environnement.
+:::::
+
+::::: {.column width="33%"}
+![](/assets/buzz_chair_results.png)
+:::::
+:::
+
+La tâche est une tâche de reconnaissance type, comme dans le TD. Bu quand on
+répond. Le buzz va augmenter les hits, mais aussi les fausses alarmes. Ça va
+donc introduire un biais. On aurait donc un système de haut niveau qui
+interprète tout ça : à la différence du boucher-dans-le-bus, on ne sait pas que
+ça vibre. La condition contrôle est le faire avec des vibrations superliminales.
+Ce processus de haut niveau les interprète en "j'ai déjà vu le mot", soit un
+feeling qui n'a rien à voir avec un rappel.
+
+On aurait des liens bidirectionnels. La familiarité <-> l'attractivité. Il y a
+un traitement altéré : les visages attractifs sont plus facile à traiter, et on
+va l'attribuer à de la familiarité. Jugement de haut niveau basé sur jugement de
+bas niveau. Donc voir les visages les rend attractif par simple exposition par
+médiation de fluence, et inversement. C'est donc pour ça qu'on a pas d'effet sur
+les visages distinctifs.
+
+::: {.columns}
+::::: {.column width="50%"}
+![Étude dans le sens 1](../../assets/etude_sens_2.png){width=70%}
+:::::
+
+::::: {.column width="50%"}
+![Étude dans le sens 2](/assets/attractivite_familiaritie.png){width=70%}
+:::::
+:::
+
+### 6.3. Entre la mémoire implicite et exlpicite
+
+Études cherchant à montrer le lien entre processus implictes et explicites.
+L'idée de base est que la fluence est une capcité de traiter les informations
+qui va nous donner un retour conscient sous forme de "feeling". Mais la fluence
+est basée sur des processus non-conscients. On peut prendre ce retour pour
+quelque chose d'explicite, donc même si on part de signaux non-conscients, on
+peut les utiliser pour des jugements explicites. On va voir des expériences qui
+les mettent en valeur.
+
+On va utiliser une tâche classique en amorçage pour la fluence : on présente
+desm ots très vite. Par essai et personne, 2 mesures : identifier le mot (TR),
+reconnaissance de mot. Putain g rien compris mère. Est-ce qu'il y a des
+différences dans les TR pour les mots ou on a dit chat ou non ?
+
+On a donc 2 effets simples : les fois où on dit "oui j'ai vu". //
+
+Deux explications s'opposent :
+
+- Les omissions sont détectées plus vites que les rejets corrects. // diapo
+
+La mémoire est donc de plutot bas niveau et pas comme dans l'ordinateur.

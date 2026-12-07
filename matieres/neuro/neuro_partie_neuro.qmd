@@ -1,11 +1,10 @@
 # Partie I - Neurologie
 
 ::: {.callout-tip title="Informations Examen"}
-> 4 cours neurologie, 8 cours de neuropsychologie. Chacun présenté par des
-> spécialistes en leur domaine du CHU de Grenoble, pour nous familiariser aux
-> notions importantes de neurologie, et faire la différence entre partie
-> médicale et psychologique. Examen 1h, questions ouvertes, neuro couvrant tous
-> les cours.
+4 cours neurologie, 8 cours de neuropsychologie. Chacun présenté par des
+spécialistes en leur domaine du CHU de Grenoble, pour nous familiariser aux
+notions importantes de neurologie, et faire la différence entre partie médicale
+et psychologique. Examen 1h, questions ouvertes, neuro couvrant tous les cours.
 :::
 
 <!-- CM1 -->
@@ -18,7 +17,7 @@ les premiers ont une vision très "maladie" mais n'ont pas de prise en compte ou
 mesures de choses pas "évidentes". La neurologie est la discipline médicale qui
 étudie l'ensemble des maladies du SNC et SNP.
 
-#### 1.1. L'anamnèse ou l'entretien clinique
+### 1.1. L'anamnèse ou l'entretien clinique
 
 Sa base est la **sémiologie** *(signe + parole, car on voit des signes et
 utiliser notre parole pour avancer)*, qu'on étudie beaucoup avant de voir les
@@ -61,7 +60,7 @@ faut donc poser les bonnes questions en comprenant correctement quelle est la
 plainte. Cette étape peut être utile pour clarifier l'attribution des symptômes
 à des causes particulières.
 
-#### 1.2. L'examen clinique
+### 1.2. L'examen clinique
 
 Le but de l'**examen clinique** est de recenser les signes neurologiques. Il
 faut débrouiller l'histoire pour en avoir un ensemble logique. On voit plein de
@@ -253,7 +252,8 @@ pyramidal.
 <!-- source: 3_avc.md -->
 
 #### 2.1.2. Caractérisation topographique et fonctionnelle des AVC
-<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-09-24 last=2026-11-18 next=2026-12-02 history=2026-11-14:g, 2026-11-16:g, 2026-11-18:g -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-09-24 last=2026-12-02 next=2026-12-08 history=2026-11-14:g,2026-12-02:g -->
+<!-- deck: i_neuro_partie_neuro__2_1_2_caracterisation_topographique_et_fonctionnelle_des_avc.md -->
 
 **Diagnostic topographique** : l'objectif est de formuler un diagnostic clinique
 fonctionnel et topographique, c'est-à-dire d'identifier la fonction perturbée et
@@ -719,7 +719,8 @@ Test de Wada aussi
 --------------------------------------------------------------------------------
 
 ## 4. Syndromes cognitifs et maladies neurodégénératives avec troubles cognitifs
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-14 last=2026-11-30 next=2026-12-04 history=2026-11-28:g, 2026-11-30:g -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-14 last=2026-12-04 next=2026-12-10 history=2026-11-28:g,2026-12-04:g -->
+<!-- deck: i_neuro_partie_neuro__4_syndromes_cognitifs_et_maladies_neurodegeneratives.md -->
 
 ::: {.callout-note}
 Pas examen complémentaire, les crtières diangostiques aussi, les tests c'est

@@ -6,7 +6,8 @@ toc-depth: 4
 # Partie II - E. Dupierrix
 
 ## Introduction
-<!-- srs: stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-12 last=2026-11-18 next=2026-12-04 history=2026-11-13:e, 2026-11-16:g, 2026-11-18:g -->
+<!-- srs : stage=2 ease=2.65 interval=6 lapses=0 created=2026-11-12 last=2026-12-05 next=2026-12-11 history=2026-11-13:e,2026-12-05:g -->
+<!-- deck : i_cognition_visuelle_dup__introduction.md -->
 
 Il y a l'expérience phénoménologique consciente immédiate en 3D, riche,
 détaillée, unifiée, continue. Il y a plusieurs processsus qui produisent cette
@@ -16,7 +17,7 @@ complexes non conscients.
 
 Il faut donc vraiment faire la distinction expérience phénoménologique,
 processus objectifs, et la mesure (VD). On se demande si la perception est
-modulée par les processus cognitifs. 2 extrêmes : encapsulée (Fodor) ou très tôt
+modulée par les processus cognitifs. 2 extrêmes : encapsulée (Fodor) ou très tôt
 influencée par les processus cognitifs (perméabilité cognitive). Il faut enfin
 faire la distinction entre processus purs et non perceptifs (e.g. décisionnels
 moteurs). On va donc souvent utiliser des méthodes psychophysiques pour faire la
@@ -41,9 +42,7 @@ compenser les troubles), il faut donc qu'on agisse sur la vision. On va donc
 essayer d'isoler les processus importants dans la perception visuelle, malgré
 les contraintes du traitement du signal visuel.
 
-## Chapitre 1 - Traitement précoce de l'information visuelle : Extraction des caractéristiques visuelles de la scène
-
-![](/assets/etapes_traitement_vision.png)
+## Chapitre 1 - Traitement précoce de l'information visuelle : Extraction des caractéristiques visuelles de la scène
 
 ::: {.callout-tip title="Objectifs pédagogiques"}
 - Comprendre les **contraintes biologiques**
@@ -57,9 +56,11 @@ les contraintes du traitement du signal visuel.
   avec les modèles et en quoi ça permet d'expliquer.
 :::
 
+![](/assets/etapes_traitement_vision.png)
+
 ### A. Organisation hiérarchique de la voie rétino-géniculo-corticale
 
-#### 1. L'œil et la rétine : du signal lumineux à la représentation neuronale
+#### 1. L'œil et la rétine : du signal lumineux à la représentation neuronale
 
 ##### Les contraintes du système optique sur le signal visuel
 
@@ -70,23 +71,23 @@ négatif, c'est vis-à-vis de l'expérience subjective) du signal. Par exemple, 
 tâche aveugle va créer une perte d'information à un endroit donné. Information
 compensée par reconstruction grâce au signal de l'autre œil.
 
-Caractéristiques de la rétine :
+Caractéristiques de la rétine :
 
 - Distribution particulière des cônes et bâtonnets (on connaît)
 - Convergence des photorécepteurs différente selon la position (on connaît)
 
 Le **signal va surtout être contraint** en acuité visuelle par différents
-phénomènes :
+phénomènes :
 
-- **Diffraction** : du fait quel a lumière traverse un système aqueux, elle se
+- **Diffraction** : du fait quel a lumière traverse un système aqueux, elle se
   transforme en onde au niveau de la rétine, on va donc perdre de l'acuité. Il
   faut donc un espace minimum entre 2 points pour les différencier.
-- **Échantillonnage** : espacement entre les photorécepteurs
+- **Échantillonnage** : espacement entre les photorécepteurs
 - **Taille des photorécepteurs**
 - Taille du **champ récepteur** de la cellule ganglionnaire
 - **Résolution non homogène** de l'œil
 
-Exemple : on a 2 points dans l'environnement, qui doivent stimuler 2 récepteurs
+Exemple : on a 2 points dans l'environnement, qui doivent stimuler 2 récepteurs
 séparés. Il faut donc 3 photorécepteurs. Quelle est donc l'acuité rétinienne max
 ?
 
@@ -107,7 +108,8 @@ champ visuel :
   sur la moitié du cortex strié
 
 L'œil ne fournit pas une copie de l'environnement. C'est un **organe "actif"**
-en quête constante d'informations. Il explore la scène par plusieurs mouvements :
+en quête constante d'informations. Il explore la scène par plusieurs
+mouvements :
 
 - Saccades (sélection de l'information)
 - Réflexe opto-cinétique ou nystagmus (stabilité de l'image)
@@ -118,9 +120,9 @@ l'œil. On a donc pas du tout la scène globale qui est transmise au cerveau.
 
 ##### Évaluer l'acuité visuelle
 
-Q'est-ce que la définition légale de ne pas voir ? On a 5 catégories de
+Q'est-ce que la définition légale de ne pas voir ? On a 5 catégories de
 déficiences (la personne doit être évaluée avec ses lunettes ou lentilles de
-contact) :
+contact) :
 
 - Légère
 - Modérée
@@ -133,31 +135,35 @@ contact) :
 L'**acuité visuelle** (AV) mesure le pouvoir séparateur de l'œil à contraste
 maximal.
 
-- **Minimal Angle of Resolution (MAR)** : taille angulaire minimale permettant
-  de distinguer un test.
-- **Acuité visuelle décimale** : inverse de l'angle minimal de résolution
-  exprimé en minutes d'arc, soit $AV = \frac{1}{MAR}$ (référence de normalité :
+- **Minimal Angle of Resolution (MAR)** : taille angulaire minimale permettant
+  de distinguer un test, en minutes d'arc
+- **Acuité visuelle décimale** : inverse de l'angle minimal de résolution
+  exprimé en minutes d'arc, soit $AV = \frac{1}{MAR}$ (référence de normalité :
   10/10).
+
+Par exemple, si je distingue un test à partir de 70 secondes d'arc, mon
+$\text{MAR} = \frac{70}{60} \approx 1{,}17$ minute d'arc, et mon acuité
+$\text{AV} = \frac{1}{\text{MAR}} = \frac{1}{70/60} = \frac{60}{70} = \frac{6}{7} \approx 0{,}86$
+(soit 6/7 en Snellen, voir juste après).
 
 ![](/assets/2026-11-26-09-26-14.png)
 
-**Acuité de Snellen**, première mesure de l'acuité :
+**Acuité de Snellen**, première mesure de l'acuité :
 
 ::: {.columns}
 ::::: {.column width="67%"}
-- **La mesure** : on cherche la plus petite ligne d'une charte de lettres que le
+- **La mesure** : on cherche la plus petite ligne d'une charte de lettres que le
   patient est capable de lire à 6 m.
-- **La calibration de la charte** : la distance est réglée pour que, sur la
-  rétine, les lettres de cette ligne mesurent 5 minutes d'arc et les traits qui
-  les constituent 1 minute.
-- **$D'$** : la distance à laquelle une personne sans déficience visuelle
+- **La calibration de la charte** : la distance est réglée pour que, sur la
+  rétine, **les lettres de cette ligne mesurent 5 minutes d'arc et les traits
+  qui les constituent 1 minute**.
+- **$D'$** : la distance à laquelle une personne sans déficience visuelle
   (10/10) doit pouvoir lire cette ligne --- soit 6 m pour un 10/10. À 10/10, **1
   cycle = 2 MAR**, soit **30 c.p.d**.
-- **$\alpha$** : la taille d'un **optotype** (la plus petite distance qu'on peut
-  voir sur la charte du médecin, je pense). On ne le calcule donc pas sur un
-  cycle : on n'est pas sur le même principe. C'est la distance $\alpha$ entre 2
-  objets.
-- **Lire un score** : une acuité de 6/18 signifie qu'à 6 m de la ligne, la
+- **$\alpha$** : la taille **angulaire** d'un **optotype** (environ 5 minutes
+  d'arc pour la lettre entière, 1 minute pour le trait, qui correspond au MAR).
+  C'est donc un angle, pas une distance.
+- **Lire un score** : une acuité de 6/18 signifie qu'à 6 m de la charte, la
   personne lit une lettre qu'une personne normale lit à 18 m (≈ 0,33 en acuité
   décimale).
 :::::
@@ -169,52 +175,71 @@ maximal.
 
 ![](/assets/tableau_snellen.png)
 
-Limites :
+Limites :
 
 - L'acuité mesurée avec des optotypes ne mesurent que la **résolution maximale**
   du sujet
 - Mesure non écologique, qui s'applique mal aux objets **moins contrastés**
 
 On en a tenté une variante, avec une charte du même type où les lettres sont de
-moins en moins contrastées plutôt que de plus en plus petites. Mais il , mais
+moins en moins contrastées plutôt que de plus en plus petites. Mais il, mais
 évalue toujours en vision centrale.
 
-On va donc utiliser la **contrast sensibility function** (CSF) (x : fréquence
-spatiale, y : contraste) qui peut être faite à différentes excentricités : on
+On va donc utiliser la **contrast sensibility function** (CSF) (x : fréquence
+spatiale, y : contraste) qui peut être faite à différentes excentricités : on
 place le patient à 1m et lui demande jusqu'à quelle hauteur il est possible de
 percevoir l'alternance de bandes claires et foncées. L'acuité change donc en
 fonction du contraste.
 
 ![](/assets/2026-11-26-09-40-57.png){width="70%"}
 
-Unités liées aux fréquences spatiales (différentes des dernières !) :
+::: {.callout-warning}
+Mdr bonne chance je conseille vivement de ne meme pas lire cette section
+:::
 
-- $L$ : largeur d'un cycle en centimètres
-- $D$ : distance d'observateur par rapport à l'écran en centimètres
-- $\alpha$ : valeur angulaire de $L$ (ou **période**)
+Unités liées aux fréquences spatiales (différentes des dernières !) :
 
-La fréquence se déduit de la valeur angulaire d'un cycle, $L = \alpha$
-(période), par la formule $F = \frac{1}{\alpha}$. On exprime l'acuité d'un
-patient en cycles par degré (*c.p.d*). (Rappel : une minute d'arc fait 60
-degrés).
+- $L$ : largeur d'un cycle en centimètres
+- $D$ : distance d'observateur par rapport à l'écran en centimètres
+- $\alpha$ : valeur angulaire de $L$ (ou **période**)
 
-Donc, pour faire la **conversion avec l'acuité de Snellen** :
+La valeur angulaire d'un cycle (la **période**) se déduit de $L$ et $D$ :
+$\alpha = \frac{180}{\pi} \cdot \frac{L}{D}$ en degrés (approximation des petits
+angles (NE PAS APPRENDRE)). La fréquence est alors l'inverse de la période,
+$F = \frac{1}{\alpha}$. On exprime l'**acuité d'un patient en cycles par degré**
+(*c.p.d*). (Rappel : un degré vaut 60 minutes d'arc, donc 1 minute = 1/60 de
+degré).
+
+Donc, pour faire la **conversion avec l'acuité de Snellen** : avec le MAR en
+minutes d'arc, $F = \frac{30}{MAR} = 30 \times AV$ (par exemple 6/18 donne 10
+c.p.d).
+
+Inversement, on passe de la période des bandes à l'acuité. Un cycle valant 2
+MAR, $\text{MAR} = \alpha/2$ (en minutes d'arc) et donc
+$\text{AV} = \frac{1}{\text{MAR}} = \frac{2}{\alpha}$ ; si $\alpha$ est en
+degrés, $\text{AV} = \frac{1}{30\,\alpha}$.
+
+Exemple : des bandes de période $\alpha = 6' = 0{,}1°$ donnent
+$\text{MAR} = 3'$, soit $\text{AV} = \frac{2}{6} = \frac{1}{3} \approx 0{,}33$
+(6/18), et $F = \frac{1}{0{,}1} = 10$ c.p.d., ce qui vérifie bien
+$F = 30 \times AV$.
 
 ![](/assets/conversion_snellen.png)
 
 #### 2. Les atteints visuelles périphériques et syndrome de Charles Bonnet
-<!-- srs: stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-17 last=2026-11-27 next=2026-12-13 history=2026-11-18:e, 2026-11-21:g, 2026-11-27:g -->
+<!-- srs : stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-17 last=2026-11-27 next=2026-12-13 history=2026-11-18:e, 2026-11-21:g, 2026-11-27:g -->
 
 Ces pathologies ont un impact sur le signal visuel envoyé au cerveau, et on veut
 savoir comment le cortex va s'y adapter et comment le cerveau va changer. (but
 de cette section est juste d'avoir une idée générale)
 
-**Dégénérescence maculaire liée à l'âge** (DMLA) :
+**Dégénérescence maculaire liée à l'âge** (DMLA) :
 
 ::: {.columns}
 ::::: {.column width="50%"}
 Accumulation de "drusens" au niveau de la macula qui évolue vers une
-dégénérescence des cellules, dégradant donc la macula. Manifestations cliniques :
+dégénérescence des cellules, dégradant donc la macula. Manifestations
+cliniques :
 
 - Perte de la vision centrale progressive
 - Baisse d'acuité visuelle, difficultés de lecture, déformations de certains
@@ -229,19 +254,19 @@ dégénérescence des cellules, dégradant donc la macula. Manifestations cliniq
 
 Remédiation par médicaments, suppléments, bref traitement oculaire.
 
-<!-- source: 6_cog_visuelle.md -->
+<!-- source : 6_cog_visuelle.md -->
 
-**Dépigmentations rétiniennes** : perte des pigments des récepteurs, bâtonnets
+**Dépigmentations rétiniennes** : perte des pigments des récepteurs, bâtonnets
 puis cônes. Se développe par une vision en tunnel puis vision centrale jusqu'à
 cécité. Bilatéral et grande variabilité.
 
-**Glaucome** : pression dans l'œil causé par un manque d'évacuation de l'humeur
+**Glaucome** : pression dans l'œil causé par un manque d'évacuation de l'humeur
 endommage le nerf optique.
 
-**Cataracte** : opacification pathologique du cristallin qui réduit
+**Cataracte** : opacification pathologique du cristallin qui réduit
 progressivement la vision. Altération de la vision des couleurs.
 
-**Rétinopathies diabétiques** : 40% des diabétiques, perte de l'étanchéité des
+**Rétinopathies diabétiques** : 40% des diabétiques, perte de l'étanchéité des
 capillaires rétiniens, ischémie, donc néovascularisation comme en DMLA causant
 des œdèmes oculaires décollant la rétine.
 
@@ -250,14 +275,14 @@ périphériques, cause des hallucinations visuelles, mais pas de psychose, le
 patient est conscient du trouble. Hallucinations visuelles rétinopathies ou
 ophtalmopathiques.
 
-Ça fait penser au membre fantôme : déficit à un membre, qui cause des
+Ça fait penser au membre fantôme : déficit à un membre, qui cause des
 perceptions là-dedans. Ça fonctionnerait par rétro-injection sur V1, provenant
 des aires visuelles devenues excitables par l'absence de stimulation, qui ne
 reçoit plus d'afférences sensorielles rétiniennes signalant l'absence signal
 visuel.
 
-<!-- Règle de contro-latéralité de la vision : effet de superposition verticale -->
-<!-- médiane visuelle. Dans la figure du haut, la zone de chevauche ?? -->
+<!-- Règle de contro-latéralité de la vision : effet de superposition verticale -->
+<!-- médiane visuelle. Dans la figure du haut, la zone de chevauche ? ? -->
 
 #### 3. De la rétine vers le cortex moteur primaire
 
@@ -277,18 +302,19 @@ orientation, fréquence spatiale, mouvement, disparités. On a donc un codage
 d'une multitude de cartes rétinotopiques.
 
 #### 4. Atteintes des radiations optiques ou du cortex primaire
-<!-- srs: stage=1 ease=2.50 interval=1 lapses=0 created=2026-11-23 last=2026-11-27 next=2026-11-28 history=2026-11-27:g -->
+<!-- srs : stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-23 last=2026-12-02 next=2026-12-08 history=2026-11-27:g,2026-12-02:g -->
+<!-- deck : i_cognition_visuelle_dup__4_atteintes_des_radiations_optiques.md -->
 
 ##### Hémianopsie & Blindsight
 
-**Hémianopsie latérale homonyme** (HLH) : hémianopsie dans laquelle la perte du
+**Hémianopsie latérale homonyme** (HLH) : hémianopsie dans laquelle la perte du
 champ visuel se situe du côté opposee à la lésion l'ayant entrainée. Homonyme
 car le champ visuel perdu est, par rapport au malade, du même côté pour les 2
 yeux. C'est une preuve de l'organisation rétinotopique du système au niveau de
 V1.
 
-Dans la cécité corticale (atteinte de V1) : rétrécissement du champ visuel,
-manifeste phénomène de **blindsight**. Il y en a 2 types dans la littérature :
+Dans la cécité corticale (atteinte de V1) : rétrécissement du champ visuel,
+manifeste phénomène de **blindsight**. Il y en a 2 types dans la littérature :
 
 - **Type 1** est performance supérieure au hasard sans perception
 - **Type 2**, impression vague, expérience subjective floue, et toujours
@@ -298,7 +324,7 @@ manifeste phénomène de **blindsight**. Il y en a 2 types dans la littérature 
 ::::: {.column width="50%"}
 L'**analyse périmétrique** est une tâche comportementale qui permet de savoir
 précisément la topographie du champ visuel aveugle. On présente des baguettes
-orientées, et il doit donner 3 types de réponses : verbalement, réponse
+orientées, et il doit donner 3 types de réponses : verbalement, réponse
 manuelle, réponse motrice (attraper la baguette).
 :::::
 
@@ -307,17 +333,17 @@ manuelle, réponse motrice (attraper la baguette).
 :::::
 :::
 
-- Tâche : estimer l'orientation de la baguette présentée dans l'hémi-champ
+- Tâche : estimer l'orientation de la baguette présentée dans l'hémi-champ
   visuel "aveugle"
-- VI principale : modalité de la réponse (verbale vs manuelle vs motrice)
-- VI 2 : oreintation de la baguette (horizontale, verticale, 45º, -45º)
-- VD : orientation estimée (0 à 180º)
-- VT : corrélation VI 2 / VD
+- VI principale : modalité de la réponse (verbale vs manuelle vs motrice)
+- VI 2 : oreintation de la baguette (horizontale, verticale, 45º, -45º)
+- VD : orientation estimée (0 à 180º)
+- VT : corrélation VI 2 / VD
 
 Bonne corrélation pour reach (motrice) mais pas pour les autres. Il y a donc des
 bonnes capacités résiduelles dans la partie aveugle, **que dans la tâche
 motrice**. On peut revenir sur nos modèles neurofonctionnels. Dans V1, il y a
-deux grandes voies de traitements : voie de perception pour l'**action**
+deux grandes voies de traitements : voie de perception pour l'**action**
 (dorsale) et pour l'**identification** (ventrale). Il y a des aires
 spécialisées.
 
@@ -330,7 +356,7 @@ la lésion quand il est présenté dans la partie aveugle.
 ::::: {.column width="67%"}
 Pour le même type de données chez les humains, on fait une manipluation où on
 inhibe V1 par TMS. Quand ils ne sont plus conscient du stimulus qu'on leur
-présente lors des essais, on leur demande de :
+présente lors des essais, on leur demande de :
 
 - Deviner l'orientation
 - Donner une évaluation de leur certitude
@@ -352,21 +378,21 @@ une tâche d'amorçage subliminale où le participant doit dire le plus vite
 possible si le chiffre est plus grand ou plus petit que 5, et être amorcé par
 des chiffres facilite ou inhibe la réponse motrice.
 
-<!-- source: 7_cog_visuelle.md -->
+<!-- source : 7_cog_visuelle.md -->
 
-##### Modèle pathologique : double rôle de V1 et voies sous-corticales
+##### Modèle pathologique : double rôle de V1 et voies sous-corticales
 
 On reste pour l'instant dans un modèle qu'ascendant. On va essayer d'expliquer
-deux phénomènes :
+deux phénomènes :
 
-- "*Sight in blindisght*" : alors qu'il ne sait pas reporter la présence d'un
+- "*Sight in blindisght*" : alors qu'il ne sait pas reporter la présence d'un
   objet dans la partie aveugle, il a des capacités résiduelles. On propose que
   c'est par les voies sous-corticale qui vont se projeter sur les aires
   extra-striées (au-delà de V1).
-- "*Blind in blindsight*" : pas capable de reporter les stimuli qui vont
+- "*Blind in blindsight*" : pas capable de reporter les stimuli qui vont
   pourtant activer les aires extra-striées
 
-3 hypothèses sur le rôle de V1 dans la conscience visuelle :
+3 hypothèses sur le rôle de V1 dans la **conscience visuelle** :
 
 1. L'activation des aires extrastriées qui dépend des afférences massives de la
    voie géniculo-striée
@@ -389,19 +415,22 @@ faudrait montrer qu'inhiber les zones supérieures baisse aussi les performances
 
 ![](/assets/resultats_trigrammes_v1.png){width="40%"}
 
-##### Traitement : peut-on restaurer la vision des patients hémianopsiques ?
+Le blindsight serait donc des traitements résiduels des processus de la
+conscience visuelle, en absence de rétroinjéction.
+
+##### Traitement : peut-on restaurer la vision des patients hémianopsiques ?
 
 Il peut y avoir une récupération spontanée après quelques mois, par exemple s'il
 y a eu une hémorragie, mais au-delà de ça on peut la considérer comme
 irréversible. Il y a des thérapies compensatoires, ou de réhabilitation.
 
-**Thérapies de compensation** : apprendre à mieux explorer le champ visuel. Par
+**Thérapies de compensation** : apprendre à mieux explorer le champ visuel. Par
 mécanisme top-down (réhabilitation oculomotrice) ou bottom-up (stimulation dans
 le cortex pour renforcer orientation et regard). Dans les mesures périmétriques,
 ça amène à des baisses de TR dans des tâches, élargissement du champ de
 recherche visuelle, et dans les scores au questionnaire d'évaluation subjective.
 
-**Thérapies de réhabilitation** : on va proposer des tâches dans la partie "zone
+**Thérapies de réhabilitation** : on va proposer des tâches dans la partie "zone
 grise" de détection du patient. On va faire des tâches de discrimination de
 formes, etc. Résultats avec récupération variable. Aussi, on va faire des tâches
 pour rendre explicites des traitements implicites. On entraîne à choix forcé, et
@@ -414,14 +443,15 @@ réplications).
 
 Il se place dans un contexte de modèles qui tentent d'expliquer la
 reconnaissance visuelle. Il défend que les boucles de rétroinjections permet
-reconnaissance d'objet (et non pas conscience comme avant). Il propose un modèle
+reconnaissance d'objet (dans la dernière partie on se concentrait sur la
+conscience) en permettant des inférences perceptuelles. Il propose un modèle
 qu'on aura un traitement très rapide de l'information qui va faire une première
 analyse, qui sera rétroinjectée au niveau de V1 et V2, qui agiraient comme des
 tableaux noirs sur lesquels les aires supérieures vont écrire.
 
 ::: {.columns}
 ::::: {.column width="50%"}
-Integrated model :
+Integrated model :
 
 - Large arrows represent the activity carried by the M pathway that activates
   the visual areas first
@@ -435,22 +465,30 @@ Integrated model :
 :::::
 :::
 
-Il remet en question les modèles hiéarchiques, traitement du global vers le
-local, de 3D à 2D. Il permet différentes prédictions :
+Il remet en question les modèles hiérarchiques (local vers global, 2D vers 3D) :
+il propose au contraire un traitement du **global vers le local**, où l'analyse
+3D de la scène précède et contraint l'analyse locale. Il en tire plusieurs
+prédictions :
 
-- Global avant local
-- Global 3D module analyse locale
-- Première analyse supprimée par supression de l'information de luminance, et
-  robuste à un faible contraste
+- **Global avant local** : le premier passage rapide (voie M) donne la
+  configuration d'ensemble avant les détails fins.
+- **Le global 3D module l'analyse locale** : l'interprétation 3D (profondeur,
+  occlusion, perspective) sert de prior qui désambiguïse les traits locaux.
+- **Première analyse supprimée par suppression de la luminance, et robuste à un
+  faible contraste** : ce premier passage est porté par la voie M, achromatique
+  et sensible aux faibles contrastes ; un stimulus isoluminant le fait donc
+  disparaître.
+
+Ces prédictions portent sur le premier passage ascendant, pas sur la boucle de
+rétro-injection elle-même.
 
 #### 2. Les connexions descendantes et boucles de rétro-injections
 
 Bullier se base sur des études qui montrent la latence d'activité de différentes
 aires. On s'attend à un rôle sur la spécialisation fonctionnelle précoce. Étude
-IRM où on mesure activité des aires visuelles. Que le stimulus soit présent ou
-pas, le pic d'activation n'est pas dépendante de la présence ou non du stimulus.
-Donc ça va à l'encontre de l'idée que l'activité de V1 est uniquement causée par
-le stimulus.
+IRM où on mesure activité des aires visuelles. Le pic d'activation n'est pas
+dépendante de la présence ou non du stimulus. Donc ça va à l'encontre de l'idée
+que l'activité de V1 est uniquement causée par le stimulus.
 
 Activité BOLD plus forte quand on perçoit la cible. Donc plus liée à la
 **performance qu'à la présence du stimulus**. Les auteurs vont donc défendre
@@ -468,9 +506,9 @@ organisation perceptuelle interactive à des étapes précoces**.
 
 ::: {.columns}
 ::::: {.column width="67%"}
-Quel rôle de V1 pour la perception visuelle ? Tâche de discrimination
+Quel rôle de V1 pour la perception visuelle ? Tâche de discrimination
 figure/fond avec des macaques. Différenciation du signal à 90 ms. Il y a donc 2
-phases distinctes dans V1 : une réponse précoce liée au traitement ascendant et
+phases distinctes dans V1 : une réponse précoce liée au traitement ascendant et
 une tardive vers 90 ms qui apparaît que lorsque l'animal détecte la figure.
 Montre en aucun cas que c'est lié aux rétroinjections, même défaut que toutes
 les études précédentes.
@@ -491,12 +529,12 @@ moment où les rétroinjections arrivent.
 
 ![](/assets/tms_v5.png){.column width="70%"}
 
-- x : temps auquel V1 se fait inhiber par rapport à V5
-- y : rapport de présence de phosphènes, 1 = présent et en mouvement, 4 = rien
-- shape : control / test
+- x : temps auquel V1 se fait inhiber par rapport à V5
+- y : rapport de présence de phosphènes, 1 = présent et en mouvement, 4 = rien
+- shape : control / test
 
 Mais comment c'est possible qu'on puisse continuer de voir un objet immobile
-alors que V1 est inhibé ? V5 aurait donc une rétroaction aussi sur d'autres
+alors que V1 est inhibé ? V5 aurait donc une rétroaction aussi sur d'autres
 zones comme V2. Ou qu'on a perturbé le retour de V5 spécifiquement et pas les
 autres j'ai pas tout compris je crois pas que ce soit trop important lol si tu
 lis ça bonne chance
@@ -538,61 +576,94 @@ FIN DU COURS REPRIS CORRECTEMENT
 :::
 
 ## Chapitre 2 - Perception des formes, des objets et des scènes
-<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-11-24 next=2026-11-25 -->
+<!-- srs : stage=1 ease=2.50 interval=1 lapses=0 created=2026-11-24 last=2026-12-05 next=2026-12-06 history=2026-12-05:g -->
 
-##### A. Caractéristiques de la perception visuelle
+::: {.callout-tip title="Objectifs pédagogiques"}
+- Comprendre les **contraintes biologiques** du traitement cortical du signal
+  visuel et les **conséquences de ces contraintes** sur le traitement du signal
+  et la fonction visuelle de manière générale et identifier les **principales
+  étapes de traitement** dans la hiérarchie du traitement visuel.
+- Comprendre les différentes étapes et modèles de traitement impliquées dans la
+  **perception des formes**, des objets et des scènes et identifier les
+  différents problèmes.
+- **Identifier** les principales **atteintes centrales** du système visuel et
+  leurs **conséquences sur le traitement du signal et la fonction visuelle** de
+  manière générale (signes et syndrome associés aux différentes atteintes,
+  savoir les \*\*\*\*expliquer en lien avec les contraintes\*\* biologiques\*\*
+  du traitement précoce du signal visuel, existe-t-il des programmes de
+  prévention/traitements/rééducation)
+- Comprendre ce que montrent ces atteintes sur le **traitement cortical et le
+  fonctionnement du système visuel** = les atteintes du système visuel comme
+  modèle pathologique
+:::
 
-La perception est :
+![](/assets/frise_plan_dup_2.png)
 
-- En 3D
+### A. Caractéristiques de la perception visuelle
+
+La perception est :
+
+- En 3D, à partir de 2 signaux séparés issus de rétines 2D
 - Rapide
 - Unifiée (en tant qu'expérience totale, à partir d'une scène multimodale
   morcelée)
-- FIX: un autre truc
+- Flexibile et robuste : constance et invariance perceptive, mais aussi
+  reconaissance malgré variations
+- Le produit de la perception est intimement lié à la mémoire
 
-##### B. Les contraintes anatomo-fonctionnelles et modularité du traitement visuel
+### B. Les contraintes anatomo-fonctionnelles et modularité du traitement visuel
 
+#### 1. Présentation générale : hiéarchie - intégration, double voie et modularité du traitement visuel
+
+::: {.columns}
+::::: {.column width="67%"}
 On va traiter l'hypothèse qu'on ait des modules de traitements indépendants des
 autres.
 
 V1 accueille une multitude de cartes rétinotopiques, et on va devoir
-reconstruire la scène en réintégrant spatialement e dimensionnellement ces
-informations. Dans V1, les champs récpteurs augmentent le long de la hiéarchie
+reconstruire la scène en réintégrant spatialement et dimensionnellement ces
+informations. Dans V1, les champs récepteurs augmentent le long de la hiérarchie
 du traitement visuel. Cela nous permet d'extraire des caractéristiques de plus
-en plus complexe. L'intégartion des mouvements locaux en un mouvement glboal
+en plus complexes. L'intégration des mouvements locaux en un mouvement glboal
 peut être difficile.
+:::::
+
+::::: {.column width="33%"}
+![](/assets/v1_cartes_acceuil.png)
+:::::
+:::
 
 Ça fait qu'il y a des aires spécialisées. Par exemple, V4 est spécialisé dans la
-couleur (mais le traitement de la couleurs reste diffus dans un réseau, et V4 ne
-fait pas que de la couleur). On **plusieurs aires spécialisées organisées en
+couleur (mais le traitement de la couleur reste diffus dans un réseau, et V4 ne
+fait pas que de la couleur). On a **plusieurs aires spécialisées organisées en
 hiéararchie**, ainsi que deux voies de traitements, appuyées sur ventrale et
 dorsale.
 
-##### Double voie du traitement visuel
+#### 2. Double voie de traitement signal visuel : perception pour l'actionn / perception pour l'identifciation
 
-##### Double modèle de Goudale et Milner
+##### 2.1. Double modèle de Goudale et Milner : voie ventrale ("quoi") vs voie dorsale ("où / comment")
 
 > Il faut faire la différence netre modèles psychologiques et contraintes
 > biolgoiques, même si les deux sont intemement liés
 
-<!-- FIX: diapo du modèle -->
+![](/assets/modele_goudale_milner.png)
 
 Ils vont proposer que le traitement se différencierai selon les voies de
-traitements, qui seraient "séparées" :
+traitements, qui seraient "séparées" :
 
-- Ventrale : à la fois magno et parvo, perception pour l'action
-- Dorsale : que magno, perception pour l'identification
+- Ventrale : **à la fois magno et parvo**, perception pour l'action
+- Dorsale : que magno, perception pour l'identification
 
 Ils vont supposer que ces processus sont **indépendants** fonctionnellement.
 Elles pourraient avoir des communications, mais elles seraient indirectes.
 
-##### Modèles pathologique
+##### 2.2. Modèles pathologique : double dissociation
 
-On va voir 2 pathologies : agnosie et ataxie.
+On va voir 2 pathologies : agnosie et ataxie.
 
 Sebastian sait où et comment agir sur les objets, mais pas le "quoi".
 
-La tâche de la lettre montre une double dissociation :
+La tâche de la lettre montre une double dissociation :
 
 - Autre patient à qui on demande de mettre une feuille de papier dans une fente,
   quand elle doit la mettre, pas de soucis, mais quand on demande de reproduire
@@ -600,19 +671,20 @@ La tâche de la lettre montre une double dissociation :
 - Autre patient sont incapables de mettre la lettre pour poster, mais peuvent
   orienter
 
-C'est à partir de là qu'on propose la distinction de ces deux voies.
+![](/assets/double_disso_double_voie.png){width=70%}
 
-Ataxie :
+C'est à partir de ces observations qu'on a proposé la distinction de ces deux
+voies.
 
-Ils auront du mal à produire un geste visuomoteur, alors que la capacité
-d'identification va être préservée. On peut quand même montrer qu'il est capable
-de faire ses gestes si on lui impose un délai. C'est-à-dire qu'on présente une
-cible et qu'on lui donne comme consigne :
+Les patients **ataxiques** auront du mal à produire un geste visuomoteur, alors
+que la capacité d'identification va être préservée. On peut quand même montrer
+qu'il est capable de faire ses gestes si on lui impose un délai. C'est-à-dire
+qu'on présente une cible et qu'on lui donne comme consigne :
 
-- De pointer immédiatement : pointage imprécis
-- De pointer après un délai (indiqué dans la tâche) : amélioration du pointage
+- De pointer immédiatement : pointage imprécis
+- De pointer après un délai (indiqué dans la tâche) : amélioration du pointage
 
-Donc on propose que la mobilisation de la voie dorsale se fait pour des gestse
+Donc, on propose que la mobilisation de la voie dorsale se fait pour des gestse
 précis et rapides. Mais quand on doit agir sur une cible "mémorisée", on peut
 passer par la voie ventrale.
 
@@ -623,18 +695,18 @@ Maintenant, on va voir des limites des arguments présentés précédemment.
 
 On va regarder, au lieu de l'effet d'une lésion, d'une condition expérimentale.
 
-Illusion des cercles décrit un effet de contexte : on décrit la taille du cercle
+Illusion des cercles décrit un effet de contexte : on décrit la taille du cercle
 relativement aux choses qui sont autour (on a parlé des effets de contexte hier
 par les rétroinjections). Quand on fait une tâche de saisie de ces cercles
 centraux, on se rend compte que la **pince est correctement ajustée** à la
 taille du cercle, et non la taille perçue. C'est une **simple dissociation** en
 faveur de l'indépendance fonctionnelle.
 
-Face illusion : masque représentant un visage, avec partie concave et convexe,
+Face illusion : masque représentant un visage, avec partie concave et convexe,
 qui va tourner de convexe à concave. On n'arrive pas à voir le visage concave
-comme convexe. Condition de notre tâche :
+comme convexe. Condition de notre tâche :
 
-FIX: pas tout écouteé
+FIX : pas tout écouteé
 
 Histoire d'information binoculaire. Floute et met entille un œil pour ne pas
 utiliser informations bincoulaires
@@ -646,14 +718,14 @@ Ils vont demander aux sujets de dessinner sur une feuille la position du point
 de référence et donc estimer la distance. Il doit pointer soit sur la cible soit
 sur sa propre tête. Soit pointer soit dessiner je crois.
 
-Condition pointage normal : sujetp ointe bien point de référence. Condition
-illusion : dissociation car dans traitement explicite, reésultat illusoire,
+Condition pointage normal : sujetp ointe bien point de référence. Condition
+illusion : dissociation car dans traitement explicite, reésultat illusoire,
 alors que dnas l'autre pointe bien vers la cible, en arrière du point e
 référence (graph de gauche / graph de droite). Ça montre que la voie de la
 percpetion pour l'dientificdation est affectée apr l'illusion mais perception
 pour la'ction ne l'est pas. Ça montre une dissociation simple.
 
-Autre type de tâche : illusion de Ponzo, barre du premier plan apparaît plus
+Autre type de tâche : illusion de Ponzo, barre du premier plan apparaît plus
 petite que celle à l'arrière plan, car on traite la perspective. La taille de la
 pince n'est pas affectée par le stimulus illusoire, mais la vitesse et force de
 préhension sont bien affectées par l'illusion.
@@ -663,7 +735,7 @@ drosale. La critique de ces auteurs est donc qu'on ne regarde pas tous les
 apramtres de la tˆåche visuo-motrice, et donc on se met dans les meilleures
 conditions pour mettre e névidence un effet.
 
-2 autres illusions : on met contexte (carré incliné) et le sujet doit évaluer
+2 autres illusions : on met contexte (carré incliné) et le sujet doit évaluer
 orientation de la barre (c'est le road and frame test). On est biaisé dans le
 sens du cadre.
 
@@ -685,3 +757,127 @@ mieux conclure à une différence fonctionnelle (processus distincts dans ces de
 voies) mais pas indépendance fonctionnelle, car les 2 tˆåchesp ourraient faire
 intervenir un processus particulier différent alors que le reste des processus
 mis en œuvre restent en commun.
+
+<!-- CM9 -->
+
+Modularité du traitement visuel, déjà au niveau cortical, puis au niveau des
+modèles.
+
+V2 serait imlpiquée dans le traitement des contours, notamment de la ségrégation
+figure/fond. En suivant la voie ventrale, l'aire V4 notamment impliquée dans la
+couleur et les contours. Une grosse proportion de neurones répond à des stimuli
+de couleurs spécifiquement. Une lésion de V4 peut fiare une achromatopsie
+corticale.
+
+<!-- FIX : diapo voie dorsale/ventrale -->
+
+Puis les aires TEO/PIT et TE/AIT (nom varie selon la méthodlogie de découpe) :
+représentations visuelles complees, configurations et formes d'objet, alors que
+TEO/TE représentation plus élaborées des objets et reconnaissance avec
+invariancer (position taille, point de vue...).
+
+Donc cellues répondant à des patterns complexes, appretnant à des régularités
+visuelles d'une catégorie, par exemple un chat -> 2 boules. On peut donc mettre
+en évidence des simpliciations d'objets auxquelles elles répondent. On va donc
+av oir des régions spécifiques a des catégories et neurones répondant à c
+ertains objet dans le cortex inféro-temporal. Ça implique la FFA et LOC
+(complexe occipital lateral).
+
+Tâche où distracteur est fait de la cible et d'un autre stimulus, on fait un
+morphing en différentes part de chaque stimulus. On applique une TMS sur une
+zone dédidée à perception des visages, une traitement des scènes, une zone
+contrôle. Autre tˆåche où on présente des visages plutôt que des maisons, aussi
+morphés (visage-visage). Quand on perturbe activité, altération des performances
+quand perturbation de FFA et OFA.
+
+Il y a donc une double dissociation etnre OFA et FFA. Étude chezp atient
+implanté qui montre, où la stimulation de la FFA va déformer les visages. Les
+zones supérieures rórientent les activités locales.
+
+On a donc vue une certaine modularité, mais assez poreuse, il y a une
+spécialisation dans une certaine mesure. On peut le retrouver en
+neuropsychologie avec certaines agnosies :
+
+- Agnosie de la forme : dysfonctionnement des traitemnest percreptifs de bas
+  niveau, liés à l'extraction des caractérsitqiues 2d du stimulus comme les
+  bords, els coins
+- L'agnosie intégraive : déficit de traitements qui sous-tendent les groupements
+  percpetifs et l\['intégration des caractérsitqiues visuelels éle´ntaires en
+  objet perceptif
+- Agnosie de transformation : échec dans l'étape finale de construction d'uen
+  représentation indépdante du pont de vue de l'observateur
+
+Elles arrivent selon des lésions à différentes étapes de la voie ventrale. La
+prosopagnosie en particulier est intéressasnte
+
+Le mouvmeent est uen variation de position au cours du temps. On encode pas de
+manière continue, mais une variation de position au cours du temps, à partir
+d'un échantillonnage à une certaine fréquence. On passe donc du mouvement
+continu à un mouvement discret dit **apparent**, car il est recréé.
+
+Le **aprerture problem** est que la direction du mouvemnet est ambigüe quand le
+champ récepteur est petit. Une barre qui va vers la gauche, ou vers le haut,
+peut produire la même stimulation sur une petite localité. Ça peut produire le
+barbe pole illusion qui peut chagner des directions de mouvements selon ce à
+tarvers quoi on le voit.
+
+Dans la voie ventrale on a un codage de plus en plus complexe :
+
+- V3 : forme à partir du mouvement
+- V5 : détection de mouvements cohérents
+
+Cette dernière notion s'applique à des stimuli qui ont une direction de
+mouvement corrélée. V5 détecte cette cohérence. Ça permet de coder les
+mouvements de notre propre corps, et dans l'autre sens, des objets particuliers
+qui se déplacent dans une scène. Abîmer MT cause une hausse du seuil de
+détection de cohérence.
+
+L'**akinétopsie** est une incapacité à voir le mouvement, souvent après une
+lésion de V5. Cortex pariétal est impliqué dans transformation d'information
+sensorielle en sortie motrice. Permet d'extraire les coordonnées visuelles pour
+agir. Impliqué dans les représentations spatiales, dans l'attention, et
+différentes activités motrices. Une lésion de celui-ci peut résulter en
+extinction et héminégligence.
+
+L'extinction est relatif à des espaces, donc pas centré sur le milieu du regard
+comme le champ visuel. Il y a différents espaces : égocentré, allocentré, etc.
+L'extinction est qu'un stimulus "s'étient" quand euh FIX : mettre la diapo lol
+
+On le provoque par TMS et demande une tache de détection. Stimulus apparait dans
+CVG, CVD, ou de manière bilatérale. On montre donc le rôle crucial du cortex
+pariétal droit car il augmente les rrerus FIX : diapo
+
+Héminéglience : extinction en fait partie, c'est une pathologie liée à
+l'incapacité de "rendre compte" (reporter la présence d'un stimulus) dans
+l'espace contralésionnel, et d'y répondre, et s'orienter. Je note pas mais y'a
+toutes les taches classiques.
+
+<!-- cm 10 -->
+
+NSU dépend des espaces. Patient a toujours la repreesntaiton de la gauche des
+objets cari l peut dessiner la gauche d'un paillon les yeux fermés. Pareil si on
+demande d'imaginer la place dans un sens ou dans l'autre, on perd la gauche de
+chaque point de vue. La possibilité de s'imaginer l'hémi-espace ocntrolésionnel
+serait alros préservé, seul l'accès à l'information serait perturbé = trouble de
+l'exploration (des représentations mentales) ?
+
+EEG montre activité de catégorisation en environ 100 ms.
+
+ya des études qui font différence entre identifier, catégoriser, et détection de
+l'objet. D'abord on peut détecter, puis le catégoriser, puis l'identifier. La
+catégorisation et détection prendrait le même temps, identification prendrait
+plus de temps.
+
+Donc dans les modèles ascendants, on perçoit du local ou global.
+
+<!-- FIX : diapo modèles de reconnaissance d'objets -->
+
+L'intégration est l'assemblage des différentes dimensions, localisaitons,
+temporellement. Certains pensent que pas besoin d'intégration par traitement des
+signaux simultanés des neurones de bas niveau mais j'arrive pas à savoir si on
+doit l'apprendre. Des modèles vont à l'inverse partir d'une supposition sur la
+catégorie de l'objet : on partirait de l'information de basse fréquence, traitée
+par la voie magno, puis on fait des suppositions sur les informations locales.
+On part donc du global vers le local.
+
+FAIRE SUJET BLANC ET TD AUSSI

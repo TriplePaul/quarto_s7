@@ -1,16 +1,14 @@
 ---
 id: modele_memoire_cours
 aliases: []
-tags: []
+toc-depth: 4
+toc-expand: 3
 ---
 <!-- source: 1_modele_memoire.md -->
 
+<!-- TODO: mettre évaluation de la qualité du cours -->
+
 # Partie I - Mémoire Sémantique
-
-- [[i_modele_memoire]]
-- [[ii_modele_memoire]]
-
-## 1. Rôle et nature des modèles en Psychologie Cognitive
 
 Qu'est-ce qu'on attend d'un psychologue ? Manière de penser et prendre des
 problemes et avoir une démarche de curisosité et comprenant enjeux et
@@ -18,163 +16,141 @@ conséquences à la fois sur la connaissance et le cas qu'on a en face de nous. 
 ne cherche pas a enseigner des savoirs, qui sont trop changeants, mais du
 savoir-faire. Pour comprendre le domaine il faut comprendre ses enjeux.
 
-Fortement conseillé de prendre des notes. Le cours est très lié au cours de
+## 1. Rôle et nature des modèles en Psychologie Cognitive
 <!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-09 last=2026-11-10 next=2026-12-18 history=2026-09-11:g, 2026-09-15:g, 2026-09-29:g, 2026-11-10:g -->
 
 ### 1.1. Quelles contraintes pour un modèle de la mémoire ?
 
-Le concept de mémoire peut s'exprimer de 3 manière différentes :
+Le concept de mémoire peut s'exprimer de 3 manières différentes :
 
-1. Mémoire par apprentissage, en vivant, notre système se modifie, notre
-   comportement est modifié. On a pas besoin de conscience qu'on a vécu cet
+1. **Mémoire par apprentissage**, en vivant, notre système se modifie, notre
+   comportement est modifié. On n'a pas besoin de conscience qu'on a vécu cet
    apprentissage. Marcher est une expression de mémoire. Même une porte à de la
    mémoire
-2. Mémoire permettant de comprendre le monde. Demande d'avoir conscience que le
-   monde existe en dehors du moi actuel. On a un sens des choses, c'est-à-dire
-   qu'on sait ce que sont les objets dans le monde et les relations entre eux.
-   Quelles ont été les régularités
-3. Mémoire des évènements singuliers vécus qui permet d'expérimenter mentalement
-   une situation ancrée dans une situation spatio-temporelle précise, c'est le
-   "remember"
+2. **Mémoire permettant de comprendre le monde**. Demande d'avoir conscience que
+   le monde existe en dehors du moi actuel. On a un sens des choses,
+   c'est-à-dire qu'on sait ce que sont les objets dans le monde et les relations
+   entre eux. Quelles ont été les régularités
+3. **Mémoire des évènements singuliers vécus** qui permet d'expérimenter
+   mentalement une situation ancrée dans une situation spatio-temporelle
+   précise, c'est le "remember"
 
-![[1_modele_memoire 2026-09-10 11.26.39.excalidraw]]
-
-Ces expressions ne correspondent pas nécéssairement à des systèmes de mémoire
+Ces expressions ne correspondent pas nécessairement à des systèmes de mémoire
 différents. On ne connait pas les relations entre les mécanismes les
 sous-tendant.
 
 Comment peut-on intervenir dans cette affaire ? On va tenter de remédier le
 fonctionnement de l'être humain, on doit donc agir dessus et devons alors le
-comprendre. Mais on a un gros problème : on peut être sur que chaque instant est
-différent de l'instant passé. Chaque situation est inédite. C'est très important
-car la mémoire est l'influence du passé sur le présent mais ce dernier est
-toujours différent du premier. Il faut donc que notre système soit capable de
+comprendre. Mais on a un gros problème : que chaque instant est différent de
+l'instant passé, chaque situation est inédite. C'est très important, car la
+mémoire est l'influence du passé sur le présent mais ce dernier est toujours
+différent du premier. Il faut donc que notre système soit capable de
 **généralisation** soit ici la capacité de gérer des ressemblances de stimuli
 présents avec des représentations en mémoire.
 
-Fun fact campus de Grenoble a été crée pour faire des robots qui se balladaient
-dans l'environnemnet. Un ordinateur est très performant car il transforme un
+Fun fact campus de Grenoble a été créé pour faire des robots qui se baladaient
+dans l'environnement. Un ordinateur est très performant, car il transforme un
 environnement mouvant en quelque chose de fixe. On a une interface entre le
 monde et l'ordinateur qui est son utilisateur. Mais si on veut plonger un
 système directement dans l'environnement, il faut qu'il gère intelligemment
 cette généralisation.
 
-### 1.2. Pourquoi recourir aux modèles et prédominance de la métaphore spatiale-représentationnelle ?
+### 1.2. La métaphore spatiale
 
-Comment s'y prendre ? De manière scientifique standard, ce qu'on doit expliquer
-est quelque chose à expliquer et non quelque chose sur quoi j'ai des impulsions
-non définies ? On doit expliquer quelque chose qu'on ne connait pas. On imagine
-donc que ça fonctionne comme quelque chose que je connais et qui a les même
-propriétés de fonctionnement. Par expérimentation on peut voir si humain à les
-mêmes propriétés de fonctionnement que le modèle.
+Commment approcher le sujet ?
 
-Actuellement, 80% des recherches qu'on pourra lire, et 99% des autres recherches
-qui se servent de la mémoire, partagent le fait d'avoir choisi un certain type
-de modèle pour réfléchir sur la mémoire. C'est que la **mémoire est un espace**,
-où on y range des choses. Il est donc important d'être conscient des choix qui
-ont été faits. Ce sont des paris et non des réalités.
+> De manière scientifique standard, ce qu'on doit expliquer est quelque chose à
+> expliquer et non quelque chose sur quoi j'ai des impulsions non définies ? On
+> doit expliquer quelque chose qu'on ne connait pas. On imagine donc que ça
+> fonctionne comme quelque chose que je connais et qui a les mêmes propriétés de
+> fonctionnement. Par expérimentation, on peut voir si humain aux mêmes
+> propriétés de fonctionnement que le modèle.
+>
+> Actuellement, 80% des recherches qu'on pourra lire, et 99% des autres
+> recherches qui se servent de la mémoire, partagent le fait d'avoir choisi un
+> certain type de modèle pour réfléchir sur la mémoire. C'est que la **mémoire
+> est un espace**, où on y range des choses. Il est donc important d'être
+> conscient des choix qui ont été faits. Ce sont des paris et non des réalités.
+>
+> Cette manière de considérer la mémoire, en tant qu'espace, est la manière
+> standard d'y penser chez nous. Ce consensus permet d'avancer. Une fois qu'on
+> sait ça plein de choses deviennent évidentes : on a une pseudo-définition de
+> la mémoire. Qu'est-ce que la mémoire ? Procédure
+> encodage-stockage-récupération.
 
-Cette manière de considérer la mémoire, en tant qu'espace, est la manière
-standard d'y penser chez nous. Ce consensus permet d'avancer. Une fois qu'on
-sait ça plein de choses deviennent évidentes : on a une pseudo-définition de la
-mémoire. Qu'est-ce que la mémoire ? Procédure encodage-stockage-récupération.
+#### 1.2.1. Le modèle de Tulving
 
-Mais si donc la mémoire est un stocakge, on peut pas tenir le monde extérieur
+Mais si donc la mémoire est un stockage, on ne peut pas tenir le monde extérieur
 dans la tête. À partir de cet extérieur, on doit faire un **codage**
-(transformer le stimulus en queqlue chose de même nature que jsp quoi), qui nous
-donne une objet intérieur. Espace intérieur =/= extérieur. Se servir de la
-mémoire est retrouver la chose qu'on a mis à un endroit particulier
-(récupération, réactivation).
-
-Mais donc si on vit des choses différentes à chaque instant, ça fait que ce
-modèle résiste très mal au phénomène de généralisation, car rien ne se ressemble
-vraiment, chaque stimulus est différent. Le système doit être capable de dire
-que "cette chose qui arrive" ressemble assez à "cette chose stockée".
-
-### Les trois manifestations de la mémoire
+(**transformer le stimulus en quelque chose de même nature que la mémoire
+sémantique**), qui nous donne un objet intérieur. Espace intérieur =/=
+extérieur. Se servir de la mémoire, c'est retrouver la chose qu'on a mit à un
+endroit particulier (récupération, réactivation). Le système doit être capable
+de dire que "cette chose qui arrive" ressemble assez à "cette chose stockée".
 
 La solution conventionnelle a été apportée par Tulving et a restructuré les
-connaissances. Les 3 comportements de la mémoire correspondent à 3 systèmes
-différents, définis de plusieurs manières.
+connaissances. Les trois comportements de la mémoire correspondent à trois
+systèmes différents, définis de plusieurs manières. La **première** fait
+toujours consensus, très philosophique, en termes des "niveaux de conscience".
+Ces systèmes sont différents mais emboîtés : procédurale est mémoire de base,
+puis sémantique sous-partie de procédurale, etc.
 
-La **première** fait toujours consensus, très philosophique, en termes des
-"niveaux de conscience". Ces systèmes sont différents mais emboîtés :
-procédurale est mémoire de base, puis sémantique sous partie de procédurale,
-etc.
-
-- La mémoire procédurale s'exprime sans conscience du monde et de soi-même
-  (anoétique).
-- La mémoire sémantique permet de connaître le monde, on sait ce qu'est une
+- La mémoire **procédurale** s'exprime sans conscience du monde et de soi-même
+  (**anoétique**).
+- La mémoire **sémantique** permet de connaître le monde, on sait ce qu'est une
   pomme et que je n'aime pas les pommes. Elle permet de nous faire comprendre
-  que le monde existe indépendament de nous-même (noèse).
-- Épisodique est une capacité à revivre un moment passé : dmeande une conscience
-  de nous-même, notre existance permanente, réflexif, qu'on peut appeler voyage
-  mental.
-
-![[1_modele_memoire 2026-09-10 11.42.00.excalidraw]]
+  que le monde existe indépendamment de nous-même (**noèse**).
+- **Épisodique** est une capacité à revivre un moment passé : demande une
+  conscience de nous-même, notre existence permanente, réflexif, qu'on peut
+  appeler voyage mental (**autonoétique**).
 
 La **deuxième** définition est génétique, en suivant les étapes de développement
-:   la mémoire épisodique arrive forcément après la sémantique, ce qui peut
-    donner l'impression que les enfants n'en ont pas. Mais ca colle pas trop
-    avec certaines données. Cet emboîtement est plus critiqué que la première
-    définition.
+\: la mémoire épisodique arrive forcément après la sémantique, ce qui peut
+donner l'impression que les enfants n'en ont pas. Cet emboîtement est plus
+critiqué que la première définition.
 
-Cet emboîtement est extrèmement contraint par le type de modèle qu'on a choisi.
-On a 3 comportements de mémoire : procédural, sémantique, épisodique. Ils ne
-sont pas tous aussi facilement concilliées avec le modèle sptial.
+Ces deux emboîtements sont extrêmement contraint par le type de modèle qu'on a
+choisi. On a trois comportements de mémoire : procédural, sémantique,
+épisodique. Ils ne sont pas tous aussi facilement conciliés avec le modèle
+spatial.
 
 - La mémoire sémantique a le mécanisme le plus simple à théoriser et définir. On
   stocke des représentations qu'on connait. C'est donc une mémoire qui va
-  extrêmement bien avec la métaphore spatiale. Elle peut être organisé de
+  extrêmement bien avec la métaphore spatiale. Elle peut être organisée de
   plusieurs manières.
-- La mémoire procédurale ne colle pas très bien elle, pas demanière très
-  efficace. La conséquence est qu'on a beaucoup de règles de fonctionnemnet mais
+- La mémoire procédurale ne colle pas très bien elle, pas de manière très
+  efficace. La conséquence est qu'on a beaucoup de règles de fonctionnement mais
   très peu d'explications.
 - La mémoire épisodique elle est définie comme une activation de représentations
   par la scène actuelle, recodage d'évènements. Pour s'en souvenir, il faut un
   système capable de très rapidement créer un index qui va relier les choses
   activées. Elle arrive donc après la mémoire sémantique.
 
-OK celui la je suis pas sur pas trop prendre au sérieux par pitié ne pas faire
-trop confiance à ce schéma
-
-![[1_modele_memoire 2026-09-10 11.49.51.excalidraw]]
-
---------------------------------------------------------------------------------
-
 <!-- source: 2_taches_squire.md -->
 
-# CM2 Modèles de la mémoire
+Vu que la mémoire sémantique est la base de la mémoire épisodique, si on la
+perd, on doit perdre la mémoire épisodique. Mais donc comment s'assurer qu'il
+s'agit bel et bien de systèmes distincts et non pas un seul ? Les **agnosies**
+sont des troubles de la mémoire sémantique. On a 2 types d'agnosies :
 
-- [[i_taches_squire]]
-- [[ii_taches_squire]]
-- [[iii_taches_squire]]
-
-Vu que la mémoire sémantique est la base de la mémoire épisodique, si on la perd
-on doit perdre la mémoire épisodique. Mais donc comment s'assurer qu'il s'agit
-bel et bien de systèmes distincts et non pas un seul ? Les **agnosies** sont des
-troubles de la mémoire sémantique. On a 2 types d'agnosies :
-
-- Spécifiques à une modalité : spécifique à une entreée sensorielle
+- Spécifiques à une modalité : spécifique à une entrée sensorielle
 - Catégories spécifiques : perdent le sens de certaines catégories d'objets
   (animaux, meubles...)
 
-On a des lourds problèmes à montrer la dépendance de ces deux, qui est recquis
+On a des lourds problèmes à montrer la dépendance de ces deux, qui est requis
 pour supporter le modèle de l'emboîtement. Imaginons que nous avons des patients
-avec une agnosie totale (perdent complètetement le sens des mots objets et
-choses), on ne pourrait pas falsifier notre hypothèse car on ne peut pas le
+avec une agnosie totale (perdent complètement le sens des mots objets et
+choses), on ne pourrait pas falsifier notre hypothèse, car on ne peut pas le
 tester étant donné qu'on ne peut pas communiquer avec lui.
 
-Imaginons alors qu'on a un patient qui a une amnésie antérograde : il sait
-reconnaitre un hippopotame mais ne se souvient pas de ses expériences avec.
-Oublie épisodique, mais pas des connaissances, on peut donc avoir la mémoire
-épisodique sans mémoire sémantique.
+Les amnésies antérogrades ne permettent pas de distinguer les mémoires
+sémantiques et épisodiques, car c'est un trouble de la mémoire autobiographique,
+qui affecte uniquement ce qui a un lien avec nous (sémantique personne vs. non
+personnelle).
 
 Déficit dégénératif, particulièrement la démence sémantique, ces patients
-montrent des énormes difficultées sémantiques mais très peu épisodiques. Ça
-remet en question l'emboîtement mais argumente vers leur distinctivité.
-
-Dichotomie de tulving :
+montrent des énormes difficultés sémantiques, mais très peu épisodiques. Ça
+remet en question l'emboîtement, mais argumente vers leur distinctivité.
 
   |              | Sémantique              | Épisodique                |
   | ------------ | ----------------------- | ------------------------- |
@@ -197,7 +173,28 @@ simple, l'expérimentateur peut être garant de ce qui s'est passé.
 $^3$ Jusqu'à qu'on rencontre quelqu'un avec des troubles de la mémoire
 épisodique
 
-On va voir :
+Le modèle en emboîtement a été mis à jour avec 2 nouveaux sous-systèmes :
+
+- Entre la mémoire épisodique et sémantique on a rajouté la **mémoire de
+  travail**. Elle gère les représentations sémantiques pour les indexer plus
+  clairement dans la mémoire épisodique (notion de buffer épisodique).
+- Le **système de représentation perceptive**, inventé car plus rien ne marchait
+  avec nos prédictions, on l'a rajouté entre mémoire procédural et sémantique.
+  Vivre un épisode change notre manière d'être et va affecter notre mémorisation
+  des choses je crois.
+
+Ce modèle propose aussi 3 acceptations :
+
+- L'information est encodée de façon **sérielle** dans les différents systèmes
+  (interdépendances)
+- L'information est stockée de manière **parallèle** dans les différents
+  systèmes
+- L'information peut être récupérée de manière **indépendantes** dans les
+  différents systèmes.
+
+#### 1.2.2. Les mesures de la mémoire
+
+Pour la mémoire sémantique :
 
 1. Vérification de phrases
 2. Identification sémantique catégorielle et spécifique
@@ -205,15 +202,15 @@ On va voir :
 4. Identification perceptive
 5. Complétions dem ots ou fragments
 
-- Tâche très utilisée par le passée de **vérification de phrase** où on
-  demandait de vérifier une phraes, style "Les perroquets ont des plumes",
-  réponse attendue : "Oui".
+- Tâche très utilisée par le passé de **vérification de phrase** où on demandait
+  de vérifier une phrase, style "Les perroquets ont des plumes", réponse
+  attendue : "Oui".
 - Tâches d'identification sémantique très différentes :
   - **Catégorielle** : on peut répondre sans connaître le stimulus particulier.
-    On sait répondre sans connaître l'exemplaire, par exemple on montre un
+    On sait répondre sans connaître l'exemplaire, par exemple, on montre un
     cheval, réponse attendue "cheval"
   - **Spécifique** : on doit répondre en connaissant l'exemplaire particulier :
-    par xemple on montre l'Autriche, réponse attendue "Autriche"
+    par exemple, on montre l'Autriche, réponse attendue "Autriche"
 - **Décision lexicale** : on cherche à voir si un mot est dans notre lexique
   interne et nos représentations.
 - **Identification perceptive** : on va demander d'identifier des items en
@@ -229,8 +226,8 @@ Tests de mémoire épisodique :
 
 - **Rappel libre** : on pose des questions qui forcent le sujet à revivre un
   évènement, par exemple la tâche rappel libre, mais on a un gros problème : on
-  est très nuls pour ça. Donc si on a très peu d'items que notre VI peut faire
-  varier, on a une mesure très nulle.
+  est vraiment nuls pour ça. Donc si on a très peu d'items que notre VI peut
+  faire varier, on a une mesure très nulle.
 - Le **rappel indicé** remédie à cette limite en donnant des indices comme la
   catégorie de mots. **Incident intentionnel** est le fait de présenter un truc
   dont le sujet ne se doute pas qu'il va devoir s'en rappeler et puis lui
@@ -239,25 +236,7 @@ Tests de mémoire épisodique :
   occuré pendant une phase d'apprentissage". Y répondre nécessite de revivre
   l'évènement
 
-On fait donc un nouveau modèle, qui ressemble beaucoup à l'ancience, mais avec 2
-nouveaux sous-systèmes. Entre la mémoire épisodique et sémantique on a rajouté
-la **mémoire de travail**. Elle gère les représentations sémantiques pour les
-indexer plus clairement dans la mémoire épisodique (notion de buffer
-épisodique).
-
-Le **système de représentation perceptive**, inventé car plus rien ne marchait
-avec nos prédictions, on l'a rajouté entre mémoire procédural et sémantique.
-Vivre un épisode change notre manière d'être et va affecter notre mémorisation
-des choses je crois.
-
-Ce modèle propose aussi 3 acceptations :
-
-- L'information est encodée de façon **sérielle** dans les différents systèmes
-  (interdépendances)
-- L'information est stockée de manière **parallèle** dans les différents
-  systèmes
-- L'information peut être récupérée de manière **indépendantes** dans les
-  différents systèmes.
+#### 1.2.3. Le modèle de Squire
 
 Modèle plus ancien que Tulving. Ce dernier tentait de comprendre les mécanismes,
 alors que Squire est seulement descriptif, cherche juste à classifier les
@@ -273,18 +252,18 @@ comportements :
     - Apprentissage non associatif (qui ne nécessite pas d'associer des
       connaissances en mémoires)
 
-De fait, dans les études sur la mémoire sématnique, on se concentre plus sur
-l'assocations de représentations existantes, on peut donc considérer qu'aucune
-des mémoires déclaratives ne se base sur autre chose ue l'assocation de
-connaissances en mémiore (par opposition à l'apprentissage non associatif).
+De fait, dans les études sur la mémoire sémantique, on se concentre plus sur
+l'association de représentations existantes, on peut donc considérer qu'aucune
+des mémoires déclaratives ne se base sur autre chose que l'association de
+connaissances en mémoire (par opposition à l'apprentissage non associatif).
 
-Ce modèle à donc aucun problème à faire une double dissociation entre mémoire
-sémantique et épisodique ? Il peut rendre compte sans problème de manière
-directe qu'on peut avoir des connaissances qui au départ sont purement
-épisodiques, peuvent par la suite passer en sémantique, soit la **sémantisation
-des épisodes**. Tulving en rend compte un peu aussi mais de manière très
-complexe, on considère Squire comme meilleure à ce niveau. Garder en tête que
-c'est la création de nouveaux lien en mémoire sémantique plutôt que de nouvelles
+Ce modèle n'a donc aucun problème à faire une double dissociation entre mémoire
+sémantique et épisodique. Il peut rendre compte sans problème de manière directe
+qu'on peut avoir des connaissances qui au départ sont purement épisodiques,
+peuvent par la suite passer en sémantique, soit la **sémantisation des
+épisodes**. Tulving en rend compte un peu aussi, mais de manière très complexe,
+on considère Squire comme meilleure à ce niveau. Garder en tête que c'est la
+création de nouveaux lien en mémoire sémantique plutôt que de nouvelles
 connaissances.
 
 ## 2. Comment faire appel à la mémoire ?
@@ -292,94 +271,112 @@ connaissances.
 
 ### 2.1. Le point de vue de l'expérimentateur : direct/indirect
 
-> WARN: alterte important pour l'examen
+::: {.callout-important}
+Important pour l'examen
+:::
 
-> NOTE: revue ??? où on demande aux vieux chercheur de revenirs sur leur
-> données.
+<!-- FIX: pas trop compris cette partie help (dont les dichotomies) -->
 
-> FIX: pas trop compris cette partie help (dont les dichotomies)
+Richardson-Klavehn et Bjor (1988) proposent une distinction importante avec une
+définition pragmatique. On va opposer des tests directs de mémoire à des tests
+indirects de mémoire :
 
-Richardson-Klavehn
-
-On va opposer des tests directs de mémoire à des tests indirects de mémoire :
-
-Il existe 2 dichotomies permettant d'organiser les évaluations de la mémoire. La
-première est directe/indirecte :
-
-- **Direct** : instructions du tests de mémoire fait référence à un ou plusieurs
+- **Direct** : instructions du test de mémoire fait référence à un ou plusieurs
   éléments cibles qui font partie de l'histoire du sujet, c'est-à-dire qui a été
-  appris. "Quelle est la capitale de l'Italie" fait référence à quelque chose
-  que le sujet à appris à un moment donné.
+  appris. Par exemple, ce que le participant a mangé au petit déjeuner (ou s'il
+  connait la capitale de l'itale aussi je crois).
 - **Indirect** : informations font uniquement référence à la tâche en cours sans
   faire référence à des éléments précédents, ces derniers étant la cible du
   test. On interroge le sujet sans faire référence à la mémoire qu'on cherche à
   mesurer. Par exemple l'amorçage par répétition où on modifie la mémoire du
   sujet préalablement à la présentation de l'item test.
 
-Par exemple lors d'une tâche d'amorçage par répétition :
+Le paradigme d'**amorçage par répétition** :
 
-- On modifie expérimentalement la mémoire du sujet préalablement à la
+- On **modifie expérimentalement la mémoire du sujet** préalablement à la
   présentation de l'item test grâce à la présentation en amorce d'un stimulus
   qui sera répété lors de la tâche
-- On propose une tâche pour vérifier si les items présentés en amorce vont
-  induire une différence de comportement positive ou négative par rapport à ceux
-  qui n'ont pas été présentés en amorce
+- On propose une tâche qui **pourrait être faite même si la première phase
+  n'avait pas eu lieu**, et on vérifie si les items traités dans la première
+  phase produit une différence de comportement par rapport aux items qui n'y ont
+  pas été traités.
 
-Autre dichotomie : implicite/explicite
+Par exemple, on présente des visages de personnes célèbres, avec pour seul but
+que la personne traite les stimuli. Donc on peut demander n'importe quel type de
+question (visage flou ou net, homme ou femme...). Ensuite on présente ces
+visages célèbres amorcés, des visages inconnus, et des visages célèbres non
+amorcés. On peut demander de dire le plus vite possible si c'est un visage
+célèbre ou inconnu, peu importe qu'on ait fait ou non la première phase. On
+regarde ensuite si la présentation préalable a modifié le comportement, ce qu'on
+appelle un effet d'amorçage.
+
+S'il y a une différence entre les visages célèbres amorcés et non amorcés, c'est
+qu'il y a un effet de mémoire. SI A>NA, on a un effet d'amorçage. Si A=NA, on
+n'a pas d'effet d'amorçage. Si A<NA, on a un effet d'amorçage. Amorçage ne veut
+donc pas nécessairement dire facilitation. Cependant, quand l'amorçage va dans
+le mauvais sens, ça pose un problème (mais c'est souvent juste dû à la question
+posée).
 
 ### 2.2. Le point de vue du sujet : explicite/implicite
 
-**Implicite** : "la mémoire implicite est mise en évidence quand la performance
-dans uen tâche est facilitée en absence de recollection consciente"
+2 types de mémoires peuvent être mises en œuvre, que ce soit en mémoire
+sémantique ou en mémoire épisodique :
 
-**Explicite** : "demande une recollection d'expériences passées", "demande une
-connaissance consciente de l'épisode d'apprentssage pour réussir la tâche"
+- **Implicite** : "la mémoire implicite est mise en évidence quand la
+  performance dans une tâche est facilitée en **absence de récollection
+  consciente"**
+- **Explicite** : "demande une récollection d'expériences passées", "demande une
+  **connaissance consciente de l'épisode** d'apprentissage pour réussir la
+  tâche"
+  - **Explicite involontaire** : on présente un visage, et on se souvient
+    automatiquement sans chercher à le faire qu'on l'a vu quelques minutes plus
+    tôt dans le couloir
+  - **Explicite intentionnel** : le sujet a volontairement fait l'effort de
+    l'accès conscient de la connaissance
 
-On peut différencier 2 types d'explicites : involontaire et intentionnel
-
-- **Explicite involontaire** : on présente un visage, et on se souvient
-  automatiquement sans chercher à le faire qu'on l'a vu quelques minutes plus
-  tôt dans le couloir
-- **Explicite intentionnelle** : le sujet a volontairement fait l'effort de
-  l'accès conscient de la connaissance
-- **Implicite** : pas de conscience du souvenir
-
-On va maintenant croiser ces deux dichotomies de forme de mémoire et forme de
-test
+### 2.3. Dichotomies croisées
 
 ![](/assets/Pasted image 20260916204142.png)
 
-Quand on fait un test direct, on espère qu'il va toujours y avoir une
-contribution que la meemoire implicite intentionnelle. Quand demande qu'est-ce
-qu'est quelque chose, on va cherche à savoir ce que c'est.
+Ce tableau compare un sujet sain à un patient atteint d'une amnésie antérograde
+pure (uniquement épisodique). Les cases indiquent à quelle fréquence ces
+personnes ont recours à chaque type de mémoire lors d'une tâche directe ou
+indirecte.
 
-> TODO contaminatino de tests diercts par la mémoire explicite : on fait plus
-> passer la dernière tâche car la ????????
+Interventions des mémoires en test direct :
 
---------------------------------------------------------------------------------
+- Quand on fait un **test direct** chez un participant sain, la mémoire
+  explicite intentionnelle est toujours mise en œuvre. Les personnes amnésiques
+  vont réussir à avoir un souvenir en mémoire explicite inteitonnelle
+  seemantique, et parfois en exlpicite intentionnelle épisodique.
+- Quand on fait un test direct de la mémoire exlpicite, les participats ont
+  parfois la mémoire expilcite involontaire qui intervient, les amnésiques
+  parfois ont aussi ce mécanisme
+- Dans les tests **directs de mémoire explicite**, effet d'apprentissage non
+  conscient sur les performances, en se basant sur la familiarité et non la
+  recollection. La reconnaissance d'occurence n'est donc pas une tâche pure.
 
-<!-- source: 3_unites_reconnaissance.md -->
+Interventions des mémoires en tests indirects :
 
-# CM3 Modèles de la mémoire
-
-- [[i_unites_reconnaissance]]
-- [[ii_unites_reconnaissance]]
-- [[iii_unites_reconnaissance]]
-
-On va souvent tester les connaissances sémantiques par les tests indirects. Ça
-n'a rien avoir avec effet de récollection en mémoire épisodique. Toujours pas
-compris ce qu'est la contamination, mais ça s'appelle contamination par la
-explicite. Et les tâches indirectes rendent improbables la contamination par la
-mémoire épisodique.
+On espère mesurer qu'une influence implicite de la mémoire pour les tests
+indirects. C'est le résultat habituel pour les participants sains. Mais ces
+tests peuvent être susceptibles à la **contamination par la mémoire explicite**
+(de la phase d'apprentissage). C'est la raison qu'on utilise pas trop les
+tˆåches de **comlpétion de mots ou fragments**. Mais pour les patients
+amnésiques, en raison de leur trouble, c'est risque est presque nul. Donc on
+peut prendre ces patients comme groupe contrôle pour les tâches de mémoire
+implicite.
 
 Les processus explicites prennent plus de temps que les processus implicites
 (surtout faire la recherche en mémoire), l'utilisation de tests indirects
 doivent être contraints par deux critères : la facilité et la rapidité de
 réponse. S'il répond très vite, la probabilité de contamination est infime. Par
 exemple les tâches de familiarité, "est-ce que je connais cet objet ou non ?".
+**On ne peut pas dire qu'une tâche est implicite ou exlpicite en raison de ces
+contaminations, seulement que c'est direct ou indirect, et résolue plus ou moins
+par explicite/implicite.**
 
-Une tâche de complétion de fragment est la présentation de stimuli et on doit le
-poursuivre avec premier truc qu'on a en tête.
+<!-- source: 3_unites_reconnaissance.md -->
 
 ## 3. Les modèles de la mémoire sémantique
 <!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-23 last=2026-11-17 next=2026-12-25 history=2026-09-24:g, 2026-09-29:g, 2026-10-14:g, 2026-11-17:g -->
@@ -390,15 +387,15 @@ poursuivre avec premier truc qu'on a en tête.
 
 La notion de mémoire **abstractive** veut dire que la mémoire est un stock de
 représentations nécessairement abstraites, devant donc être créées, placées en
-mémoire, et atteintes par la suite. C'est donc un espace représentationnel qui
-duplique le monde. Les connaissances sont stockées en mémoires sous forme
+mémoire, et atteintes par la suite. **C'est donc un espace représentations qui
+duplique le monde**. Les connaissances sont stockées en mémoires sous forme
 d'unités ou symboles qui représentent les choses du monde externe. Il faut que
 les connaissances soient organisées telles que l'humain puisse se comporter dans
 le monde de manière cohérente.
 
 Schéma présentant la structure de base de tous les problèmes qu'on va regarder.
 On a un niveau de mémoire sémantique, qui est ce "monde réel dupliqué". Il faut
-donc avoir une interface entre le monde non oragnisé arrivant sous forme de
+donc avoir une interface entre le monde non organisé arrivant sous forme de
 stimulations et ce monde sémantique.
 
 ![](/assets/Pasted image 20260924102806.png)
@@ -439,8 +436,8 @@ pour être capable de trouver la structure de ce qu'on est en train de faire.
 
 Par exemple dans le modèle de Marr, on extrait des primitives puis on extrait de
 la 2.5D puis 3D et cette représentation est confrontée aux représentations 3D
-stockées en mémoire. La perception est donc vue comme quelque chose qui a pour
-simple but de reconstruire les objets perçus. Le modèle le plus bête et simple
+stockées en mémoire. **La perception est donc vue comme quelque chose qui a pour
+simple but de reconstruire les objets perçus**. Le modèle le plus bête et simple
 ont les mêmes bases fonctionnelles que des modèles compliquées : on imagine une
 interface entre la perception et la mémoire, constituée de choses appartenant
 aux deux mondes. Mais elle contiendra des choses de nature perceptive.
@@ -450,37 +447,42 @@ invariants. On va donc extraire les stimuli de toutes ses caractéristiques
 **idiosyncratiques**, soit susceptibles de varier pendant les prochaines
 rencontres.
 
-Donc en résumé, le principe de base des **modèles à unités de reconnaissance**
-est premièrement que la perception donne naissance à une représentation
-invariante, et que l'appariement de cette représentation perceptive avec la
-représentation mnésique de même type contenue dans une **unité de
-reconnaissance** permet d'activer celle-ci.
-
-Il est ensuite possible d'envisager une cognition sous forme d'activations
-inter-symboliques : on va supposer que pour toutes les entités qu'on connaît, on
-a une unité de reconnaissance qui contient le ou les invariants correspondant
-aux stimuli, et ces invariants vont contacter en même temps toutes les unités de
-reconnaissance.
-
 **Appariement** : les invariants se confrontent aux unités de reconnaissance et
 quand l'appariement est bon, l'activation en mémoire se produit. Cette
 activation va devenir une propriété de l'unité elle-même. Et si cette unité est
 activée, elle propage cette activation à toutes les autres unités liées.
 
-![[3_unites_reconnaissance 2026-09-29 14.58.53.excalidraw]]
+Il est ensuite possible d'envisager une **cognition sous forme d'activations
+inter-symboliques** (inter-symbolique = relations entre les symboles, soit les
+représentations mnésiques) : on va supposer que pour toutes les entités qu'on
+connaît, on a une unité de reconnaissance qui contient le ou les invariants
+correspondant aux stimuli, et ces invariants vont contacter en même temps toutes
+les unités de reconnaissance.
 
-L'amorçage par répétition comme baisse de seuil d'une unité de reconnaissance :
-il est nécessaire d'avoir des seuils d'activation dans les modèles par
-appariement, afin d'éviter des associations inutiles et impertinentes. On
-propose qu'à la naissance, chaque unité a un seuil équivalent. Il se fait
-dépasser si l'activation est assez forte, et ça produire une réponse
+::: {.callout-note title="Résumé"}
+Le principe de base des **modèles à unités de reconnaissance** est premièrement
+que la perception donne naissance à une **représentation invariante**. Cette
+représentation va faire un **appriement** avec toutes **unités de
+reconnaissances** qui contiennent une représentation perceptive similaire. Une
+fois activées, ces unités de reconnaissances activent toutes les unités reliées.
+:::
+
+![](/assets/2026-11-23-21-51-19.png)
+
+#### 3.1.3. La notion de seuil
+
+L'**amorçage par répétition comme baisse de seuil d'une unité de
+reconnaissance** : il est nécessaire d'avoir des seuils d'activation dans les
+modèles par appariement, afin d'éviter des associations inutiles et
+impertinentes. On propose qu'à la naissance, chaque unité a un seuil équivalent.
+Il se fait dépasser si l'activation est assez forte, et ça produire une réponse
 conditionnée et sensation de familiarité. Ici (durant toute la vie) se
 manifesterait un mécanisme d'abaissement du seuil, qui permet de rendre compte
-par exemple de l'effet de fréquence des mots. CETTE PHASE DE SEUIL EST A LONG
-TERME.
+par exemple de l'effet de fréquence des mots. Cette phase de seuil est a long
+terme.
 
-Nous pouvons faire un test indirect de ce modèle par un amorçage par répétition
-avec deux principes :
+Nous pouvons faire un test indirect de ce modèle par un **amorçage par
+répétition** en respectant les principes précédents :
 
 - "Modifier" expérimentalement la mémoire du sujet préalablement à la
   présentation de l'item test
@@ -489,25 +491,19 @@ avec deux principes :
   produisent une différence de comportement par rapport aux items qui n'y ont
   pas été traités
 
-Mais il y a une limite à l'effet de ce mécanisme : s'il était linéaire, on
+Mais il y a une **limite à l'effet de ce mécanisme** : s'il était linéaire, on
 aurait continuellement l'impression de voir les visages de nos proches partout.
 Donc plus ça baisse, moins l'effet de ce mécanisme est fort. La baisse du seuil
 permet de tester le reste du modèle.
 
-> TODO: j'ai pas noté la fin du cours de tessa car je ne sais pas si c'est
-> important ou si ça vient même du cours
-
-![](/assets/Pasted image 20261001185702.png)
-
---------------------------------------------------------------------------------
+![Modèle classique consensuel, base du reste du cours](/assets/Pasted image 20261001185702.png)
 
 <!-- source: 4_amorcage_semantique.md -->
 
 ### 3.2. Modèle hiérarchique de Bruce & Young
 <!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-30 last=2026-11-27 next=2027-01-04 history=2026-10-01:g, 2026-10-06:g, 2026-10-22:g, 2026-11-27:g -->
 
-- [[i_amorcage_semantique]]
-- [[ii_amorcage_semantique]]
+#### 3.2.1. Présentation du modèle
 
 On a des unités de reconnaissances pour chaque caractéristique d'une personne,
 soit par **modalité.** Par définition, l'effet d'amorçage par répétition est
@@ -515,76 +511,76 @@ intramodal, c'est-à-dire qu'il faut repasser pas la même unité dans le même
 modalité pour bénéficier de la baisse de seuil. À partir de là, on peut donc
 proposer une architecture globale dans le domaine des visages.
 
-![](/assets/Pasted image 20261001190033.png)
+![Modèle de Bruce et Young](/assets/Pasted image 20261001190033.png)
 
-En lecture, on a la particularité de pouvoir lire de mots qu'on ne connaît pas.
-On a donc une voie de traitement qui sera dédiée à notre capacité de production
-de mots qu'on ne connaît pas. Nous n'avons pas cette autre voie pour les
-visages. La perception va donc recréer en le plus d'invariants possibles le
-stimulus courant. Invariant par rapport à l'expression, par rapport à la pose...
-On est particulièrement sensibles aux effets d'inversion (à l'envers, on est
-mauvais) donc l'invariance à moins ça comme limites. Puis appariement aux
-connaissances.
+En lecture (voie de droite), on a la particularité de pouvoir lire de mots qu'on
+ne connaît pas. On a donc une voie de traitement qui sera dédiée à notre
+capacité de production de mots qu'on ne connaît pas. Nous n'avons pas cette
+autre voie pour les visages (voie du centre). La perception va donc recréer en
+le plus d'invariants possibles le stimulus courant. Invariant par rapport à
+l'expression, par rapport à la pose... On est particulièrement sensibles aux
+effets d'inversion (à l'envers, on est mauvais) donc l'invariance à moins ça
+comme limites. Puis appariement aux connaissances.
 
 En présentation de mot, on a un encodage lexical par extraction des invariants
 du mot et pour chaque mot connu il y a une unité contenant les invariants des
 mots écrits. Même chose pour la prosodie. Puis les invariants peuvent emprunter
 deux voies.
 
-La première voie est la voie **lexicale** : en cas de dépassement du seuil,
-propagation dans les unités sémantiques (qui je crois ne sont pas reliées entre
-elles). Cette activation permet d'activer l'unité sémantique correspondante. La
-baisse du seuil fonctionne pour les unités de reconnaissance, mais pas pour les
-unités sémantiques. On peut après accéder à une unité de sortie qui génère le
-mot lors de son activation : elle contient du code de prononciation à partir de
-la sémantique (comme unité de reconnaissance inversée).
+La première voie est la voie **lexicale** (qui est automatique) : en cas de
+dépassement du seuil, propagation dans les unités sémantiques (qui je crois ne
+sont pas reliées entre elles). Cette activation permet d'activer l'unité
+sémantique correspondante. La baisse du seuil fonctionne pour les unités de
+reconnaissance, **mais pas pour les unités sémantiques**. On peut après accéder
+à une unité de sortie qui génère le mot lors de son activation : elle contient
+du code de prononciation à partir de la sémantique (comme unité de
+reconnaissance inversée).
 
-Mais qu'est-ce qui justifie ce modèle séquentiel hiérarchique (passer au module
-suivant nécessite l'accomplissement du module présent) ? Ces modèles sont très
-utilisés, car simples, mais maintenant, on a des indices très forts que ces
+#### 3.2.2. Un modèle séquentiel hiérarchique
+
+Mais qu'est-ce qui justifie ce **modèle séquentiel hiérarchique** (passer au
+module suivant nécessite l'accomplissement du module présent) ? Ces modèles sont
+très utilisés, car simples, mais maintenant, on a des indices très forts que ces
 modèles-là ne fonctionnent pas. Ce qui les prouverait, c'est une tâche avec
-laquelle on observe une hiérarchie des temps de réponse.
+laquelle on observe une hiérarchie des temps de réponse selon le traitement
+nécessaire qui montrerait l'**étagement des processus**.
 
-Tâche avec 3 réponses possibles en oui/non
+Tâche avec 3 réponses possibles en oui/non :
 
 - 1 : familiarité
 - 2 : sémantique : est-ce que c'est un homme politique ?
 - 3 : nom : est-ce que c'est Charles (à la présentation du visage) ?
 
-![](/assets/Pasted image 20261001232321.png)
-
 Le TR est systématiquement plus court sur familiarité, puis sémantique. C'est
-donc un indice fort de la séquentialité. On ne trouvait pas non plus de patient
-qui pouvait retrouver le nom d'une personne sans d'autres contenus sémantiques.
-Par ailleurs, ce modèle ne contient que des flèches unidirectionnelles
-(bottom-up), en revanche, quand on est au niveau sémantique, on en retrouve des
-bidirectionnelles.
+donc un indice fort de la **séquentialité.** On ne trouvait pas non plus de
+patient qui pouvait retrouver le nom d'une personne sans d'autres contenus
+sémantiques. Par ailleurs, ce modèle ne contient que des flèches
+unidirectionnelles (bottom-up), en revanche, quand on est au niveau sémantique,
+on en retrouve des bidirectionnelles.
 
-Principes Fodorien que la perception est **encapsulée** : les processus qui
+Fodor propose le pinrcipe de la perception **encapsulée** : les processus qui
 permettent d'accéder aux représentations doivent être imperméables au reste du
 système cognitif. Si notre système était biaisé, alors la perception ne serait
 plus une représentation, car sinon la représentation de Rousset ne
 correspondrait pas à ce qui se trouve à l'extérieur. Mais il y a plein de
 modèles qui ne marcheraient pas selon les principes fodoriens, comme reconnaître
-quelqu'un qui sourit ?
+quelqu'un qui sourit. Comment est-ce qu'ils résoudent ce problème ?
 
-Bruce et Young, auteurs du modèle de reconnaissance des visages vu plus haut,
-proposent donc de rajouter des modules de plus bas niveau que l'extraction
-d'invariant pour rendre compte de tout ce qu'on peut faire sur le stimulus autre
-que de l'identification. Ça constitue l'autre voie de cette reconnaissance. La
-partie "système cognitif" du modèle est le sac avec lequel l'on met tout ce
-qu'on n'explique pas.
+Bruce et Young proposent donc de rajouter des modules de plus bas niveau que
+l'extraction d'invariant pour rendre compte de tout ce qu'on peut faire sur le
+stimulus autre que de l'identification. Ça constitue l'autre voie de cette
+reconnaissance. Et la partie "système cognitif" du modèle est le sac avec lequel
+l'on met tout ce qu'on n'explique pas.
 
-![](/assets/Pasted image 20261001213126.png)
+#### 3.2.3. La diffusion d'activation dans l'amorçage sémantique
 
-Le modèle nous permet de voir les allers-retours entre unités sémantiques et de
-reconnaissance. L'effet d'amorçage sémantique qui est très différent que par
-répétition. Dès qu'un lien d'activation passe, il peut y avoir un retour
-d'activation médiatisé par le lien sémantique. À bout d'un moment, il y aura
-déjà donc un peu ?? d'activation alors qu'on n'a pas présenté Mitterrand.
+Le modèle nous permet une explication théorique à l'effet d'**amorçage
+sémantique**. Il y aurait des allers-retours entre unités sémantiques et de
+reconnaissance. Dès qu'un lien d'activation passe, il peut y avoir un retour
+d'activation médiatisé par le lien sémantique. À bout d'un moment, il y aura de
+la pré-activation alors qu'on n'a pas présenté Mitterrand.
 
-*Note : URV = Unité de Reconnaissance des Visages, et NIS = Nœuds d'Identité
-Spécifique*
+![URV : Unité de Reconnaissance des Visages, NIS : Nœuds d'Identité Spécifique](/assets/Pasted image 20261001213126.png){width="70%"}
 
 Mais il ne faut pas que trop remonte, car si c'était le cas, il aurait
 l'impression qu'il y a deux personnes qui sont Jacques Chirac quand on voit
@@ -593,54 +589,51 @@ présente donc un stimulus dans le but d'en activer un autre inconsciemment. Et
 surtout, il n'y a pas de baisse de seuil, juste un peu de préactivation, qui
 accélère TR. Mais ça ne permet pas de faire des prédictions différentes ?
 
-> FIX: clarifier prochain paragraphe
-
 Nécessairement ces phénomènes d'activations doivent être temporaires, sinon le
-système rentrerait dans un phénomène d'hystérie. L'activation doit donc se
-dissiper très rapidement. On est donc obligés de faire du "one-to-one", on
-présente l'amorce puis la cible (et c'est un test indirect). C'est des effets de
-modifications structurales, on peut donc faire ça en bloc-à-bloc, alors que
-naturellement amorçage sémantique est sensé être amorce-cible sur un court
-moment. On cherche une diffusion d'activation automatique donc euh mémoire
-sémantique implicite.
+système ferai n'importe quoi. L'activation doit donc se **dissiper très
+rapidement**. On est donc obligés de faire du "one-to-one", on présente l'amorce
+puis la cible (et c'est un test indirect). Ici ça de distingue de l'amorçage par
+répétition qui cause des effets de modifications structurales, on peut donc
+faire ça en bloc-à-bloc, alors que naturellement amorçage sémantique est sensé
+être amorce-cible sur un court moment.
 
-![](/assets/Pasted image 20261001232514.png)
-
-Mais pour le même phénomène, on pourrait très bien faire la même tache en se
-servant explicitement de notre mémoire sémantique. On se retrouve avec amorce ->
+Mais comment être sur qu'on a pas de contamination ? On cherche une diffusion
+d'activation automatique donc euh mémoire sémantique implicite. Mais pour le
+même phénomène, on pourrait très bien faire la même tache en se servant
+explicitement de notre mémoire sémantique. On se retrouve avec amorce ->
 intervalle inter-stimuli -> cible. Mémoire explicite prend plus de temps alors
 que propagation d'activation va très rapidement. Donc si on laisse du temps, il
 doit y avoir des phénomènes d'attentes, de stratégies de mémoire explicite. On
 ne va donc pas laisser le temps. Il faut donc une nouvelle mesure de temps de
-réflexion : **SOA** soit *Stimulus Onset Asynchronies*, qui est le temps
-séparant le début de la présentation du premier stimulus de celui du second.
-Généralement ça correspond à temps de présentaiton du stimulus + délai. On va
-souvent en utiliser un court, avec une amorce en subliminal.
+réflexion : SOA soit *Stimulus Onset Asynchronies*, qui est le temps séparant le
+début de la présentation du premier stimulus de celui du second. Généralement ça
+correspond à temps de présentation du stimulus + délai. On va souvent en
+utiliser un court, avec une amorce en subliminal.
 
-Il faut toujours comparer 3 conditions. Ici quand il n'y a pas de stratégies :
+Il faut toujours comparer trois conditions. Ici quand il n'y a pas de stratégies :
 
-- Amorce reliée ou $R$ : partage unité sémantique, par exemple Chirac et
+- Amorce reliée ou $\text{R}$ : partage unité sémantique, par exemple Chirac et
   Mitterrand
-- Amorce non reliée ou $NR$ : ne partage pas d'unité sémantique, reste dans la
-  même catégorie, par exemple "personne célèbre" chez Chirac et Mirelle
-  Matthieu. Sans préactivation.
-- Amorce neutre ou $N$ : aucune diffusion d'activation, par exemple un visage
-  d'inconnu. Ça correspond au temps d'activation d'une unité car pas de
-  préactivation
+- Amorce non reliée ou $\text{NR}$ : ne partage pas d'unité sémantique, reste
+  dans la même catégorie, par exemple "personne célèbre" chez Chirac et Mirelle
+  Matthieu. Sans pré-activation.
+- Amorce neutre ou $\text{N}$ : aucune diffusion d'activation, par exemple un
+  visage d'inconnu. Ça correspond au temps d'activation d'une unité, car pas de
+  pré-activation
 
 Si tout va bien, alors $\text{Neutre} = \text{Non relié}$. En cas de stratégie
 consciente :
 
 - Inconnu : pas d'attente, toujours au niveau de base sur le neutre
-- Laurel : je m'attends à Hardy donc meilleur $R$
-- Hardy : on s'attend à Laurel et on présente Shakira, gène $NR$
+- Laurel : je m'attends à Hardy donc meilleur $\text{R}$
+- Hardy : on s'attend à Laurel et on présente Shakira, gène $\text{NR}$
 
-En cas de SOA courts, on a plutôt ce type de configurations : $R > N = NR$. Dès
-qu'ils deviennent longs, on va avoir cette différence qui ressort :
-$R > N > NR$.
+En cas de SOA courts, on a plutôt ce type de configurations :
+$\text{R} > \text{N} = \text{NR}$. Dès qu'ils deviennent longs, on va avoir
+cette différence qui ressort : $\text{R} > \text{N} > \text{NR}$.
 
-On a vu que l'amorçage par répétition était amodal. En revanche, on peut se
-demander si c'est le cas pour le sémantique, que se passe-t-il si on met nom
+On a vu que l'amorçage par répétition était intramodal. En revanche, ça ne doit
+pas être le cas pour l'amorçage sémantique, donc que se passe-t-il si on met nom
 puis visage ? Comme on active par unité sémantique, il doit par définition être
 intermodal. Peu importe que l'amorce et la cible soient de la même modalité.
 Résultats le montrent.
@@ -651,79 +644,48 @@ cas d'interaction, on sait que ce qu'on obtient n'est pas juste la somme des
 deux effets, les deux variables ont donc joué sur le même processus. On observe
 ici une interaction entre flou et relation d'amorce.
 
-![](/assets/Pasted image 20261001232713.png)
-
---------------------------------------------------------------------------------
-
-Diagramme fait par notebooklm :
-
-![](/assets/Pasted image 20261022120450.png)
-
-Diagramme Excalidraw :
-
-![[4_amorcage_semantique - synthese 2026-10-22 22.09.07.excalidraw]]
-
---------------------------------------------------------------------------------
-
 <!-- source: 5_modeles_memoire.md -->
 
-# CM5 Modèles de la mémoire
-
-- [[i_5_modeles_memoire]]
-- [[ii_5_modeles_memoire]]
-
-> Cette note reprend la fin du CM4 (prosopagnosie et modèle de Burton, Bruce &
-> Johnston) puis le CM5 proprement dit. Elle est complétée à partir du PDF «
-> EC10 -- CMs Stéphane Rousset ».
-
-## 1. L'amorçage sémantique chez les patients prosopagnosiques : remise en cause de la hiérarchie
+#### 3.2.4. L'amorçage sémantique chez les patients prosopagnosiques : remise en cause de la hiérarchie
 
 La notion de **performance résiduelle** est liée à la définition de la
 pathologie : un trouble se définit par un écart à la population normale. Dans
 les prédictions, on considère souvent que ce qu'on étudie est totalement absent,
 alors que le trouble est rarement total. Il peut donc rester quelque chose.
 
-### 1.1. Réapprentissage de visages célèbres
-
-Des expériences ont été menées chez **deux patients belges prosopagnosiques**
+Des expériences ont été menées chez deux patients belges **prosopagnosiques**
 (étude citée en cours sous le nom de Bruyer). Ces patients ne reconnaissaient
 pas un très grand nombre de visages. On leur a fait réapprendre des visages,
 soit avec l'association correcte (visage de Chirac + nom de Chirac), soit avec
 une association modifiée (visage de Chirac + nom de Giscard). Après de
-nombreuses sessions d'apprentissage, ils apprennent plus vite les **bonnes
-paires** que les mauvaises : c'est un **effet de congruence visage--nom**. Il
-restait donc bien quelque chose du traitement des visages.
-
-### 1.2. Amorçage sémantique implicite
+nombreuses sessions d'apprentissage, ils apprennent plus vite les bonnes paires
+que les mauvaises : c'est un effet de congruence visage-nom. Il restait donc
+bien quelque chose du traitement des visages.
 
 Une autre expérience a été réalisée avec un patient prosopagnosique qui avait
 une connaissance des personnes intacte, mais ne reconnaissait pas leurs visages :
-ce n'était donc pas un problème sémantique. Ce patient permet un bon contrôle
-des effets de contamination.
-
-On présente une cible (nom connu ou inconnu) et une amorce visage **reliée**,
-**non reliée** ou **neutre**. On observe un **effet d'amorçage sémantique
-implicite** : les performances sont meilleures pour le visage relié que pour le
-neutre ou le non-relié. Ces résultats montrent des performances résiduelles et
-un amorçage sémantique par des processus de diffusion non consciente et
-automatique.
-
-### 1.3. Conséquence : le seuil du modèle séquentiel est invalidé
+ce n'était donc pas un problème sémantique. Ce patient permet un **bon contrôle
+des effets de contamination**. On présente une cible (nom connu ou inconnu) et
+une amorce visage reliée, non reliée ou neutre. On observe un effet d'amorçage
+sémantique implicite : les performances sont meilleures pour le visage relié que
+pour le neutre ou le non-relié. Ces résultats montrent des performances
+**résiduelles et un amorçage sémantique par des processus de diffusion non
+consciente et automatique**.
 
 Dans le modèle séquentiel hiérarchique de Bruce & Young, l'activation ne peut
-atteindre les NIS que si l'activation des URV **dépasse leur seuil**. Or, le
-patient est incapable de dire si le visage est connu : le seuil d'activation
-n'est donc pas dépassé. Pourtant, l'activation passe des URV aux NIS. Cela
-invalide la structure séquentielle et hiérarchique du modèle, en particulier la
-notion de **seuil d'activation**.
+atteindre les NIS que si l'activation des URV dépasse leur seuil. Or, le patient
+est incapable de dire si le visage est connu : le seuil d'activation n'est donc
+pas dépassé. Pourtant, l'activation passe des URV aux NIS. Cela **invalide la
+structure séquentielle et hiérarchique du modèle**, en particulier la notion de
+**seuil d'activation**.
 
-À partir des années 1980--2000, on passe à des **modèles en cascade ou
+À partir des années 1980-2000, on passe à des modèles en **cascade ou
 interactifs**. La notion de processus indépendants n'a plus de sens, et la
 logique des facteurs additifs devient difficile à appliquer.
 
 ### 3.3. Le modèle interactif de Burton, Bruce & Johnston (1990)
-<!-- srs: stage=4 ease=2.35 interval=12 lapses=0 created=2026-10-14 last=2026-11-20 next=2026-12-01 history=2026-11-11:g, 2026-11-13:h, 2026-11-15:g, 2026-11-20:g -->
-<!-- deck: i_modele_memoire_cours__33_le_modele_interactif_de_burton_bruce.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-10-14 last=2026-12-07 next=2026-12-22 history=2026-11-11:g,2026-12-01:g,2026-12-07:g -->
+<!-- deck: ii_modele_memoire_cours__33_le_modele_interactif_de_burton_bruce.md -->
 
 ::: {.callout-note}
 À partir de maintenant, j'ai pris des notes un peu n'importe comment. Cette
@@ -731,9 +693,11 @@ partie est donc en partie construite sur des résumés de cours des années
 précédentes, parfois résumées par IA :(
 :::
 
-### 2.1. Une architecture en trois niveaux
+#### 3.3.1. Une architecture en trois niveaux
 
-Le modèle **IAC** (*Interactive Activation and Competition*) de Burton, Bruce &
+![](/assets/modele_burton.png){width=70%}
+
+Le modèle IAC (**Interactive Activation and Competition**) de Burton, Bruce &
 Johnston (1990) a deux intérêts : comprendre ce que sont les systèmes
 interactifs, et montrer qu'il n'y a pas de correspondance anatomo-clinique
 directe sans présupposés clairs. Il a été proposé parce que le modèle précédent
@@ -741,191 +705,99 @@ ne fonctionnait pas et parce que ce type de modèle était à la mode à l'époq
 
 En s'inspirant de la reconnaissance des mots (les mots sont décomposables en
 lettres), les auteurs supposent que les visages sont décomposables en nez, yeux,
-bouche, etc. : ce sont les **UCV** (unités des composantes des visages). Cette
+bouche, etc. : ce sont les UCV (unités des composantes des visages). Cette
 partie est à la fois incohérente et non testée ; on l'ignore dans la suite du
 cours.
 
 - **URV / URN** : unités de reconnaissance des visages et des noms.
-  Contrairement au modèle précédent, **l'activation au niveau des UR ne mène pas
-  à une réponse comportementale de familiarité**.
+  Contrairement au modèle précédent, l'activation au niveau des UR ne mène pas à
+  une réponse comportementale de familiarité. Il faut y penser comme des clés
+  d'accès à la mémoire.
 - **NIS** : nœuds d'identité spécifique. Ils portent le même nom que dans le
-  modèle précédent, mais ne contiennent plus que le **concept de la personne**.
-  La décision de familiarité se prend à ce niveau. Les URV et URN d'une personne
-  sont reliées uniquement à son NIS, avec une association **1 à 1**.
+  modèle précédent, mais ne contiennent plus que le concept de la personne. La
+  décision de familiarité se prend à ce niveau. Les URV et URN d'une personne
+  sont reliées uniquement à son NIS, avec une association 1 à 1.
 - **UIS** : unités d'information sémantique. On y retrouve la sémantique
   classique, mais aussi les informations liées au nom. Le nom est donc une
   information sémantique comme une autre, alors que dans Bruce & Young il avait
-  un module séparé. La connectivité NIS--UIS n'est pas 1 à 1 : une UIS peut être
+  un module séparé. La connectivité NIS-UIS n'est pas 1 à 1 : une UIS peut être
   reliée à plusieurs NIS.
 
-*Penser aux unités de reconnaissance comme à des clés d'accès à la mémoire.*
-
-### 2.2. Plus de seuil d'activation, mais un seuil de conscience
-
-Le modèle supprime le **seuil d'activation** qui bloquait la propagation. Il
+Le modèle **supprime le seuil d'activation** qui bloquait la propagation. Il
 conserve un **seuil de conscience**, paramètre fixe : quand l'activation d'un
 NIS le dépasse, le concept de la personne est activé et donne le sentiment de
 familiarité. On ne peut pas jouer sur ce seuil, sinon le modèle devient
 infalsifiable.
 
 Pourquoi ce changement ? Dans un système avec rétroaction et uniquement de
-l'activation, deux états sont possibles : l'explosion (l'« hystérie ») ou
-l'inactivité (l'activation s'auto-entretient et fait boule de neige). Les seuils
-servaient à empêcher l'explosion. Il faut donc ajouter de l'**inhibition** : le
-modèle combine activation et inhibition.
+l'activation, deux états sont possibles : l'explosion ou l'inactivité
+(l'activation s'auto-entretient et fait boule de neige). Les seuils servaient à
+empêcher l'explosion. Il faut donc ajouter de l'inhibition : le modèle combine
+activation et inhibition.
 
-### 2.3. Le schéma du modèle
+Dans l'amorçasge sémantique : à la première présentation (t1), Bruce & Young
+abaissent durablement le seuil de l'URV (amorçage par répétition) ; Burton
+laisse le NIS activé (amorçage sémantique). À la deuxième présentation (t2), la
+cible repasse par l'unité déjà modifiée, donc la réponse est plus rapide. Le
+gain dû à l'URV est propre à la modalité (intramodal) ; celui dû au NIS est
+amodal et transfère à l'autre modalité (intermodal).
 
-```{mermaid}
-graph TD
-    subgraph E["Entrées"]
-        V["Visage de Mitterrand"]
-        N["Nom « Mitterrand »"]
-    end
+#### 3.3.2. Les principes du modèle IAC
 
-    subgraph R["UR — unités de reconnaissance, spécifiques à la modalité"]
-        URV["URV<br/>visage"]
-        URN["URN<br/>nom"]
-    end
+On reste dans les modèles représentationnels : chaque unité est un concept,
+regroupé en ensembles (ou *pools*) qui ont un sens (les NIS forment un pool, les
+URV un autre, etc.).
 
-    subgraph I["NIS — amodal, un seul nœud par personne"]
-        NISM["NIS<br/>Mitterrand"]
-    end
-
-    subgraph S["UIS — informations sémantiques"]
-        S1["« président »"]
-        S2["« François »"]
-        S3["« socialiste »"]
-    end
-
-    V --> URV
-    N --> URN
-    URV --> NISM
-    URN --> NISM
-    NISM --> S1
-    NISM --> S2
-    NISM --> S3
-
-    style E fill:#181825,stroke:#585b70,color:#cdd6f4
-    style R fill:#181825,stroke:#585b70,color:#cdd6f4
-    style I fill:#181825,stroke:#585b70,color:#cdd6f4
-    style S fill:#181825,stroke:#585b70,color:#cdd6f4
-
-    classDef entree fill:#313244,color:#cdd6f4,stroke:#585b70
-    classDef ur fill:#89b4fa,color:#11111b,stroke:#89b4fa
-    classDef nis fill:#cba6f7,color:#11111b,stroke:#cba6f7,stroke-width:2px
-    classDef uis fill:#a6e3a1,color:#11111b,stroke:#a6e3a1
-
-    class V,N entree
-    class URV,URN ur
-    class NISM nis
-    class S1,S2,S3 uis
-
-    linkStyle default stroke:#6c7086,stroke-width:1.5px
-```
-
-Une amorce par le visage active le NIS Mitterrand ; une cible « Mitterrand »
-présentée par le nom passe par l'URN mais retombe sur le même nœud --- d'où
-l'amorçage intermodal. Dans un même ensemble, les unités s'inhibent mutuellement :
-un stimulus non relié intercalé active un autre NIS et fait chuter l'effet.
-
-### 2.4. Deux sources de gain : répétition et sémantique
-
-```{mermaid}
-graph TD
-    A["Amorce (t1)<br/>visage de Mitterrand"]
-    A --> U["URV<br/>seuil abaissé<br/>Bruce & Young"]
-    A --> N["NIS<br/>reste activé<br/>Burton et al."]
-    U --> C1["Cible (t2)<br/>même visage<br/>→ intramodal"]
-    N --> C2["Cible (t2)<br/>nom « Mitterrand »<br/>→ intermodal"]
-    C1 --> R["Réponse plus rapide"]
-    C2 --> R
-
-    classDef entree fill:#313244,color:#cdd6f4,stroke:#585b70
-    classDef by fill:#f9e2af,color:#11111b,stroke:#f9e2af
-    classDef bu fill:#fab387,color:#11111b,stroke:#fab387
-    classDef cible fill:#45475a,color:#cdd6f4,stroke:#6c7086
-    classDef gain fill:#a6e3a1,color:#11111b,stroke:#a6e3a1
-
-    class A entree
-    class U by
-    class N bu
-    class C1,C2 cible
-    class R gain
-
-    linkStyle default stroke:#6c7086,stroke-width:1.5px
-```
-
-À la première présentation (t1), Bruce & Young abaissent durablement le seuil de
-l'URV (amorçage par répétition) ; Burton laisse le NIS activé (amorçage
-sémantique). À la deuxième présentation (t2), la cible repasse par l'unité déjà
-modifiée, donc la réponse est plus rapide. Le gain dû à l'URV est propre à la
-modalité (intramodal) ; celui dû au NIS est amodal et transfère à l'autre
-modalité (intermodal).
-
-## 3. Les principes du modèle IAC
-
-### 3.1. Unités, ensembles et connexions
-
-On reste dans les modèles représentationnels : chaque **unité** est un concept,
-regroupé en **ensembles** (ou *pools*) qui ont un sens (les NIS forment un pool,
-les URV un autre, etc.).
-
-Les connexions entre ensembles sont **excitatrices** et sans seuil : dès qu'il y
-a un peu d'activation, elle se propage. Au sein d'un même ensemble, les
-connexions sont **inhibitrices** : chaque unité est reliée à toutes les autres
+Les **connexions entre ensembles** sont excitatrices et sans seuil : dès qu'il y
+a un peu d'activation, elle se propage. **Au sein d'un même ensemble**, les
+connexions sont inhibitrices : chaque unité est reliée à toutes les autres
 unités de son ensemble et les inhibe. Les connexions excitatrices inter-pool
 sont plus fortes que les connexions inhibitrices intra-pool. L'inhibition
 intra-pool est uniforme, plutôt faible et non soumise à apprentissage ; les
 connexions inter-pool, elles, ont un sens.
 
-### 3.2. Activation et inhibition
-
 Un système uniquement activateur ne peut pas fonctionner. Dans les réseaux
 sémantiques classiques, on parlait de diffusion de l'activation avec trois
 principes :
 
-1. l'activation émise est moindre que celle reçue ;
-2. l'activation est divisée par le nombre de connexions ;
-3. les activations de plusieurs sources s'additionnent.
+1. L'activation émise est moindre que celle reçue
+2. L'activation est divisée par le nombre de connexions
+3. Les activations de plusieurs sources s'additionnent
 
-Les deux premiers principes sont à oublier ; seul le troisième reste vrai.
+Les deux premiers principes sont à oublier, seul le troisième reste vrai.
 
-Avec l'activation et l'inhibition, le système évolue vers un **équilibre**. Il
-faut prendre en compte la dynamique et les temps de latence.
+Avec l'activation et l'inhibition, le système évolue vers un équilibre. Il faut
+prendre en compte la dynamique et les temps de latence. On peut maintenant
+utiliser ces notions temporelles pour faire des prédictions :
 
-### 3.3. Cycles, latence et seuil de conscience
+- Un **cycle** (ou époque) est le moment où tous les neurones calculent en
+  parallèle leur état d'activation. Après un calcul (époque 1), on obtient un
+  nouvel état, puis on recommence (époque 2), etc. L'état de repos est une
+  légère inhibition.
+- Un **seuil de conscience** est défini pour les unités : quand leur activation
+  le dépasse, leur contenu devient conscient. La réponse de familiarité
+  correspond au dépassement du seuil de conscience d'un NIS.
+- Dans un modèle séquentiel, le temps de latence est difficile à expliquer. Dans
+  IAC, la **latence** correspond au nombre de cycles nécessaires pour dépasser
+  le seuil de conscience. On peut l'exprimer en ms : plus de ms signifie plus de
+  cycles.
 
-Un **cycle** (ou **époque**) est le moment où tous les neurones calculent en
-parallèle leur état d'activation. Après un calcul (époque 1), on obtient un
-nouvel état, puis on recommence (époque 2), etc. L'état de repos est une légère
-inhibition.
-
-Un **seuil de conscience** est défini pour les unités : quand leur activation le
-dépasse, leur contenu devient conscient. La réponse de familiarité correspond au
-dépassement du seuil de conscience d'un NIS.
-
-Dans un modèle séquentiel, le temps de latence est difficile à expliquer. Dans
-IAC, la latence correspond au **nombre de cycles** nécessaires pour dépasser le
-seuil de conscience. On peut l'exprimer en ms : plus de ms signifie plus de
-cycles.
-
-## 4. Quelques phénomènes basiques de IAC
+#### 3.3.3. Quelques phénomènes basiques de IAC
 
 On a deux ensembles : les NIS en haut, les UIS en bas. On présente un visage :
 tant qu'il est sous les yeux, il active en continu l'URV correspondante.
 
 ![](/assets/Pasted image 20261113174819.png)
 
-### 4.1. Cas A : deux unités seulement
+##### Cas A : deux unités seulement
 
-Si le modèle ne contient que deux unités reliées (NIS--UIS), l'UIS reçoit de
+Si le modèle ne contient que deux unités reliées (NIS-UIS), l'UIS reçoit de
 l'activation du NIS à l'époque 1 et lui en renvoie à l'époque 2. Le NIS continue
 d'envoyer de l'activation car le visage est toujours présent. Très vite, le
 seuil de conscience est dépassé et le système explose en l'absence d'inhibition
 intra-pool.
 
-### 4.2. Cas B : plusieurs UIS
+##### Cas B : plusieurs UIS
 
 Si le NIS est relié à plusieurs UIS, l'inhibition intra-pool se met en place. À
 l'époque 1, on est dans la même situation que dans A. Dès l'époque 2, l'UIS est
@@ -933,14 +805,14 @@ moins activée que dans A, car les autres unités de son ensemble l'inhibent. El
 reste activée car l'inhibition intra-pool est plus faible que l'excitation
 inter-pool.
 
-### 4.3. Cas C : plusieurs URV
+##### Cas C : plusieurs URV
 
 Si une UIS est connectée à plusieurs URV, le modèle s'active plus vite : à
 l'époque 2, l'activation est renvoyée vers plusieurs NIS ; à l'époque 3, l'UIS
 reçoit de l'activation de plusieurs NIS en même temps, au lieu d'un seul avec
 l'inhibition intra-pool.
 
-### 4.4. Cas D : plusieurs UIS et plusieurs NIS
+##### Cas D : plusieurs UIS et plusieurs NIS
 
 La deuxième UIS s'active plus vite que la première : elle reçoit l'inhibition de
 la première, mais aussi plus d'activation des NIS. Par défaut, toutes les
@@ -948,7 +820,7 @@ informations sémantiques sont liées à différents NIS ; le nom étant spécif
 une personne, il est plutôt sur un lien unique et sera plus difficile à
 retrouver que les autres informations sémantiques.
 
-### 4.5. Le problème de la dénomination
+##### Activation temporelles d'unités sémantiques
 
 Deux unités d'un même ensemble peuvent avoir des difficultés différentes à
 s'activer. Une unité qui ne reçoit de l'activation que d'une seule unité d'un
@@ -956,27 +828,25 @@ autre ensemble sera plus difficile à activer qu'une unité qui en reçoit de
 plusieurs. Donc une chose X peut être systématiquement plus difficile qu'une
 chose Y tout en faisant partie du même ensemble.
 
-On ne peut plus se baser uniquement sur la **chronométrie** et l'étagement des
-latences pour montrer la hiérarchie des modules : au sein d'un même module, les
-latences ne sont pas les mêmes pour toutes les unités.
+On ne peut plus se baser **uniquement sur la chronométrie et l'étagement des
+latences** pour montrer la hiérarchie des modules : au sein d'un même module,
+les latences ne sont pas les mêmes pour toutes les unités.
 
-## 5. Activation des NIS et structure des courbes
-
-On trace le niveau d'activation de deux NIS en fonction du nombre de **cycles**,
-en maintenant une entrée perceptive au niveau d'une UR. Si on présente le visage
-de Charles, le NIS « Charles » est activé à chaque cycle. Au temps 0, on a une
+On trace le niveau d'activation de deux NIS en fonction du nombre de cycles, en
+maintenant une entrée perceptive au niveau d'une UR. Si on présente le visage de
+Charles, le NIS « Charles » est activé à chaque cycle. Au temps 0, on a une
 légère inhibition (état de repos). Puis l'activation augmente : l'URV envoie de
 l'activation au NIS, qui en envoie aux UIS ; les trois niveaux s'envoient de
 l'activation en aller-retour.
 
-![](/assets/Pasted image 20261113175532.png)
+![](/assets/Pasted image 20261113175532.png){width=70%}
 
-Après un certain temps, le NIS « Charles » dépasse le **seuil de conscience**
+Après un certain temps, le NIS « Charles » dépasse le seuil de conscience
 (différent du seuil d'activation) : le système répond que le stimulus est
 familier. La latence de base correspond au nombre de cycles nécessaires pour
 atteindre ce seuil. Ensuite, l'activation se stabilise (≈ plafond).
 
-![](/assets/Pasted image 20261113175922.png)
+![](/assets/Pasted image 20261113175922.png){width=70%}
 
 L'activation de « Charles » active « noble » et « anglais » dans les UIS, ce qui
 active à son tour « Diana » dans les NIS (elle est noble et anglaise).
@@ -993,63 +863,52 @@ augmente légèrement car l'inhibition de Charles diminue. Les deux NIS passent
 sous le seuil de conscience et se rapprochent, car ils partagent beaucoup
 d'informations sémantiques.
 
-## 6. Simulation d'amorçage sémantique
+![](/assets/Pasted image 20261113180012.png){width=70%}
 
-![](/assets/Pasted image 20261113180012.png)
+Simulons un amorçage sémantique. Si on présente donc ensuite le nom de Diana,
+l'URN « Diana » est activé ; le NIS « Diana » augmente et le NIS « Charles »
+diminue (plus d'inhibition de Diana). Dans la simulation, Charles avait besoin
+d'une vingtaine de cycles pour dépasser le seuil quand on présentait son visage
+; Diana n'en a besoin que de moins de dix quand on présente son nom, car elle
+avait déjà été activée par la présentation de Charles. Le modèle rend donc
+compte de l'amorçage sémantique.
 
-Si on présente le nom de Diana, l'URN « Diana » est activé ; le NIS « Diana »
-augmente et le NIS « Charles » diminue (plus d'inhibition de Diana). Dans la
-simulation, Charles avait besoin d'une vingtaine de cycles pour dépasser le
-seuil quand on présentait son visage ; Diana n'en a besoin que de moins de dix
-quand on présente son nom, car elle avait déjà été activée par la présentation
-de Charles. Le modèle rend donc compte de l'amorçage sémantique.
-
-### 6.1. Le temps n'est plus le facteur critique
-
-Dans l'ancien modèle, l'amorçage sémantique dépendait d'un SOA court : il
+Dans l'ancien modèle, l'**amorçage sémantique dépendait d'un SOA court** : il
 fallait que l'activation n'ait pas le temps de se dissiper. Ici, l'état
 d'équilibre atteint après l'arrêt de la présentation s'auto-entretient : on peut
 laisser passer de nombreux cycles sans que l'activation bouge. Ce n'est donc pas
-le temps qui compte, mais les **stimuli qui interviennent** entre l'amorce et la
+le temps qui compte, mais les stimuli qui interviennent entre l'amorce et la
 cible.
 
-Pour diminuer l'activation des NIS, il faut présenter autre chose : d'autres
+Pour **diminuer l'activation des NIS**, il faut présenter autre chose : d'autres
 unités s'activent et inhibent Charles/Diana. Un visage non relié pendant l'ISI
 fait baisser l'amorçage. Dans la vraie vie, plus on laisse passer de temps, plus
 de l'activation arrive dans tous les sens (on pense à autre chose). Le modèle
 est donc valable sur des temps courts, pas sur des temps longs.
 
-### 6.2. Prédictions
+#### 3.3.4. Prédictions en amorçage sémantique
 
-- **Bruce & Young** : $R > N = NR$.
-- **Burton et al.** : $R >>> N > NR$. Il faut se battre contre l'inhibition qui
+- Bruce & Young : $R > N = NR$.
+- Burton et al. : $R >>> N > NR$. Il faut se battre contre l'inhibition qui
   vient de l'amorce en NR. L'effet $R > N$ est plus facile à détecter que
-  $N > NR$, car il est plus fort.
-
-### 6.3. Interférence
+  $N > NR$, car il est plus fort (car la règle du modèle interactif est que
+  l'activations inter-patate est plus fort que l'inhibition intra).
 
 On observe de l'interférence quand le SOA est nul : un visage non relié gêne le
 visage relié en présentation simultanée. Deux sources d'activation en même temps
 → inhibition plus forte ; la compétition est plus difficile ; les effets
 d'activation sont plus faibles et les effets d'inhibition plus forts.
 
-## 7. Inférence dans un système interactif : le modèle « prosopagnosique »
-
-### 7.1. V-N et N-N chez le sujet sain
-
-On peut simuler une prosopagnosie en baissant l'efficacité des liens
-**URV--NIS**. On présente le visage de Charles puis le nom de Diana (V-N), ou le
-nom de Charles puis le nom de Diana (N-N).
-
-Chez les contrôles, V-N donne les résultats habituels. N-N donne les mêmes
-résultats, car l'amorçage sémantique est **transmodal**.
-
-### 7.2. Modèle lésé
+On peut simuler une prosopagnosie en baissant l'efficacité des liens URV-NIS. On
+présente le visage de Charles puis le nom de Diana (V-N), ou le nom de Charles
+puis le nom de Diana (N-N). Chez les contrôles, V-N donne les résultats
+habituels. N-N donne les mêmes résultats, car l'amorçage sémantique est
+intermodal.
 
 Chez le modèle lésé, l'activation se propage dans tout le système si on présente
-le visage de Charles, mais elle ne dépasse jamais le seuil de conscience car les
-activations passent moins bien. Cela suffit à monter un peu l'activation du NIS
-« Diana » par propagation. À la présentation de son nom, il est plus facile
+le visage de Charles, mais elle **ne dépasse jamais le seuil de conscience** car
+les activations passent moins bien. Cela suffit à monter un peu l'activation du
+NIS « Diana » par propagation. À la présentation de son nom, il est plus facile
 d'atteindre le seuil : c'est l'amorçage sémantique sur la décision de
 familiarité du nom Diana.
 
@@ -1059,12 +918,11 @@ car la prosopagnosie n'atteint pas les noms. Mais il faut plus de cycles qu'un
 sujet sain pour dépasser le seuil, et le gain d'amorçage est moins fort, alors
 que seuls les visages sont lésés.
 
-### 7.3. Conséquence : la correspondance anatomo-clinique
-
 On a donc un déficit comportemental sur les noms sans lésion du traitement des
-noms. L'idée d'une **correspondance anatomo-clinique directe** s'effondre : dès
+noms. **L'idée d'une correspondance anatomo-clinique directe s'effondre** : dès
 que le système est interactif, on ne peut plus faire correspondre directement un
-déficit à une lésion.
+déficit à une lésion. Par exemple, on ne pourrait pas trouver un patient "lésé
+de l'interaction" uniquement.
 
 Pourquoi ce résultat n'est-il pas étonnant ? Chez un sujet contrôle, les
 allers-retours URV--NIS se mettent en place même en présentation du nom : le NIS
@@ -1072,138 +930,128 @@ bénéficie des allers-retours URN--NIS et URV--NIS. Chez un patient
 prosopagnosique, les allers-retours URV--NIS sont lésés. Le patient n'est donc
 pas totalement pathologique sur les noms, mais « seulement » très mauvais.
 
-## 8. Effet de surface dans l'amorçage par répétition : un problème en suspens
-<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-10-15 last=2026-11-18 next=2026-12-02 history=2026-11-14:g, 2026-11-16:g, 2026-11-18:g -->
+### 3.4. Difficultés des modèles dans l'amorçage par répétition
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-10-15 last=2026-12-02 next=2026-12-08 history=2026-11-14:g,2026-12-02:g -->
+<!-- deck: i_modele_memoire_cours__3_4_difficultes_des_modeles_dans_l_amorcage_par_repetition.md -->
 
-Si l'amorçage passait par la même unité de visage, même image et image similaire
-devraient donner le même effet. Les résultats montrent une différence de latence
-entre ces deux conditions (863 ms vs 952 ms), ce qui invalide Bruce & Young.
-
-Une tâche avec des temps de présentation très brefs serait idéale, mais elle est
-très sensible à la contamination : les participants cherchent à voir quelque
-chose dans des stimuli présentés trop brièvement pour être perçus consciemment.
-
-### 8.5. Vers les modèles hybrides
-
-Les modèles hybrides apparaissent alors pour tenter de résoudre ce problème. Ils
-distinguent l'amorçage généralisateur (baisse de seuil des UR, abstrait, qui
-permet la généralisation et prouve l'existence des UR) et l'amorçage spécifique
-à la photographie (effet de bas niveau, mémoire picturale, qui ne peut pas
-généraliser). La suite --- l'échec du modèle hybride et les systèmes de
-représentations perceptuelles (PRS) de Tulving & Schacter (1990) --- est traitée
-dans le CM6.
-
---------------------------------------------------------------------------------
+#### 3.4.1. De l'amorçage par répétition aux modèles hybrides
 
 <!-- source: 6_modeles_memoire.md -->
 
-# CM6 modèle mémoire
-
-[[i_modeles_memoire]] [[ii_modeles_memoire]]
-
-### Unités de reconnaissance des visages ?
-
-Si on lèse la partie lésée, on lèse une partie qui fait de l'interaction. Donc
-dans ce genre de modèles, on ne peut pas faire d'hypothèses anatomo-cliniques,
-mais uniquement sur les mécanismes.
-
 Amorçage par répétition dans les modèles classiques est une baisse à long terme
 du seuil. Mais on verra que quand 2 neurones sont activés au dessus du seuil de
-conscience, alors la force de la synapse qui relie les deux neurones est
-augmentée. Dans Bruce & Young on baisse le seuil, et dans l'autre on fait que ça
-peut partir plus facilement. Donc les deux ont les mêmes prédictions. Donc faut
-pas se casser la tête.
+conscience, **alors la force de la synapse qui relie les deux neurones est
+augmentée**. Dans Bruce & Young, on baisse le seuil, et dans l'autre, on fait
+que ça peut s'activer plus facilement. Donc les deux ont les mêmes prédictions.
+Donc faut pas se casser la tête, autant prendre Bruce & Young.
 
-Prédictions : a-t-on une seule ou plusieurs unités de reconnaissance ? On peut
+Question : a-t-on une seule ou plusieurs unités de reconnaissance ? On peut
 amorcer par le visage ou le corps, et on remarque qu'avec cible visage le corps
-n'amorce pas. Ça va dans le sens d'une unité unique du visage pour les visages.
+n'amorce pas. Ça va dans le sens d'une **unité unique du visage** pour les
+visages.
 
-### Modèle hybride
+Mais on fait l'hypothèse que cette unité n'existe pas, en montrant qu'elle
+fonctionne mal. On va faire une expérience (Bruce & Valentine, 1985) avec une
+condition où on est amorcés soit par le nom, soit exactement la même image du
+visage, soit légèrement différente ("similaire") de la même personne, soit très
+différente ("différente", toujours la même personne). Logiquement, dans les 2
+cas de visage, la baisse devrait être équivalente si elles sont liées à la même
+unité de reconnaissance. Le résultat contredit le modèle : **différence
+significative entre même image et image similaire**.
 
-On va aller plus loin. On va faire une expérience (Bruce & Valentine, 1985) ou
-le réslultat attendu n'est pas celui qu'on voit au ta bleau. Une condition où on
-est amorçee par visage, une par le nom, et dans le visage, soit ils voient
-exactement le même image en etst ou légèrement différente ("similaire") ou de la
-même personne mais lpus différente ("différente"). Logiquement, dans les 2 cas
-de visage, la baiasse devrait être équivalent si elles sont liées à la même
-unité de reconnaissanc. Le résultat contredit le modèle : différence
-significative entre même image et image similaire.
+On va donc séparer l'amorçage par répétition en 2 parties, sous le nom du
+"**modèle hybride**" :
 
-On va donc séparer l'amorçage par répétition en 2 parties : le "vrai", **la
-baisse de seuil**, constituant un amorçage généralisateur, où les
-caractéristiques propres du stimulus ne comptent pas, mais ce qui compte est "ce
-que c'est". L'autre est "**pictural**" : il sert à expliquer le résultat
-précédent, il y aurait également une facilitation de très bas niveau dû au fait
-qu'on présente exactement la même image. S'il existe, alors il faut que ça
-marche uniquement quand c'est la même image. Et ça marche très bien : non amorcé
-et nom pas de baisse, similaire baisse de seuil dû à la baisse de seuil et même
-image ça et mémoire de très bas niveau. Cette mémoire picturale est donc solide.
-*Mais elle ne peut pas généraliser : elle ne sait aller que d'une image à
-elle-même. On ne peut pas partir d'une image vers une image similaire, sinon les
-URv ne servent plus à rien : elles ont justement été inventées pour généraliser,
-c'est-à-dire pour reconnaître le même visage malgré ses caractéristiques de
-surface (maquillage, lunettes, noir et blanc). L'amorçage généralisateur repose
-uniquement sur les UR : il ne dépend pas des caractéristiques propres du
-stimulus, mais de « ce que c'est ». C'est lui qui prouve l'existence des UR.*
+- Le "vrai", la baisse de seuil, constituant un amorçage généralisateur, où les
+  caractéristiques propres du stimulus ne comptent pas, mais ce qui compte est
+  "ce que c'est"
+- L'autre est "**pictural**" : il sert à expliquer le résultat précédent, il y
+  aurait également une facilitation de très bas niveau dû au fait qu'on présente
+  exactement la même image
 
-*Le modèle hybride, c'est donc l'addition des deux : on garde le modèle de Bruce
-& Young (l'URv et sa baisse de seuil, qui généralise) et on lui ajoute un second
-mécanisme, la mémoire picturale, qui n'intervient que sur une image identique.
-Une image identique cumule alors les deux effets (baisse de seuil + aide de bas
-niveau) ; une image similaire ne bénéficie que de la baisse de seuil.*
+Si le dernier existe, alors il faut que ça marche uniquement quand c'est la même
+image. Et ça marche très bien : non amorcé et nom pas de baisse, similaire
+baisse de seuil dû à la baisse de seuil et même image ça et mémoire de très bas
+niveau. Cette mémoire picturale est donc solide, mais elle doit se manifester
+seulement quand le stimulus est strictement le même. En aucun cas elle ne peut
+généraliser, ce qui est une propriété des unités de reconnaissance en raison de
+leur statut de haut niveau.
 
-### Le système de représentations perceptives (PRS)
+<!-- TODO: revoir le plan quand on quitte les modèles rpz -->
 
-Le modèle hybride ne marche pas, *parce qu'il prédit une égalité entre « photo
-similaire » et « photo différente » : aucune des deux ne profite de la mémoire
-picturale, et toutes les deux passent par la même URv, donc elles devraient
-amorcer pareil. Or les résultats montrent bien une différence entre les deux
-(Ellis, Young, Flude & Hay, 1987 : 697 ms en similaire contre 726 ms en
-différente). Les UR sont donc sensibles à la similarité, alors qu'elles
-devraient généraliser.* Et c'est embêtant car c'est la base du modèle, et on a 2
-choix possible : dire que le modèle de base est faux, soit essayer de
-l'accomoder pour que ça marche. On va rajouter un nouveau système de mémoire
-dans les années 2000. On peut plus dire que l'amorçage *prouve l'existence des
+#### 3.4.2. Le système de représentation percpetive
+
+::: {.callout-note}
+Merci beaucoup aux notes du drive (celles avec les titres oranges) qui m'ont
+sauvé la vie pour comprendre cette partie. Mon texte lui ressemble donc
+beaucoup.
+:::
+
+Sauf que tout est un mensonge, le modèle hybride ne marche pas, parce qu'il
+prédit une égalité entre "photo similaire" et "photo différente" : aucune des
+deux ne profite de la mémoire picturale, et toutes les deux passent par la même
+URV, donc elles devraient amorcer pareil. Or les résultats montrent bien une
+différence entre les deux. Les UR sont donc sensibles à la similarité, alors
+qu'elles devraient généraliser. Et c'est embêtant car c'est la base du modèle.
+
+On a 2 choix possible : dire que le modèle de base est faux, soit essayer de
+l'accommoder pour que ça marche. On va rajouter un nouveau système de mémoire
+dans les années 2000. On peut plus dire que l'amorçage prouve l'existence des
 unités de reconnaissance : s'il s'agit d'un effet d'apprentissage, il relèverait
-de la mémoire procédurale (on est meilleur en perception parce qu'on s'est
-entraîné), et pas de la sémantique. Du coup on n'a plus rien pour prouver les
-UR.* On dit qu'il est du à des phénomènes procéduraux de construction
-d'invariants, on aurait une meemiore procéedural particulière pour la
-construction de code invariant.
+de la **mémoire procédurale** (on est meilleur en perception parce qu'on s'est
+entraîné), et pas de la sémantique. Du coup, on n'a plus rien pour prouver les
+UR. On dit qu'il est du à des phénomènes procéduraux de construction
+d'invariants, **on aurait une mémoire procédurale particulière pour la
+construction de code invariant**.
 
-Et ça serait le **PRS, perceptual representation system**. On va se baser sur
-une seule tâche, de décision d'objet. Est-ce que cet objet est possible ou
-impossible en 3 dimensions ? On défend qu'on peut construire un **code
-structual, donc des invariants, sur les objets possibles uniquement**. On
-devrait donc avoir un effet d'amorçage répétition sur les objets possibles, et
-non sur les impossibles en raison de la défaillance des processus de
-construction d'objet.
+::: {.columns}
+::::: {.column width="67%"}
+Et ça serait le PRS, **perceptual representation system**, un système
+pré-représentationnel. On va se baser sur une seule tâche, de **décision
+d'objet**, qu'on va faire en amorçage par répétition. Est-ce que cet objet est
+possible ou impossible en 3 dimensions ? On défend qu'on peut construire un code
+structural, donc des invariants, sur les objets possibles uniquement. On devrait
+donc avoir un effet d'amorçage répétition sur les objets possibles, **et non sur
+les impossibles en raison de la défaillance des processus de construction
+d'objet**.<!--  mais littéralement c'est pas la logique des taches d'apres non ? -->
+:::::
 
-Et ça marche très bien, les prédictions sont confirmées par les résultats. Mais,
-pour que ça marche, il faut qu'il y ait une tâche en première phase qui demande
-de décision, et le problème c'est que ça **ressemble beaucoup à la tâche de
-test**. Et ça pose problème, car on a une énorme chance de **contamination par
-la mémoire épisodique** ; de plus, les deux phases se ressemblent. On suspecte
-donc énormément ce risque. Enfin, la notion d'un objet "possible" revient
-presque à dire que cet objet existe et qu'on le connaît, soit la familiarité.
-Donc cette tâche se rapproche aussi d'une **tâche de décision de familiarité**.
+::::: {.column width="33%"}
+![](/assets/emboitement_prs.png)
 
-Analyse de tâche : on peut avoir **plusieurs sources pour répondre** : la
-familiarité, la récupération de l'information épisodique. Comment ça va jouer
-pour les items possibles ? En positif sur les deux. Cependant, ça va aussi faire
-tendre à dire **"possible" pour les items impossibles par familiarité**. Mais va
-aider à dire que c'est **impossible par récupération de l'information
-épisodique**. Donc si un **sujet a ces deux sources**, et si elles sont aussi
-importantes, alors pas d'amorçage pour les items impossibles, et si pas aussi
-importants, alors l'effet sera dans tous les cas plus faible que pour possible.
+![](/assets/items_impossibles.png)
+:::::
+:::
 
-En fait, il y a trois sources : la récupération épisodique, la dextérité
-perceptive (pouvoir manipuler mentalement l'objet) et le sentiment de
-familiarité. Pour un objet **impossible, seule la familiarité pousse à répondre
-"possible"**.
+Et ça marche très bien, les objets impossibles ne produisent pas d'amorçage (par
+répétition), alors que les objets possibles en produisent. Cependant, cet effet
+ne survient que si on demande au participant de traiter l'aspect tridimensionnel
+des objets. De plus, cet effet ne survient que si on demande spécifiquement en
+phase test "est-ce que cet objet est possible ou non".
 
-On va tenter de démontrer que ça est vrai ? (Ratcliff et McKoon). Probabilité de
-répondre « possible » en phase 2 :
+Mais pour ce qui nous concerne, cette tâche a deux gros défauts :
+
+- Il faut qu'il y ait une tâche en première phase qui demande de décision, et
+  elle ressemble beaucoup à la tâche de test. Et ça pose problème, car on a une
+  énorme chance de **contamination par la mémoire épisodique**
+- La notion d'un objet "possible" revient presque à dire que cet objet existe et
+  qu'on le connaît, soit la **familiarité.** Donc cette tâche se rapproche aussi
+  d'une tâche de décision de familiarité
+
+Clarifions ça dans une **analyse de tâche**. On peut avoir plusieurs sources
+pour répondre, qui auront différents impacts sur la décision du participant en
+phase de test. Si les effets sont équivalents :
+
+![](/assets/ana_tache_impossible.png){width=50%}
+
+On va partir de ce principe, et chercher à voir si retirer l'influence de la
+mémoire épisodique permet de produire les résultats de la première ligne. La
+familiarité doit donc être la seule source, et nous devons trouver ses
+prédictions.
+
+On ajuste la manipulation en donnant des temps de réponse courts pour éviter la
+contamination par la mémoire explicite. Probabilité de répondre « possible » en
+phase 2 (ici on différencie les réponses rapides et les réponses lentes) :
 
   | Phase 1    | Phase 2    | Total | RT < 900 ms | RT > 900 ms |
   | ---------- | ---------- | ----- | ----------- | ----------- |
@@ -1212,29 +1060,237 @@ répondre « possible » en phase 2 :
   | Impossible | Impossible | 0,42  | 0,42        | 0,41        |
   | Non vu     | Impossible | 0,41  | 0,36        | 0,48        |
 
-Ce qu'on a dans le total est que pour un item possible déjà vu, on a 67% de
-réponse "possible". Pour un item possible pas vu en phase 1, 58% de réponses
-"possible". Donc plus quand ils ont été amorcés que non. Pour un impossible vu
-en phase 1, 42% de "possibles". *Pour un impossible pas vu en phase 1, 41%.* Il
-y aurait donc un petit effet d'amorçage où ils commettent un peu plus d'erreur
-sur les amorcés que sur les non-amorcés.
+Si on ne prend en compte que les TR rapides (positif = répondre correctement) :
 
-On va donc faire condition où on force à répondre rapidement et lentement. On
-fait donc un pré-entrainement, les participants comprennent vite, et on
-recueilli des réponses rapides et lentes. Les rapides ont moins de risque de
-contamination, donc, par rapport au tableau précédent des sources, il n'y aurait
-pas a la partie épisodique. Sur les objets possibles, on a bien un effet
-positif. *Sur les objets impossibles, on a un amorçage négatif (42% contre
-41%),* mais c'est bien un effet de mémoire, on a un amorçage.
+- Effet d'amorçage positif pour les possibles
+- Effet d'amorçage négatif pour les impossibles
 
-L'idée des PRS, qu'on a pas d'amorçage de répétition sur les objets impossibles,
-n'est pas validé. *Pour trancher, il faut des patients sans mémoire épisodique :
-chez eux, tout effet résiduel ne peut être qu'implicite.* Donc on va prendre des
-patients amnésiques antérograde (on pourrait aussi faire attention divisée mais
-bon), et on a amorçage positif pour les possibles et négatifs sur les
-impossibles. Mais ils n'obtiennent pas d'effet d'amorçage.
+Si on ne prend en compte que les TR lents :
 
-Donc les unités de reconnaissances ont étées très importantes, utiles, ont été
-beaucoup de bases, et montrent que l'évaluation expérimentale de la réalité est
-pas facile facile.
-<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-11-24 next=2026-11-25 -->
+- Effet d'amorçage positif sur les possibles
+- Effet d'amorçage positif sur les impossibles
+
+Donc on a effet d'amorçage sur possibles et impossibles quand on contrôle la
+contamination. L'effet est attribuable à la familiarité.
+
+Mais quand on la reproduit chez des patients ayant une amnésie antérograde, on
+ne retrouve pas d'effet d'amorçage pour les items impossibles, contrairement aux
+prédictions si nos réponses sont basées sur un sentiment de familiarité. On
+conclut donc que cela prouve l'existence des PRS, car on ne devrait pas trouver
+d'effet d'amorçage si les objets n'ont pas de structure tri-dimensionnelle.
+Cependant, l'absence d'effet n'est pas la preuve de l'absence, cela pourrait
+être un faux négatif.
+
+Mais bref, on propose donc qu'il y a une troisème source d'influence dans ces
+études : l'entraînement perceptif qui rend le traitement du stimulus possible.
+Pour résumer son effet, **on voit mieux les objets sur lesquels on a étés
+entrainés**, c'est la **fluence perceptive**.
+
+Donc pour résumer sur nos paradigmes et effets :
+
+- Pour les objets possibles, 3 sources ont tendance à faire répondre possibles :
+  la familiarité, récupération explicite, et la fluence perceptive
+- Pour les objets impossibles, la familiarité incite à se tromper, mais la
+  récupération explicite et la fluence perceptive nous aident à répondre qu'il
+  est impossible
+
+Cette vision des choses change tout. Nous avons décridibilisé l'existence des
+unités de reconnaissance, mais alors, d'où pourrait venir la familiarité ?
+
+<!-- td5 -->
+
+## 4. Sortir la familiarité des représentations avec les modèles de fluence
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-24 last=2026-12-03 next=2026-12-09 history=2026-12-01:g,2026-12-03:g -->
+
+> Examen : à la fin du TD, il met à la fois le contenu du cours et un sujet type
+> examen pour pouvoir s'entraîner. On aura ptet une question sur la fluence, il
+> faut qu'on soit capable d'expliquer ce qu'est la différence et l'appliquer.
+
+### 4.1. Les fonctions de la mémoire
+
+Il y a donc deux idées concurrentes sur ce qu'est la familiarité :
+
+- Quelque chose dans la tête qui s'allume, qui veut dire qu'on connaît. C'est la
+  vision représentationnelle
+- Une attribution faite en fonction de la facilité de traitement du stimulus. Ça
+  serait plus un effet procédural, comme les PRS, de détection de facilité du
+  traitement (fluence)
+
+Cela fait appel à une distinction sûr à quoi peut servir la mémoire :
+
+- **Porter des jugements sur le passé**, et traiter le monde. Est-ce qu'on
+  connaît cet objet, est-ce que c'est un moment que j'ai vécu... La mémoire est
+  l'objet de notre attention
+- Un **outil** qui nous permet de nous dire que tel stimulus a telle
+  caractéristique et va donc modifier la manière dont on traite l'environnement,
+  de manière adaptative.
+
+Donc le participant, face un phénomène, a soit un indicateur de fluence,
+c'est-à-dire un sentiment épistémique de savoir, soit va modifier la façon dont
+il traite l'environnement.
+
+On va donc créer la **fluence ou dextérité** : quand on est en train d'interagir
+dans l'environnement, on peut ressentir une facilitation dans le traitement d'un
+objet par rapport au reste de l'environnement actuel. Peut arriver dans deux cas :
+
+- Le passé facilite le traitement
+- Le stimulus lui-même est facile à traiter
+
+Ce n'est **pas une comparaison entre avant et maintenant**, car dans ce cas, il
+faudrait une récupération du passé. Ce n'est donc pas fluent par rapport à
+avant, mais par rapport à maintenant, c'est-à-dire que dans l'**environnement
+quelque chose est plus simple à traiter que le reste**. C'est donc une notion
+relative : on va ressentir que ces stimuli sont plus faciles à traiter.
+
+Ce qui est dur à comprendre est que cet indicateur n'est pas un état épistémique
+(sentiment du sujet). L'**attribution de cet état** n'est pas délibéré et va
+dépendre de l'utilisation qu'on fait de notre mémoire dans la situation :
+
+- Si le participant s'interroge sur sa mémoire, **donc traite sa mémoire comme
+  objet**, alors sentiment de familiarité
+- S'il n'est pas en train de le faire (donc mémoire comme **outil**), ce
+  sentiment sera attribué à une **caractéristique du stimulus**.
+
+C'est très dur de le voir dans notre vie quotidienne, mais dans une tache, on
+demande juste au participant une question de mémoire dite "cognitive"
+("avez-vous déjà vu ça", "qu'est-ce que cet objet").
+
+### 4.2. Utiliser sa mémoire comme un outil
+
+Donc, comme la situation doit influencer l'utilisation de la fluence, nous
+pouvons donc en faire une manipulation expérimentale. En plusieurs phases :
+
+1. On va faire entendre des phrases aux participants
+2. On présente des phrases soit déjà présentées (anciennes) soit nouvelles, avec
+   des niveaux de bruitage différents
+
+Le participant doit dire si le bruitage est fort ou faible. On commence avec des
+phrases très bruitées, puis on les présente exactement avec même niveau de
+bruitage (comme ça on cache le vrai but de la tâche), et ici, on aura des
+phrases soit anciennes, soit nouvelles. Ils sont en train d'utiliser leur
+**mémoire pour juger l'environnement**, donc mémoire comme outil, et ici, ils
+vont juger que le niveau de bruit des phrases anciennes est moins fort. C'est
+donc une attribution de la fluence aux caractéristiques du stimulus.
+
+Un autre type d'expérience est qu'on présente une première phase très rapide et
+difficile, où on présente pendant des temps variables des stimuli. La tâche est
+de dire si le stimulus est présenté longtemps ou non. On présente au début
+longtemps, puis on baisse de plus en plus. Quand ils ont vraiment du mal, on
+présente exactement le même temps, et on leur met à la fois des mots déjà
+présentés et nouveaux. Les **anciens sont traités plus facilement**, **ils vont
+donc répondre qu'ils sont présentés plus longtemps** (utilisation de la mémoire
+comme outil, attribution de la fluence à une caractéristique du stimulus,
+connaître = sentiment que c'est présenté plus longtemps). Les participants,
+après leur avoir expliqué la tache, sont persuadés que la tache n'a pas marché
+pour eux, et que l'effet est indépendant des attentes.
+
+On propose que ces résultats peuvent être expliqués par une théorie proposant
+qu'on aurait un système plus primaire émotionnel distinct du cognitif. Ce qu'on
+observerait dans les tâches précédentes serait donc un effet du premier qui
+donne une valeur positive à tout ce qu'il a déjà enregistré. Donc en plus d'un
+effet cognitif, on mesurerait un effet émotionnel.
+
+2 phases :
+
+- Présentation des octogones très rapidement (tant que le participant croit ne
+  pas l'avoir vu).
+- En test, ils vont présenter simultanément 2 octogones avec un ancien et un
+  nouveau, qui auront des valeurs de gris différents (un est plus brillant que
+  l'autre)
+
+On pose questions différentes aux participants :
+
+- À certains, reconnaissance d'occurrence, "est-ce qu'on vous l'a présenté tout
+  à l'heure", autrement dit la **mémoire comme objet**.
+- À l'autre, **mémoire comme outil**, on va demander 3 types de jugements selon
+  les groupes :
+  1. "Lequel plait le plus" (la fluence est connue pour inciter à une meilleure
+     évaluation hédonique du stimulus)
+  2. "Lequel est le plus brillant"
+  3. "Lequel est le plus sombre"
+
+Si on est standard, brillant est positif et sombre est négatif. Si c'était
+émotionnel, on aurait donc un **biais à dire plus brillant** sur les stimuli
+déjà vus. Et le résultat est que sur les conditions "plus brillant", on a des
+réponses plus hautes pour les stimuli anciens, et "plus sombre", il y a aussi
+plus de réponses pour les stimuli ancien.
+
+<!-- FIX: FINIR je pense pas que c'est vraiment juste -->
+
+Ces conditions sont tout à fait artificielles, mais intéressantes. Sur l'une, il
+y a indicateur de fluence. **Ici on peut grâce à notre design la faire impacter
+une réponse ou une autre**. Pourquoi c'est intéressant du point de vue
+expérimental ? Du point de vue du participant, la tache n'a aucun sens. On leur
+demande si ils ont vu ou pas des choses qu'ils n'ont pas pu voir.
+
+Nous, il faut toujours que nos taches aient un sens pour le sujet.
+
+Deuxième expérience ou dans une première phase on apprend des mots et dans
+l'autre on présente des mots qu'ils lisent le plus vite possible, et faire
+reconnaissance d'occurrence (déjà vu en première phase ou non). Les mots auront
+2 niveaux de bruitage très proches tel que les participants ne se rendent pas
+compte de la différence. Prédictions :
+
+- Sur les mots anciens :
+  - La fluence perceptive prédit bien que les peu bruités seront plus faciles à
+    traiter que les très bruités (on a donc augmenté artificiellement la
+    familiarité sur les peu bruités)
+  - Autres modèles : même chose
+- Sur les mots nouveaux :
+  - Tous les modèles disent que les peu bruités sont plus facilement traités que
+    très bruités. Sur les nouveaux peu bruités, on va ressentir de la
+    familiarité (mémoire comme objet car on demande est-ce que c'est ancien ou
+    nouveau)
+  - La fluence prédit qu'on sera meilleur sur les beaucoup bruités alors que sur
+    les peu bruités, on aura tendance à dire qu'on les a déjà vus
+
+Et c'est bien ce qu'on observe (mais c'est quoi les 2 modèles différents ???).
+
+En tout cas y'a un modèle de fluence perceptive. Pour avoir un joli effet on
+élimine tous les patients qui se sont doutés d'une différence en niveau de
+bruitage, car dans ce groupe l'effet ne marche pas. Il ne faut pas être
+conscient de cette différence.
+
+On peut faire la même tache avec une consigne mémoire-outil, et on retrouve
+effet que mots anciens sont moins floutés.
+
+Modèles en concurrence : fluence vs. tous les autres modèles du monde qui
+prédisent.
+
+Soit des dessins d'objet inconnu, 3 types de stimuli. Dans seconde phase, il y
+aura à la fois items ancien et nouveaux. On va demander au sujet répondre très
+vite pour éviter la contamination. Y'a un groupe où on va demander si l'objet
+existe ou n'estxiste pas dans le monde. Dans le groupe 2, on va demander "est-ce
+que le stimulus est possible en 3D ou non". Ok donc on a suprrimé la
+recollection, il ne reste donc que la familiarité. Donc pour chaque condition :
+
+1. "Possible ?" : être amorcé va aider à répondre possible. Pour un item réel,
+   familiarité pousse à répondre possible. Impossible peut inciter à répondre
+   possible, ce qui augmente les erreurs
+2. "Réel ?" : amorçage facilite pour possible, pour possible qui n'existe pas
+   dans le monde on va être incite à dire qu'il existe donc erreurs. Impossible
+   aussi.
+
+Par rapport aux PRS, différence sur les impossible (car dans tous les cas pas
+d'extraction d'invariance) les remet en cause, si c'est un problème avec
+indicateur de familiarité, ça veut dire que c'est compatible avec notre modèle.
+
+"Clignote lentement ou rapidement ?" : clignotement peut avoir 2 formes, soit
+apparition courte puis pause longue, soit apprition longuie puis pause courte
+(dans tous les cas en dessous de 50 ms). La fréquence reste donc la même. Les
+sujets répondent plus "long" dans la deuxième condition, donc alors que la
+fréquence est la même, ils ont tendance à dire que c'est plus long.
+
+Cette tache n'est pas stressante comparée à la dernière // avec al fluence,
+quelque soit le type d'items, sur les items amorcés, on aura l'impression qu'ils
+resntetn plus longtemps à l'écran donc plus de réponse lent qu'ils réels,
+possibles ou impossibles.
+
+//
+
+--------------------------------------------------------------------------------
+
+Fait d'avoir déjà vu aide à mieux traiter. Quand on fait un apprentissage, il
+est plus pertinent quand tout est dur à traiter. On a présenté des visages soit
+intacts, soit dégrédations percpetives très légères non détectables. ok c sur la
+feuille je vais pas noter en cours là.
