@@ -626,3 +626,107 @@ Dans l'acquisition des compétences numériques, il arrive que les enfants
 commencent par apprendre par cœur ou par imitation sans vraiment comprendre la
 signification. Pour deux compétences numériques vues en cours, vous expliquerez
 en quoi ce peut être le cas.
+
+## Neurologie et neuropsychologie (2025-2026)
+
+Année 2025-2026 -- Master 1 de Psychologie\
+EXAMEN FINAL session 1 de l'EC 7 -- Neurologie et Neuropsychologie de l'adulte
+(partie Neuropsychologie)\
+Céline Piscicelli\
+Date : janvier 2026\
+Durée : 1 heure\
+Matériel autorisé : aucun
+
+**SUJET (3 pages)**
+
+### Question 1 (8 points)
+
+Des patients porteurs d'une lésion cérébrale unilatérale, droite ou gauche, ont
+été soumis à différentes tâches d'identification visuelle d'objets :
+
+- identification de photos courantes d'objets ;
+- identification de silhouettes ne représentant que le contour des objets ;
+- identification de détails caractéristiques d'objets.
+
+Les pourcentages de réponses correctes, dans chaque tâche, pour les deux groupes
+de patients et pour un groupe contrôle sont présentés sur le tableau suivant :
+
+**Tableau 1.** Pourcentages de réponses correctes dans chaque tâche selon le
+groupe de participants.
+
+  | Tâche       | Groupe contrôle | Lésions droites | Lésions gauches |
+  | :---------- | --------------: | --------------: | --------------: |
+  | Photos      |            100% |            100% |            100% |
+  | Silhouettes |             97% |         **20%** |             88% |
+  | Détails     |             98% |             85% |         **30%** |
+
+- Quel type de différence fonctionnelle entre hémisphères ces résultats
+  évoquent-ils ? Il est attendu une réponse argumentée et développée (en
+  quelques lignes).
+- Citez brièvement des résultats expérimentaux ou cliniques allant dans le même
+  sens, obtenus sur une autre population de patients. Argumentez.
+
+### Question 2 (8 points)
+
+Vous réalisez une évaluation neuropsychologique à Mme S. dans les suites d'un
+AVC. Vous proposez une épreuve de mémoire. Le test consiste à mémoriser une
+liste de 16 mots. L'épreuve se présente ainsi :
+
+*Phase I.* Apprentissage des 16 mots en associant le mot à apprendre à sa
+catégorie sémantique : « sur cette feuille, quel est le nom du poisson ? Quel
+est le nom de la fleur ?... » Quand, et uniquement quand, les 16 mots sont
+rappelés, on passe à la phase suivante.
+
+*Phase II.* Rappel des 16 mots : « Quels mots y avait-il dans la liste ? » Pour
+les mots non rappelés spontanément, on sollicite le rappel à l'aide de la
+catégorie : « Parmi les mots que nous avons appris, il y avait le nom d'un
+poisson, lequel ? »
+
+Cette procédure est répétée 3 fois avec, entre chacun des 3 rappels, une épreuve
+de comptage à rebours pendant 20 sec.
+
+*Phase III.* Reconnaissance des 16 mots parmi d'autres mots distracteurs : « 
+Est-ce qu'il y avait le mot bonnet ? Le mot hareng ? etc... »
+
+*Phase IV.* Après un délai de 20 minutes, on propose à la patiente de rappeler
+les 16 mots : d'abord spontanément, puis pour les mots non rappelés
+spontanément, on sollicite le rappel à l'aide de la catégorie : « Parmi les mots
+que nous avons appris, il y avait le nom d'un poisson, lequel ? »
+
+**Résultats de Mme S.**
+
+En phase I. Rappel : 16/16 mots
+
+En phase II :
+
+  |                       | Rappel 1 | Rappel 2 | Rappel 3 |
+  | :-------------------- | :------: | :------: | :------: |
+  | Rappel spontané       | **3/16** | **5/16** | **7/16** |
+  | Rappel avec catégorie |  14/16   |  16/16   |  16/16   |
+
+En phase III. 16/16 mots reconnus ; 0 fausse reconnaissance
+
+En phase IV. Rappel spontané : **7/16** ; Rappel avec catégorie : 16/16
+
+*(Les performances pathologiques sont indiquées en surligné gris ; dans cette
+transcription, elles sont en gras.)*
+
+- Décrivez les processus mnésiques évalués dans cette épreuve. Il est attendu
+  une réponse détaillée et précise.
+- Quelle interprétation de la performance de Mme S. pouvez-vous faire ? Est-ce
+  qu'il est juste de conclure à une atteinte de la mémoire épisodique chez cette
+  patiente ?
+
+### Question 3 (4 points)
+
+Un patient victime d'un accident vasculaire cérébral de l'hémisphère droit
+présente des troubles lors d'évaluations visuo-spatiales et comportementales
+dans la vie quotidienne. Le clinicien envisage un diagnostic différentiel entre
+négligence spatiale unilatérale et hémianopsie latérale homonyme gauche.
+
+1. Définissez et distinguez la négligence spatiale unilatérale et l'hémianopsie
+   latérale homonyme.
+
+2. Expliquez comment différencier ces deux syndromes lors de l'évaluation
+   clinique (tests standardisés et/ou situations expérimentales pertinentes
+   et/ou comportements spécifiques pouvant orienter le diagnostic).
