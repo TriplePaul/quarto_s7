@@ -84,7 +84,7 @@ l'encodage.
 Le FOK peut être mesuré par des prédictions sur la reconnaissance d'items, avec
 le paraidgme recall-judgement-recognition
 
-<!-- TEST: FOK -->
+Les FOK peuvent être mesurés en prédictions de reconnaissance d'items
 
 14 - _Dans quel autre type de mémoire le FOK peut-il être étudié ?_
 
@@ -94,7 +94,9 @@ Dans la mémoire sémantique
 
 15 - _Quelle théorie de Koriat explique les JOL différés ?_
 
-La théorie de Koriat explique les JOL différé en <!-- FIX:  -->
+La théorie de Koriat explique les JOL différé en La théorie d Koriat explique
+les JOL différés par les 3 types de bibibis mimimis, intrinsèques extrinsèues et
+mnémonqiues.
 
 16 - _Quels sont les trois types d'indices de la théorie de l'accessibilité ?_
 
@@ -113,7 +115,9 @@ voia
 18 - _Que sont les indices mnémoniques ?_
 
 Familairité, fluence d'encodage ou de réucpération, informations partielles
-quando on ne siat pas trop TEST: indices mnémoniques
+quando on ne siat pas trop
+
+Familiarité, facilité de traitement, informations partielles qun
 
 19 - _Quelles sont les deux possibilités du modèle d'accessibilité concernant
 l'origine des JOL et FOK ?_

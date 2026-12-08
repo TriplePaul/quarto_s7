@@ -676,7 +676,8 @@ qui pourrait s'expliquer par un biais de verticalité.
 --------------------------------------------------------------------------------
 
 ## 4. Troubles mnésiques
-<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-07 next=2026-12-08 -->
+<!-- srs: stage=1 ease=2.50 interval=1 lapses=0 created=2026-12-07 last=2026-12-08 next=2026-12-09 history=2026-12-08:g -->
+<!-- deck: i_neuro_partie_psycho__4_troubles_mnesiques.md -->
 
 ::: {.callout-note}
 Très recopié du drive (❤️)

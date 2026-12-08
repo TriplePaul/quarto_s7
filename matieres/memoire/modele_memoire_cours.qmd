@@ -930,8 +930,8 @@ prosopagnosique, les allers-retours URV--NIS sont lésés. Le patient n'est donc
 pas totalement pathologique sur les noms, mais « seulement » très mauvais.
 
 ### 3.4. Difficultés des modèles dans l'amorçage par répétition
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-10-15 last=2026-12-02 next=2026-12-08 history=2026-11-14:g,2026-12-02:g -->
-<!-- deck: i_modele_memoire_cours__3_4_difficultes_des_modeles_dans_l_amorcage_par_repetition.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-10-15 last=2026-12-08 next=2026-12-23 history=2026-11-14:g,2026-12-02:g,2026-12-08:g -->
+<!-- deck: ii_modele_memoire_cours__3_4_difficultes_des_modeles_dans_l_amorcage_par_repetition.md -->
 
 #### 3.4.1. De l'amorçage par répétition aux modèles hybrides
 

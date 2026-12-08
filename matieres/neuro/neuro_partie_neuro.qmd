@@ -252,8 +252,8 @@ pyramidal.
 <!-- source: 3_avc.md -->
 
 #### 2.1.2. Caractérisation topographique et fonctionnelle des AVC
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-09-24 last=2026-12-02 next=2026-12-08 history=2026-11-14:g,2026-12-02:g -->
-<!-- deck: i_neuro_partie_neuro__2_1_2_caracterisation_topographique_et_fonctionnelle_des_avc.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-09-24 last=2026-12-08 next=2026-12-23 history=2026-11-14:g,2026-12-02:g,2026-12-08:g -->
+<!-- deck: ii_neuro_partie_neuro__2_1_2_caracterisation_topographique_et_fonctionnelle_des_avc.md -->
 
 **Diagnostic topographique** : l'objectif est de formuler un diagnostic clinique
 fonctionnel et topographique, c'est-à-dire d'identifier la fonction perturbée et
