@@ -1022,13 +1022,20 @@ d'objet**.<!--  mais littéralement c'est pas la logique des taches d'apres non 
 :::::
 :::
 
-Et ça marche très bien, les objets impossibles ne produisent pas d'amorçage (par
-répétition), alors que les objets possibles en produisent. Cependant, cet effet
-ne survient que si on demande au participant de traiter l'aspect tridimensionnel
-des objets. De plus, cet effet ne survient que si on demande spécifiquement en
-phase test "est-ce que cet objet est possible ou non".
+Ce paradigme permettrai de justifier que les URV existent, car on veut prouver
+qu'un système construit les invariants qui sont utilisées par URV. Donc si on
+prouve que y'a un système qui crée les invariants, alors ça prouve que y'a un
+système qui les utilise donc il y a des URV. C'est un peu tiré par les cheveux
+mais ça passe.
 
-Mais pour ce qui nous concerne, cette tâche a deux gros défauts :
+Et ça marche très bien, les **objets impossibles ne produisent pas d'amorçage**
+(par répétition), alors que les objets possibles en produisent. Cependant, cet
+effet ne survient que si on demande au participant de traiter l'aspect
+tridimensionnel des objets. De plus, cet effet ne survient que si on demande
+spécifiquement en phase test "est-ce que cet objet est possible ou non".
+
+On Mais pour ce qui nous concerne, l'étude est critiquée car cette tâche a deux
+gros défauts :
 
 - Il faut qu'il y ait une tâche en première phase qui demande de décision, et
   elle ressemble beaucoup à la tâche de test. Et ça pose problème, car on a une
@@ -1070,15 +1077,16 @@ Si on ne prend en compte que les TR lents :
 - Effet d'amorçage positif sur les impossibles
 
 Donc on a effet d'amorçage sur possibles et impossibles quand on contrôle la
-contamination. L'effet est attribuable à la familiarité.
+contamination. L'effet est attribuable à la familiarité. **Donc ça soutient pas
+du tout les PRS.**
 
 Mais quand on la reproduit chez des patients ayant une amnésie antérograde, on
 ne retrouve pas d'effet d'amorçage pour les items impossibles, contrairement aux
 prédictions si nos réponses sont basées sur un sentiment de familiarité. On
 conclut donc que cela prouve l'existence des PRS, car on ne devrait pas trouver
 d'effet d'amorçage si les objets n'ont pas de structure tri-dimensionnelle.
-Cependant, l'absence d'effet n'est pas la preuve de l'absence, cela pourrait
-être un faux négatif.
+Cependant, l'absence d'effet n'est pas la preuve de l'absence, **cela pourrait
+être un faux négatif**.
 
 Mais bref, on propose donc qu'il y a une troisème source d'influence dans ces
 études : l'entraînement perceptif qui rend le traitement du stimulus possible.
