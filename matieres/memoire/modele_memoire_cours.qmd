@@ -2,7 +2,6 @@
 id: modele_memoire_cours
 aliases: []
 toc-depth: 4
-toc-expand: 3
 ---
 <!-- source: 1_modele_memoire.md -->
 
