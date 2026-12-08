@@ -149,9 +149,10 @@ chez les bébés.
 - **Contreconditionnement** : réponse conditionnelle peut être éliminé plus
   efficacement si une réponse qui est incompatible avec la réponse
   conditionnelle est reliée au stimulus conditionnel en même temps que la
-  réponse conditionenlle disparait. C'est un cadre pavlovien. Y'a aussi thérapie
-  par aversion où on met en place une situation où la réponse de plaisir est
-  changée en une réponse de déplaisir
+  réponse conditionenlle disparait. C'est un cadre pavlovien **mais ça peut
+  aussi se retrouver dans le conditionnement opérant**. Y'a aussi thérapie par
+  aversion où on met en place une situation où la réponse de plaisir est changée
+  en une réponse de déplaisir
 - **Habituation progressive** : sujet est exposé par degrés à la situation
   anxiogène dans le but de l'habituer et de diminuer la réponse émotionnelle
   excessive l'ayant amené à consulter. Cette approche est utilisée pour le
@@ -177,6 +178,11 @@ l'époque :
   | Attentes     | Que SC prédise le SI   | Que le comportement soit renforcé |
 
 C'est opérant parce que c'est l'action du sujet qui apporte une conséquence
+
+**Comment distinguer opérant de classique quand a devant nous un sujet de
+partiel coquin ? Le conditionnemnet classique imlpique que la simple
+présentation du SC doit déclencher une réponse réflèxe après le
+conditionnement.**
 
 ## 2. Imitation et apprentissages
 <!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-22 last=2026-11-15 next=2026-12-23 history=2026-09-23:g, 2026-09-28:g, 2026-10-13:g, 2026-11-15:g -->
