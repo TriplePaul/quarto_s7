@@ -1085,4 +1085,71 @@ seulement faire une liste, mais faut faire lien avec grand syndromes etc
 
 --------------------------------------------------------------------------------
 
+## Questions types d'examen
+
+> A la suite de X maladie, le patient YA présente tels syndrome cognitif. On
+> réallse avec ce patient l'expérience suivante.
+>
+> **Résultats** : YA ne fait aucune erreur dans la tache de .... Le tableau
+> suivant présente ses temps de réaction pour .... YA est ensuite testé sur
+> l'épreuve X. Sa performance est .....
+>
+> **Questions** : Quel était le but de cette expérience chez le patient YA ?
+> Comment peut-on interpréter les résultats observés ? En fonction de l'ensemble
+> des données, dans quelle grande catégorie de syndrome peut-on situer le
+> déficit du patient ?
+
+> Mme SV consulte pour des troubles xxxox. Elle se plaint de difficultés XXXXXX.
+> Voici les premiers résultats de l'évaluation neuropsychologique.
+>
+> - Epreuve de XXXXX
+> - En ce qui concerne la fonction XXXXX.
+> - Les capacités de XXXXX sont parfaitement préservées.
+> - La performance de Mme SV est estimé à 10 dans le test de XXXXXX.
+>
+> À partir de ces premiers éléments :
+>
+> - Quelle(s) hypothèse(s) faites-vous quant à la pathologie de la patiente ?
+>   Précisez vos arguments.
+> - Quelles sont les épreuves cruciales pour confirmer cette (ces) hypothèse(s)
+>   et quels résultats en attendez-vous ? Quels signes associés annexes
+>   rechercheriez-vous ?
+
+> Un patient après un AVC souffrant du syndrome cognitif X présente, par
+> ailleurs, le comportement suivant quand on lui demande de faire XXX.
+>
+> - Quelles sont les deux hypothèses que l'on peut faire devant ce
+>   comportement ?
+> - Quels tests permettraient d'établir un diagnostic différentiel ?
+
+> **Question 3 (10 points)** --- Vous trouverez ci-dessous les observations
+> cliniques rédigées dans le compte-rendu du bilan neuropsychologique de
+> monsieur XXX réalisé en Mois Année. Sur la base de ces informations cliniques,
+> rapportez tous les éléments que vous pouvez tirer de ces observations au sujet
+> du fonctionnement cognitif de monsieur X. Pour vous aider à rédiger votre
+> réponse, vous pouvez utiliser les numéros de ligne pour faciliter la référence
+> aux éléments cliniques ciblés. Il est attendu une interprétation (en termes de
+> symptômes ou manifestations cliniques) des éléments observés et non pas une
+> simple description ou listing des observations d'intérêt.
+
+> « Un patient porteur du syndrome A se voit initialement diagnostiquer un
+> syndrome B. Analysez les éléments pouvant conduire à cette confusion clinique
+> et discutez la façon dont une évaluation neuropsychologique rigoureuse permet
+> de différencier les deux syndromes. »
+
+> « Comparez et opposez le syndrome amnésique d'origine A et le syndrome
+> d'origine B. Discutez les similitudes et différences en termes de :
+>
+> - profils cognitifs,
+> - mécanismes neuro-anatomiques,
+> - retentissement fonctionnel.
+>
+> Illustrez par des exemples cliniques. »
+
+<!-- TODO: Mais donc dans ces questions on demande d'interpréter des résultats
+de tests. Est-ce qu'on doit au moins connaître leur noms par cœur ou est-ce que
+leurs tâches seront présentées ? -->
+
+--------------------------------------------------------------------------------
+
 ![Points communs entre les aphasies](/assets/points_communs_aphasies.png){#fig-aphasies}
