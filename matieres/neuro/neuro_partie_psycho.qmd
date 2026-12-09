@@ -675,9 +675,9 @@ qui pourrait s'expliquer par un biais de verticalité.
 
 --------------------------------------------------------------------------------
 
-## 4. Troubles mnésiques
-<!-- srs: stage=1 ease=2.50 interval=1 lapses=0 created=2026-12-07 last=2026-12-08 next=2026-12-09 history=2026-12-08:g -->
-<!-- deck: i_neuro_partie_psycho__4_troubles_mnesiques.md -->
+## 5. Troubles mnésiques
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-07 last=2026-12-09 next=2026-12-15 history=2026-12-08:g,2026-12-09:g -->
+<!-- deck: ii_neuro_partie_psycho__4_troubles_mnesiques.md -->
 
 ::: {.callout-note}
 Très recopié du drive (❤️)
@@ -687,15 +687,17 @@ HM cas d'épilepsie qui a subi une exérèse. Amnésie antérograde quasi-totale
 mais capable de mémoriser les informations de manière imlpicite, notamment des
 informations matrices.
 
-### 4.1. Cadre théorique d'étude en neuropsychologie clinique de la mémoire
+### 5.1. Cadre théorique d'étude en neuropsychologie clinique de la mémoire
 
 ::: {.callout-note}
 Je passe toute cette section sur la présentation des modèles de la mémoire pour
 des [raisons évidentes](/matieres/memoire/modele_memoire_cours.qmd).
 :::
 
-### 4.2. Évaluation neuropsychologique
+### 5.2. Évaluation neuropsychologique
 
+::: {.columns}
+::::: {.column width="50%"}
 Il est important de prendre en compte l'état émotionnel du patient et l'ensemlbe
 des caractéristiques du fonctionnement cognitif :
 
@@ -703,17 +705,31 @@ des caractéristiques du fonctionnement cognitif :
 - Les capacités en MdT
 - Les processus d'inhibition (intrusions de pensées)
 - Les ressources attentionnelles
+:::::
 
-#### 4.2.1. Tests neuropsychologiques de la mémoire explicite
+::::: {.column width="50%"}
+![](/assets/carac_fonctionnement_memoire.png)
+:::::
+:::
+
+#### 5.2.1. Tests neuropsychologiques de la mémoire explicite
 
 1 --- **BEM 144** est un rappel immédiat et différé de matériel structuré et
-visuel. Sans contrôle de l'encodage
+visuel. Sans contrôle de l'encodage, donc on ne l'utilise plus trop.
 
-2 --- **Rappel libre / Indicé 16 items** évalue la mémoire exlpicite verbale
+2 --- **Rappel libre / Indicé 16 items** évalue la mémoire explicite verbale.
 
-vsy c'est trop opur les nerds je passe tfaçon il faut pas savoir jpense
+![Procédure](/assets/rappel_16_items.png){width=80%}
 
-### 4.3. Troubles mnésiques
+![Processus objectivés](/assets/procedure_rappel_16_items.png){width=80%}
+
+3 --- **Test des portes** évalue la mémoire explicite visuelle.
+
+![Procédure](/assets/test_portes.png){width=80%}
+
+4 --- **Amorçages par répétition et sémantique** évaluent la mémoire implicite.
+
+### 5.3. Troubles mnésiques
 
 2 types de troubles mnésiqes :
 
@@ -728,22 +744,22 @@ vsy c'est trop opur les nerds je passe tfaçon il faut pas savoir jpense
 
 ![](/assets/syndromes_amnesie_2.png){width=80%}
 
-#### 4.3.1. Syndrome amnésique permanent
+#### 5.3.1. Syndrome amnésique permanent
 
 Le **syndrome amnésique permanent** : ensemble clinique caractérisé par un
 déficit mnésique sévère disproportionné par rapport à toute autre déficit
 cognitif. Perturbation massive de la mémoire épisodique par lésion du circuit
-hippocampo-mamillo-thalamique. Peut survenir sous deux formes :
+hippocampo-mamillo-thalamique. Il peut manifester plusieurs perturbations de la
+mémoire :
 
-L'amnésie standard est une perturbation de la ME. Sa principale caractéristique
-est un "oubli à mesure" : impossibilité de mémoriser les événements --- oubli
-des faits dès qu'ils se sont produits. 2 types :
-
-- **Antérograde** : incapacité à apprendre de nouvelles informations ou épisodes
-  après l'atteinte cérébrale
-- **Rétrograde** : incapacité à se remémorer des informations ou épisodes acquis
-  avant l'atteinte cérébrale. À une portée variable, les souvenirs récents sont
-  moins conservés.
+- L'**amnésie standard**, perturbation de la ME.
+- Sa principale caractéristique, "**l'oubli à mesure**" : impossibilité de
+  mémoriser les événements, oubli des faits dès qu'ils se sont produits.
+- **Amnésie antérograde** : incapacité à apprendre de nouvelles informations ou
+  épisodes après l'atteinte cérébrale
+- **Amnésie rétrograde** : incapacité à se remémorer des informations ou
+  épisodes acquis avant l'atteinte cérébrale. À une portée variable, les
+  souvenirs récents sont moins conservés.
 
 Conséquences comportementales : désorientation temporo-spatiale, anosognosie,
 perte d'autonomie. Il y a cependant une **persévération de la mémiore
@@ -751,15 +767,26 @@ procédurale pouvant être testée avec la tour de Hanoï**. Aussi de la **mémo
 implicite**, montré par des amorçages normaux dans des tâches d'identification
 perceptive.
 
+![](/assets/tour_hanoi.png)
+
 1 --- Le premier trouble est le **syndrome amnésique hippocampique** ou amnésie
 pure:
 
-- Perturbation isolée de la mémoire épisodique avec :
-  - Difficultés d'apprentissage
-  - Désorientation temporo-spatiale
-  - Anosognosoie modérée ou asente
-  - Amnésie antérograde
-  - Amnésie rétrograde absente ou limité dans le temps
+Perturbation isolée de la mémoire épisodique avec :
+
+::: {.columns}
+::::: {.column width="67%"}
+- Difficultés d'apprentissage
+- Désorientation temporo-spatiale
+- Anosognosoie modérée ou asente
+- Amnésie antérograde
+- Amnésie rétrograde absente ou limité dans le temps
+:::::
+
+::::: {.column width="33%"}
+![](/assets/deficits_hippocampe.png)
+:::::
+:::
 
 La MCT (empan et effet de récence normaux), MP et MS (précédemment à l'accident)
 sont préservés.
@@ -787,7 +814,7 @@ confusionnel, avec problèmes de mouvements oculaires, confusion, somnolence.
 - Fausses reconnaissances
 - Anosognosie très forte et euphorie
 
-#### 4.3.2. Syndrome amnésique transitoire
+#### 5.3.2. Syndrome amnésique transitoire
 
 1 --- **L'ictus amnésique** ou **amnésie globale transitoire** surviennent dans
 l'installation habituellement brutale d'un syndrome amnésique, régressant
@@ -806,19 +833,27 @@ semaines, survenant à partir traumatisme crânien. Se termine lorsque le patien
 a à nouveau le sentiment d'une continuité temporelle de son existence. Duré
 corrélée à la gravité.
 
-#### 4.3.3. Troubles mnésiques
+#### 5.3.3. Troubles mnésiques
 
 Les pathologies organiques, affections psychiatriques peuvent affecter la
 mémoire. Les **troubles mnésiques** sont des altérations cognitives plus
 diffusve avec une intensité variables. Ils ne sont **ni isolés, ni
 prédominants**.
 
+::: {.columns}
+::::: {.column width="67%"}
 1 --- **Traumatisme crânien**, fréquent après un TC léger (coma inférieur à 20
 minutes). S'inscrit dans le cadre du syndrome subjectif des traumatisés
 crâniens, accompagné par d'autres symptômes. Rarement corroboré par des tests.
 C'est donc surtout par la plainte qu'on peut le connaître. **Troubles de mémoire
 persistants**, affectannt ME et/ou MS, peut être séquelle de TC sévère après que
 l'amnésie post-traumatique est régressé.
+:::::
+
+::::: {.column width="33%"}
+![](/assets/trauma_cranien_deficits.png)
+:::::
+:::
 
 2 --- **Pathologies sous-corticales**, comme les maladies dégénératives
 (**Parkinson**, **Huntington**) ou **lésions vasculaires**. MLT, MdT, attention,
@@ -835,15 +870,15 @@ la mémoire par manifestations psychiatriques, avec début brutal et en réponse
 un évènement stressant impossible à accepter par le sujet. Le sujet est peu
 angoissé par ses troubles, qui concernent surtout des aspects autobiographiques.
 Partiels ou total. Préservation de tout le reste, y compris personnalité
-antérieure, ce qui exclut la simulation. La **fugre dissociative** est un cas
+antérieure, ce qui exclut la simulation. La **fugue dissociative** est un cas
 particulier.
 
 5 --- **Amnésie rétrograde focale** : déficit isolé de la mémoire rétrograde,
-surtout épisodique, sans trouble de la mémoire antérograde, de casue organique
+surtout épisodique, sans trouble de la mémoire antérograde, de cause organique
 (et non psychogène comme dans le dernier trouble). Gradient temporel, avec
 préservation des vieux souvenirs.
 
-#### 4.3.4. Simulation
+#### 5.3.4. Simulation
 
 Les simulateurs sont des sujets qui se plaignent de leur mémorie pour éviter à
 des activités auxquels ils ne veulent pas faire face. Ils se plaignent
@@ -857,7 +892,7 @@ indiçage. Tendance à échouer aux tests mnésiques très simples habituellemen
 réussis par des amnésiques. Il faut avoir le plus de types d'informations
 possibles sur le patient. Diagnostic doit être posé avec prudence.
 
-#### 4.3.5. Rééducation des troubles de la mémoire
+#### 5.3.5. Rééducation des troubles de la mémoire
 
 Pour prendre en charge, on va essentiellement :
 
