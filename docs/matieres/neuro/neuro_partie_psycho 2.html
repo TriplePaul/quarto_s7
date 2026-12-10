@@ -1,0 +1,2007 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>neuro_partie_psycho – S7</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../matieres/cog_visu/cognition_visuelle_mermillod.html" rel="next">
+<link href="../../matieres/neuro/neuro_partie_neuro.html" rel="prev">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-e6cc59758714b2aa815bfda697c58e79.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-68ffe45e66e65aaa3f585b3b079f1ead.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-e6cc59758714b2aa815bfda697c58e79.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>
+  #scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0;
+    background: #007BFF;   /* change to your colour */
+    z-index: 9999;
+  }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const bar = document.createElement("div");
+    bar.id = "scroll-progress";
+    document.body.prepend(bar);
+
+    const update = () => {
+      const el = document.documentElement;
+      const max = el.scrollHeight - el.clientHeight;
+      bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + "%";
+    };
+
+    document.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  });
+</script>
+
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-sidebar floating nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">S7</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="../../cours.html" aria-current="page"> 
+<span class="menu-text">Cours</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../annales.html"> 
+<span class="menu-text">Annales</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../matieres/neuro/neuro_partie_neuro.html">EC07 Neurologie de l’adulte</a></li><li class="breadcrumb-item"><a href="../../matieres/neuro/neuro_partie_psycho.html">Partie II - Neuropsychologie</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Section">
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../cours.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Cours</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">EC07 Neurologie de l’adulte</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/neuro/neuro_partie_neuro.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Partie I - Neurologie</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/neuro/neuro_partie_psycho.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Partie II - Neuropsychologie</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">EC08 Cognition Visuelle</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/cog_visu/cognition_visuelle_mermillod.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Partie I - M. Mermillod</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/cog_visu/cognition_visuelle_dup.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Partie II - E. Dupierrix</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">EC09 Développement Cognitif</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/dev/dev_cog.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Partie I - Imitation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/dev/dev_cog_nombre.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Partie II - Développement du Nombre</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">EC10 Modèles de la Mémoire</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/memoire/modele_memoire_cours.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Partie I - Mémoire Sémantique</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../matieres/memoire/modele_memoire_moulin.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Partie II - Mémoire Épisodique</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active" data-toc-expanded="2">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#partie-ii---neuropsychologie" id="toc-partie-ii---neuropsychologie" class="nav-link active" data-scroll-target="#partie-ii---neuropsychologie">Partie II - Neuropsychologie</a>
+  <ul>
+  <li><a href="#généralités" id="toc-généralités" class="nav-link" data-scroll-target="#généralités">1. Généralités</a></li>
+  <li><a href="#déficits-consécutifs-aux-lésions-des-aires-primaires" id="toc-déficits-consécutifs-aux-lésions-des-aires-primaires" class="nav-link" data-scroll-target="#déficits-consécutifs-aux-lésions-des-aires-primaires">2. Déficits consécutifs aux lésions des aires primaires</a></li>
+  <li><a href="#spécialisations-hémisphériques" id="toc-spécialisations-hémisphériques" class="nav-link" data-scroll-target="#spécialisations-hémisphériques">3. Spécialisations hémisphériques</a>
+  <ul class="collapse">
+  <li><a href="#déficits-consécutifs-à-des-lésions-de-lhg" id="toc-déficits-consécutifs-à-des-lésions-de-lhg" class="nav-link" data-scroll-target="#déficits-consécutifs-à-des-lésions-de-lhg">3.1. Déficits consécutifs à des lésions de l’HG</a>
+  <ul class="collapse">
+  <li><a href="#les-aphasies" id="toc-les-aphasies" class="nav-link" data-scroll-target="#les-aphasies">3.1.1. Les aphasies</a></li>
+  <li><a href="#les-apraxies" id="toc-les-apraxies" class="nav-link" data-scroll-target="#les-apraxies">3.1.2. Les apraxies</a></li>
+  </ul></li>
+  <li><a href="#déficits-consécutifs-à-des-lésions-de-lhd" id="toc-déficits-consécutifs-à-des-lésions-de-lhd" class="nav-link" data-scroll-target="#déficits-consécutifs-à-des-lésions-de-lhd">3.2. Déficits consécutifs à des lésions de l’HD</a>
+  <ul class="collapse">
+  <li><a href="#héminégligence" id="toc-héminégligence" class="nav-link" data-scroll-target="#héminégligence">3.2.1. Héminégligence</a></li>
+  <li><a href="#les-troubles-visuo-spatiaux" id="toc-les-troubles-visuo-spatiaux" class="nav-link" data-scroll-target="#les-troubles-visuo-spatiaux">3.2.2. Les troubles visuo-spatiaux</a></li>
+  <li><a href="#lacalculie-spatiale" id="toc-lacalculie-spatiale" class="nav-link" data-scroll-target="#lacalculie-spatiale">3.2.3. L’acalculie spatiale</a></li>
+  <li><a href="#les-apraxies-par-lésion-droite" id="toc-les-apraxies-par-lésion-droite" class="nav-link" data-scroll-target="#les-apraxies-par-lésion-droite">3.2.4 Les apraxies par lésion droite</a></li>
+  <li><a href="#troubles-des-référentiels-spatiaux" id="toc-troubles-des-référentiels-spatiaux" class="nav-link" data-scroll-target="#troubles-des-référentiels-spatiaux">3.2.5. Troubles des référentiels spatiaux</a></li>
+  </ul></li>
+  </ul></li>
+  <li><a href="#troubles-mnésiques" id="toc-troubles-mnésiques" class="nav-link" data-scroll-target="#troubles-mnésiques">5. Troubles mnésiques</a>
+  <ul class="collapse">
+  <li><a href="#cadre-théorique-détude-en-neuropsychologie-clinique-de-la-mémoire" id="toc-cadre-théorique-détude-en-neuropsychologie-clinique-de-la-mémoire" class="nav-link" data-scroll-target="#cadre-théorique-détude-en-neuropsychologie-clinique-de-la-mémoire">5.1. Cadre théorique d’étude en neuropsychologie clinique de la mémoire</a></li>
+  <li><a href="#évaluation-neuropsychologique" id="toc-évaluation-neuropsychologique" class="nav-link" data-scroll-target="#évaluation-neuropsychologique">5.2. Évaluation neuropsychologique</a>
+  <ul class="collapse">
+  <li><a href="#tests-neuropsychologiques-de-la-mémoire-explicite" id="toc-tests-neuropsychologiques-de-la-mémoire-explicite" class="nav-link" data-scroll-target="#tests-neuropsychologiques-de-la-mémoire-explicite">5.2.1. Tests neuropsychologiques de la mémoire explicite</a></li>
+  </ul></li>
+  <li><a href="#troubles-mnésiques-1" id="toc-troubles-mnésiques-1" class="nav-link" data-scroll-target="#troubles-mnésiques-1">5.3. Troubles mnésiques</a>
+  <ul class="collapse">
+  <li><a href="#syndrome-amnésique-permanent" id="toc-syndrome-amnésique-permanent" class="nav-link" data-scroll-target="#syndrome-amnésique-permanent">5.3.1. Syndrome amnésique permanent</a></li>
+  <li><a href="#syndrome-amnésique-transitoire" id="toc-syndrome-amnésique-transitoire" class="nav-link" data-scroll-target="#syndrome-amnésique-transitoire">5.3.2. Syndrome amnésique transitoire</a></li>
+  <li><a href="#troubles-mnésiques-2" id="toc-troubles-mnésiques-2" class="nav-link" data-scroll-target="#troubles-mnésiques-2">5.3.3. Troubles mnésiques</a></li>
+  <li><a href="#simulation" id="toc-simulation" class="nav-link" data-scroll-target="#simulation">5.3.4. Simulation</a></li>
+  <li><a href="#rééducation-des-troubles-de-la-mémoire" id="toc-rééducation-des-troubles-de-la-mémoire" class="nav-link" data-scroll-target="#rééducation-des-troubles-de-la-mémoire">5.3.5. Rééducation des troubles de la mémoire</a></li>
+  </ul></li>
+  </ul></li>
+  <li><a href="#identification-dobjets-et-agnosies-visuelles" id="toc-identification-dobjets-et-agnosies-visuelles" class="nav-link" data-scroll-target="#identification-dobjets-et-agnosies-visuelles">6. Identification d’objets et agnosies visuelles</a>
+  <ul class="collapse">
+  <li><a href="#modèles-de-lidentification-visuelle-dobjets" id="toc-modèles-de-lidentification-visuelle-dobjets" class="nav-link" data-scroll-target="#modèles-de-lidentification-visuelle-dobjets">6.1. Modèles de l’identification visuelle d’objets</a>
+  <ul class="collapse">
+  <li><a href="#principes-généraux-des-modèles-non-abstractifs" id="toc-principes-généraux-des-modèles-non-abstractifs" class="nav-link" data-scroll-target="#principes-généraux-des-modèles-non-abstractifs">6.1.1. Principes généraux des modèles non abstractifs</a></li>
+  <li><a href="#sec-modeles-abstractifs" id="toc-sec-modeles-abstractifs" class="nav-link" data-scroll-target="#sec-modeles-abstractifs">6.1.2. Principes généraux des modèles abstractifs</a></li>
+  </ul></li>
+  <li><a href="#évaluation" id="toc-évaluation" class="nav-link" data-scroll-target="#évaluation">6.2. Évaluation</a>
+  <ul class="collapse">
+  <li><a href="#calssification" id="toc-calssification" class="nav-link" data-scroll-target="#calssification">6.2.1. Calssification</a></li>
+  </ul></li>
+  <li><a href="#prosopagnosie" id="toc-prosopagnosie" class="nav-link" data-scroll-target="#prosopagnosie">Prosopagnosie</a></li>
+  </ul></li>
+  <li><a href="#questions-types-dexamen" id="toc-questions-types-dexamen" class="nav-link" data-scroll-target="#questions-types-dexamen">Questions types d’examen</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../matieres/neuro/neuro_partie_neuro.html">EC07 Neurologie de l’adulte</a></li><li class="breadcrumb-item"><a href="../../matieres/neuro/neuro_partie_psycho.html">Partie II - Neuropsychologie</a></li></ol></nav></header>
+
+
+
+
+
+<p>faire hypothese diagnostiques en terme neuropsycho defeinir les troubles, mais si qui est attendu c’es la demarche neuropsycho : observaoitn,s hyhpothess, analyses, mettre en pesresptcives. Ne pas que se focaliser sur ce qu’il ne veut pas. C’est pas tant la réponse que la démarche. pas du tout sur rééucation</p>
+<section id="partie-ii---neuropsychologie" class="level1">
+<h1>Partie II - Neuropsychologie</h1>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Estimation de l’intégrité de la prise de note : <code>8/10</code>. Les bases de neurophysiologies qui ont déjà été vues en licence à Grenoble ne sont pas dans ce cours. La prise de note est aussi condensée sur ce qui passe à l’examen, et se passe du reste.</p>
+</div>
+</div>
+<!-- source: 5_neuro_dulte.md -->
+<p>But des cours : présenter les syndromes neurologiques, on ne va pas beaucoup voir les modèles et on ne sera pas interrogés dessus. Examen en situations cliniques. On attend une maîtrise des termes de neuorpsycho et notre capacité à pousser et réfléchir. Peu d’attentes sur les tests.</p>
+<section id="généralités" class="level2">
+<h2 class="anchored" data-anchor-id="généralités">1. Généralités</h2>
+<!-- srs: stage=4 ease=2.80 interval=87 lapses=0 created=2026-10-08 last=2026-12-01 next=2027-02-26 history=2026-10-20:g, 2026-10-26:e, 2026-10-28:e, 2026-12-01:g -->
+<p>La neuropsychologie s’inspire beaucoup de psychologie cognitive et la neurologie. On ne va pas étudier le fonctionnement normal ou la pathologie, mais particulièrement les dysfonctionnements des fonctions cognitives. Ingérence aussi de psychologie clinique, par le biais de l’importance des émotions qui peuvent perturber le fonctionnement cognitif.</p>
+<p>On va étudier troubles cognitifs conséquents à un dysfonctionnement cérébral chez l’adulte. Toutes celles-là donnent des dysfonctions cérébrales :</p>
+<ul>
+<li>Maladies dégénératives et démences</li>
+<li>AVC (par ischémie, hémorragie), transitoire ou constitué</li>
+<li>Traumatismes crâniens</li>
+<li>Tumeurs cérébrales</li>
+<li>Maladies infectieuses</li>
+<li>Intoxications</li>
+<li>Ablations chirurgicales</li>
+<li>Maladies inflammatoires auto-immunes du SNC</li>
+<li>Anoxie cérébrale</li>
+<li>Pathologies psychiatriques</li>
+</ul>
+<p>On évalue tout ça avec des tests, l’observation, l’entretien clinique. Le rôle du neuropsychologue est de quantifier les capacités du patient, ce à quoi servent les tests, qui permettent de placer la performance du patient par rapport à une norme. On va aussi faire de la rééducation, ainsi que de la recherche.</p>
+<p>L’approche <strong>anatomo-clinique</strong> est intéressante, mais a pendant longtemps donné une vision grossière, et qu’il n’y a jamais deux lésions identiques. Surtout, tendance très localisationniste fonctionne mal, c’est-à-dire qu’on pensait que les régions étaient indépendantes et régissaient qu’une fonction. Une approche alternative s’est développée en pensant l’inverse, holistique. Maintenant, on est associationniste, plusieurs réseaux reliés, avec spécialisations hémisphériques et régionales.</p>
+<p>Approche <strong>cognitive</strong> cherche à comprendre le fonctionnement normal par les dysfonctionnements, que les pathologies peuvent dissocier les processus qui se déroulent normalement de manière intégrée. Très basé sur les études de cas. Mais on peut les critiquer, car ils avaient peu d’intérêt pour le cerveau, et que les cas cliniques limitent les méthodes.</p>
+<ul>
+<li>Un <strong>symptôme</strong> est un signe représentant la manifestation par le médecin, il peut être objectif ou subjectif.</li>
+<li><strong>Étiologie</strong> : causes d’une maladie</li>
+<li><strong>Physiopathologie</strong> : mécanismes perturbant les fonctions organiques</li>
+<li><strong>Maladie</strong> : altération par l’état de santé manifesté par ensemble de signe et symptômes observables par nous correspondant à des troubles généraux ou localisés, fonctionnels ou lésionnels, causes internes ou externe, avec évolution</li>
+<li><strong>Nosographie</strong> : classification et description des maladies</li>
+</ul>
+<p>Un trouble cognitif peut avoir plein de causes, et il faut le distinguer de la plainte qui elle est rapportée. On distingue aussi le trouble de la fonction : on parle de syndrome dysexécutif qui est différent des fonctions exécutives.</p>
+<p>Distinguer troubles :</p>
+<ul>
+<li>Développemental : lié à la maturation cérébrale atypique</li>
+<li>Acquis : détérioration du fonctionnement cérébral malgré un développement et une maturation cérébrale normaux. Ils induisent une réduction ou perte d’une compétence ou capacité antérieurement acquise et développée</li>
+</ul>
+<p>Différences entre trouble acquis évolutif ou non évolutifs.</p>
+<hr>
+</section>
+<section id="déficits-consécutifs-aux-lésions-des-aires-primaires" class="level2">
+<h2 class="anchored" data-anchor-id="déficits-consécutifs-aux-lésions-des-aires-primaires">2. Déficits consécutifs aux lésions des aires primaires</h2>
+<p>En cas de lésion des aires motrices ou sensorielles, les déficits sont toujours contralatéraux, on dit que les voies sont croisées. Petit tour des lésions :</p>
+<ul>
+<li>Motricité : lésions frontales résultent en des hémiplégies, totale ou partielle selon la localisation</li>
+<li>Perception tactile : lésions pariétales résultent en des hémianesthésies, totale ou partielle selon la localisation</li>
+<li>Audition : lésion unilatérale cause des déficits d’écoute dichotique d’une oreille (pas trop grave)</li>
+<li>Vision : chaque œil a des fibres ipsilatérales et contralatérales. Lésion d’aire visuelle primaire cause la perte d’un hémichamp visuel (hémianopsie)</li>
+</ul>
+<p>La <strong>cécité corticale</strong> est un trouble neurovisuel d’origine central, décrivant la perte de sensation visuelle dans l’ensemble du champ visuel lié à une <strong>lésion bilatérale</strong> atteignant les voies optiques en arrière du LGN et plus particulièrement les aires visuelles primaires dans les lobes occipitaux. Signes :</p>
+<ul>
+<li>Abolition du clignement à la menace et lumière vive</li>
+<li>Perte de sensation visuelle consciente dans l’ensemble du champ visuel</li>
+<li>Patient se comporte comme un aveugle</li>
+<li>Anosognosie (selon le stade)</li>
+<li>Hallucinations visuelles, simples ou complexes</li>
+<li>Trouble massif de la mémoire antérograde</li>
+<li>Autres troubles témoignant de l’atteinte corticale</li>
+<li>Confusion et troubles de la personnalité</li>
+</ul>
+<p>Évaluation par :</p>
+<ul>
+<li>Examen ophtalmologique normal pour vérifier que rien d’oculaire n’explique mieux</li>
+<li>Bilan neuropsychologique et neurovisuel pour confirmer l’atteinte centrale et évaluer les capacités visuelles résiduelles</li>
+<li>Périmétrie pour déterminer l’étendue de l’amputation</li>
+<li>EEG et imagerie pour détecter les foyrs</li>
+</ul>
+<p>Les <strong>capacités visuelles résiduelles et blindsight</strong> sont l’ensemble des capacités visuelles résiduelles inconscientes ou implicites dans des zones du champ visuel s’étant révélées “aveugles” lors de l’examen périmétrique. Différentes hypothèses l’expliquent :</p>
+<ul>
+<li>Ilots fonctionnes de vision au sein du champs aveugle</li>
+<li>Existence d’un réseau visuel qui contourne V1</li>
+</ul>
+<p>Évolution de la cécité corticale :</p>
+<ul>
+<li>Stade 1 : sensation d’obscurité, parfois hallucinations</li>
+<li>Stade 2 :Capacité de distinguer des différences dans lumière, mouvment, jusqu’à vision floue et grise, couleurs vues comme sales et étalées</li>
+<li>Stade 3 : Vision floue comme un myope, fatigabilité, risque de confusion avec agnosie visuelle</li>
+</ul>
+<p>Elle n’est donc pas considérée comme irréversible. La rééducation se base sur l’hypothèse que la vision consciente altérée peut être récupérée par entraînement des capacités visuelles inconscientes résiduelles.</p>
+<hr>
+</section>
+<section id="spécialisations-hémisphériques" class="level2">
+<h2 class="anchored" data-anchor-id="spécialisations-hémisphériques">3. Spécialisations hémisphériques</h2>
+<!-- source: 6_aphasies.md -->
+<!-- TODO: Trouver les tâches qui peuvent aider au diag différentiel -->
+<section id="déficits-consécutifs-à-des-lésions-de-lhg" class="level3">
+<h3 class="anchored" data-anchor-id="déficits-consécutifs-à-des-lésions-de-lhg">3.1. Déficits consécutifs à des lésions de l’HG</h3>
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-10-15 last=2026-12-08 next=2026-12-23 history=2026-10-21:g,2026-12-02:g,2026-12-08:g -->
+<!-- deck: ii_neuro_partie_psycho__3_1_deficits_consecutifs_lesions_hg.md -->
+<section id="les-aphasies" class="level4">
+<h4 class="anchored" data-anchor-id="les-aphasies">3.1.1. Les aphasies</h4>
+<p>Les aphasies sont des troubles du langage oral et écrit résultant d’une lésion cérébrale acquise. Chez les droitiers, elle est consécutive à une lésion de l’HG, et se distingue des :</p>
+<ul>
+<li>Défauts d’acquisition du langage</li>
+<li>Perturbations du discours (psychotiques, frontaux)</li>
+<li>Troubles de la parole (dysarthries)</li>
+</ul>
+<p>L’efficience intellectuelle est préservée. Grosse variabilité. On observeu ne dissociation <strong>automatico-volontaire</strong>..</p>
+<section id="caractéristiques-générales" class="level5">
+<h5 class="anchored" data-anchor-id="caractéristiques-générales">Caractéristiques générales</h5>
+<p>Symptômes :</p>
+<ul>
+<li>Anomalie du débit de l’expression orale (fluence, fluidité) réduction ou accélérations</li>
+<li>Mutisme</li>
+<li>Stéréotypies variables</li>
+<li>Dysprosodie : monotonie, syllabation, parfois pseudo-accents</li>
+<li>Manque du mot</li>
+</ul>
+<p>Transformations du langage oral :</p>
+<ul>
+<li>Transformations phonétiques : émission inadéquate de phonèmes, dans le sens d’une simplification articulatoire</li>
+<li>Paraphasies : mots pour d’autres
+<ul>
+<li>Phonémiques : addition, omission, déplacements de phonèmes</li>
+<li>Sémantiques : un mot par un autre avec un rapport conceptuel</li>
+<li>Verbales formelles : mot par un autre sur la forme</li>
+</ul></li>
+<li>Néologisme</li>
+<li>Jargonaphasie</li>
+<li>Agrammatisme &amp; dyssyntaxie</li>
+</ul>
+<p>Troubles de la répétitions :</p>
+<ul>
+<li>Répétition impossible</li>
+<li>Écholalie ou palialie</li>
+<li>Dysphasie phonologique : peut répéter les mots mais pas les logatomes (non-mots)</li>
+<li>Dysphasies profonde : répétition provoque la production de paraphasies sémantiques</li>
+<li>Dysphasie sémantique : répétition sans comprendre</li>
+</ul>
+<p>En compréhension orale :</p>
+<ul>
+<li>Mauvais traitement phonétique du message</li>
+<li>Trouble de l’extraction de la valeur sémantique de l’information</li>
+</ul>
+<p>Évaluation :</p>
+<ul>
+<li>Discours spontané (dans le contexte conversationnel)</li>
+<li>Discours provoqué ou narratif (récits)</li>
+<li>Langage automatique : énumération des jours, mois, nombres… &amp; complétion de fins de phrases (“<em>je vais chez le boulanger acheter du …</em>”)</li>
+<li>Dénomination d’images (objets, visages, actions…)</li>
+<li>Évocation lexicale : fluence verbale catégorielle (énumération animal fruits) ou alphabétique (en P, V, R)</li>
+<li>Peut également remarquer avec ce test des troubles de la mémoire ou des persévérations (trouble dysexécutif)</li>
+<li>Répétition (simple et complexe) : de mots, de phrases, de logatomes (ful… estrambigue)</li>
+</ul>
+<p>En compréhension orale (je note pas j’ai trop la flemme)</p>
+<p><img src="../../assets/Pasted image 20261021152639.png" class="img-fluid"></p>
+<p>Elles ont des points communs (<a href="#fig-aphasies" class="quarto-xref">Figure&nbsp;2</a>) :</p>
+<ul>
+<li>Présence d’un manque dem ot</li>
+<li>Variabilité forte</li>
+<li>Dissociation automatico-volontaire (langage sur-appris, automatique, est mieux préservé)</li>
+<li>Persévérations</li>
+</ul>
+</section>
+<section id="aphasie-de-broca" class="level5">
+<h5 class="anchored" data-anchor-id="aphasie-de-broca">Aphasie de Broca</h5>
+<p>Trouble de la production orale du langage. C’est une aphasie d’expression : déficit de la programmation des mouvements nécessaires à la production des sons du langage.</p>
+<p>Caractéristiques :</p>
+<ul>
+<li>Production très peu fluente</li>
+<li>Parole lente et syllabée</li>
+<li>Manque de mot très marqué</li>
+<li>Troubles arthritiques : de la réalisation des osns du langage, simplification de sons complexes</li>
+<li>Agrammatisme</li>
+<li>Répétition perturbée</li>
+<li>Compréhension plutôt préservée</li>
+<li>Conscience forte du trouble</li>
+<li>Aprosodie</li>
+</ul>
+<p>Signes associé :</p>
+<ul>
+<li>Hémiplégie droite</li>
+<li>Apraxie bucco-faciale</li>
+<li>Dépression</li>
+</ul>
+</section>
+<section id="aphasie-de-wernicke" class="level5">
+<h5 class="anchored" data-anchor-id="aphasie-de-wernicke">Aphasie de Wernicke</h5>
+<p>C’est un trouble de la compréhension orale et de l’expression du langage. Trouble de compréhension et d’expression : réalisation des mots préservée, mais problème dans le choix des mots</p>
+<p>Caractéristiques :</p>
+<ul>
+<li>Production très fluente, pouvant aller jusqu’à la logorrhée, avec :
+<ul>
+<li>Paraphasies verbales : mot substitut existe mais n’aucun lien</li>
+<li>Paraphasies sémantiques : même catégorie sémantique</li>
+<li>Paraphasies phonémiques : même sonorité</li>
+<li>Néologisme</li>
+<li>Jargon : sémantique (mot pour d’autres), phonémiques (mots existants déformés) ou indifférenciés (stéréotypies)</li>
+</ul></li>
+<li>Articulation normale</li>
+<li>Répétition perturbée par les mêmes troubles</li>
+<li>Trouble fort de la compréhension</li>
+<li>Préservation de la prosodie et intonations</li>
+</ul>
+<p>Signes associés :</p>
+<ul>
+<li>Anosognosie</li>
+<li>Hémianopsie homonyme D (lésion des radiations optiques)</li>
+</ul>
+<p>Madame AM après ischémie sylvien gauche avec transformatoin hémorragique. Symptômes de paraphasie, néologismes, compréhension orale lexical et contextuelle commence à s’améliorer, altération majeure du graphisme. On dirait qu’elle comprend certaines choses</p>
+</section>
+<section id="laphasie-de-conduction" class="level5">
+<h5 class="anchored" data-anchor-id="laphasie-de-conduction">L’aphasie de conduction</h5>
+<p>Conduction : hésitant, mais surtout paraphasies phonémiques avec conduites d’approche</p>
+<p>La récupération se fait souvent sur la même temporalité que les AVC. Conduction , &gt; Broca &gt; Wernicke, et on retrouve les mêmes troubles à l’écrit.</p>
+<p><img src="../../assets/Pasted image 20261021155346.png" class="img-fluid"></p>
+</section>
+</section>
+<section id="les-apraxies" class="level4">
+<h4 class="anchored" data-anchor-id="les-apraxies">3.1.2. Les apraxies</h4>
+<section id="syndrome-de-gerstmann" class="level5">
+<h5 class="anchored" data-anchor-id="syndrome-de-gerstmann">Syndrome de Gerstmann</h5>
+<p>Syndrome de Gerstmann, historiquement, correspond à 4 symptomse :</p>
+<ol type="1">
+<li>Agraphie</li>
+<li>Acalculie</li>
+<li>Confusion droite/gauche</li>
+<li>Anomie digitale</li>
+</ol>
+<p>Il y aurait une anomie du schéma corporel, surtout doigts et main, à cause de leur lien avec l’écriture. Mais les cas purs sont assez rares, et des controverses apparaissent sur la localisation lésionnelle et la pertinence clinique.</p>
+<p>On propose plusieurs hypothèse :</p>
+<ul>
+<li>Déficit de mécanisme commun qui explique les symptômes</li>
+<li>Association des symptômes est un hasard du à la proximité d’aires cérébrales lésées, ce qui remet en question l’existene d’une entité syndromique</li>
+</ul>
+<p>Pour la première, Gerstmann proposer que le syndrome est centré sur l’agnosie digitale, qui explique le retentissement sur écriture, ???, et droite/gauche. Pour Kinsbourne, c’est un déficit de la différentiation et de l’arrangement des parties qui constituent un tout. Ardila, 2014, propose une perturbation des opérations spatiales avec médiation verbale. L’agraphie est souvent le symptôme qui manque, car il manque souvent, et donc voit plus ça comme une aphasie sémantique.</p>
+<p>Pour ceux qui sont en désaccord, on avance que le syndrome est rare est souvent partiellement présente, et associé à d’autres déficits. Pour eux aucun modèle cognitif expliquerai ces signes par sa dysfonction. Les études en stimulation électrique cérébrale n’ont jamais reproduit les symptômes. Enfin, on localise plutôt substance blanche pariétale, ça serait donc plus l’architecture fonctionnelle du cerveau qui serait touchée.</p>
+<p>La tétrade clinique plus en détail :</p>
+<ul>
+<li>L’agraphie peut se présenter de manière aphasie et apraxique
+<ul>
+<li>Substitutions de lettres pour d’autres</li>
+<li>Mauvais arrangements spatial des lettres dans le mot</li>
+<li>Difficulté à former les lettres</li>
+</ul></li>
+<li>Acalculie, mental &amp; posé</li>
+<li>Indistinction droite/gauche</li>
+<li>Agnosie digitale</li>
+</ul>
+<p>Évaluation :</p>
+<ul>
+<li>Agnosie digitale (NE DOIT PAS CONCERNER LES ORTEILS) :
+<ul>
+<li>Dénomination des doigts</li>
+<li>Désignation</li>
+<li>Identification</li>
+</ul></li>
+<li>Indistinction gauche/droite concerne uniquement le coprs (soi/autrui)
+<ul>
+<li>Lever la main droite</li>
+<li>Mettre la main gauche sur l’oreille droite</li>
+<li>test normé : personnage debout, couché, de face, de dos</li>
+</ul></li>
+</ul>
+</section>
+<section id="autres-apraxies" class="level5">
+<h5 class="anchored" data-anchor-id="autres-apraxies">Autres apraxies</h5>
+<p>Trouble d’origine cognitive qui affecte l’exécution des gestes volontaires, appris ou élaborés dans un objectif donné. Plusieurs manifestations avec des mécanismes divers :</p>
+<ul>
+<li>Apraxie bucco-faciale</li>
+<li>Apraxie de la marche</li>
+<li>Apraxie occulomotrice</li>
+<li>Apraxie de l’habillage</li>
+<li>Apraxie visuo-constructive</li>
+</ul>
+<p>Certains la définissent par exclusion d’autres troubles uniquement, donc “on sait pas trop ce que c’est”. On peut quand même donner “<strong>Déficit de la gestualité intentionnelle et/ou du contrôle moteur en l’absence de déficits sensori-moteurs, de troubles de la compréhension et de la détrioration mentale importante</strong>”, parmis d’autres définitions. Très peu étudié.</p>
+<p>Jackson, 1866, observe des difficultés majeures pour mouvoir les lèvres chez des aphasiques alors que ça va parfaitement bien pour manger. Il y a donc une dissociation. Liepmann, 1866, première définition, à partir d’un patient qui pouvait pas faire certaines actions avec sa main droite, qu’il pouvait faire avec la main gauche (important car ça enlève beaucoup de troubles). Première étude de groupe aussi, selon les côté de l’AVC, et aucune apraxie pour AVC droit, mais 20/47 ont apraxie du membre supérieur. En 1920 il propose qu’il y aurait plusieurs étapes pour réaliser un gest : conceptuelle, puis productions, et distingue 3 grandes formes d’apraxie :</p>
+<ul>
+<li>Idéatoire : touche la conception du geste, par lésion postérieure</li>
+<li>Idéomotrice : défaut de production, pas de conception</li>
+<li>Mélokinétique : perte de mémoire gestuelle liée à un membre</li>
+</ul>
+<p>Geschwind rejet d’un centre idéatoire lcoalisé en aires postérieures, mais existence de connexions entre centres sensoriels et moteurs. Apraxie est une interruption dans la traduction des stimulations sensorielles e ninflux oteur.</p>
+<p>Puis aux annés 80, on passe à une époque de modélisation cognitive et on laisse de coté l’anatomie. On va s’intéresser aux étapes nécessaires pour produire un gesste. Notamment, on garde 2 grands types de processus : conceptuels, et de production. La praxie est donc un système complexe qui contient des étapes de traitement, et implique des fonctions cognitives coordonnées.</p>
+<p>Roy &amp; Square modélisent 2 grands systèmes hiéarchisés en 3 inveaux</p>
+<p>Vocabulaire clinique :</p>
+<ul>
+<li>Geste intransitif : sans rapport avec un objet ; et geste transitif : en rapport avec un objet même s’il n’est pas réllement présent</li>
+<li>Parmis les intransitifs : gests sans signification / gestes symboliques</li>
+<li>Gestes réflexifs</li>
+<li>Gestes non réflexifs</li>
+<li>Production de pantomimes (mimes d’utilisation d’objets)</li>
+<li>Utilisation réelle d’outils</li>
+</ul>
+<p>Erreur du corps pris pour objet est un signe du rouble praxique, qu’en cas d’exlpications claires des consignes.</p>
+<p>Plein de méthodes d’évaluations, procédures empiriques, avec peu de bases théoriques très définies, avec grande variabilité inter-individuelle de performances chez les sujest normaux.</p>
+<p><img src="../../assets/Pasted image 20261021162340.png" class="img-fluid"></p>
+<p><em>Je fais le choix pédagogique de pas écrire les détails</em></p>
+<!-- FIX: diapo Plusieurs types d'erreurs  -->
+<!-- FIX: diapo sémiologie -->
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Pour l’examen
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Étiologie, quelles sont les manifestations, localisations neuro-anatomiques, approche basée sur le processus, question du diagnostique différentiel (y’a une diapo)</p>
+<p>Est-ce que le patient a un trouble pour réaliser des gestes volontaires ?</p>
+<ul>
+<li>Non -&gt; pas d’apraxie</li>
+<li>Oui -&gt; possible, mais exclure aphasie et agnosie (comment ?)
+<ul>
+<li>Agnosie visuelle par déficit d’identification d’objets</li>
+<li>Co-occurence fréquente avec aphasie, assurer son indépendance</li>
+</ul></li>
+</ul>
+<p>Quel processus semble perturbé ? (Engrammes gestuels, connaissance sur la manipulation)</p>
+</div>
+</div>
+<!-- source: 07_heminegligence.md -->
+</section>
+</section>
+</section>
+<section id="déficits-consécutifs-à-des-lésions-de-lhd" class="level3">
+<h3 class="anchored" data-anchor-id="déficits-consécutifs-à-des-lésions-de-lhd">3.2. Déficits consécutifs à des lésions de l’HD</h3>
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-12 last=2026-11-27 next=2026-12-12 history=2026-11-13:g, 2026-11-18:g, 2026-11-27:g -->
+<section id="héminégligence" class="level4">
+<h4 class="anchored" data-anchor-id="héminégligence">3.2.1. Héminégligence</h4>
+<p>Pendant longtemps, on considérait l’hémisphère droite comme mineur et émotionnel. En vérité, il est spécialisé dans la cognition spatiale, naviguer un environnement 3D. Perception et action sont indssociables. Ensemble de capacités ayant un rôle essentiel dans le développement/fonctionnement moteur, cognitif,&nbsp;émotionnel et social. L’HD n’est donc pas du tout inutile.</p>
+<p>L’<strong>héminégligence</strong> est la négligence de l’espace gauche après lésion droite. C’est un trouble de l’utilisation et conscience de l’espace du côté opposé à la lésion, mais aussi modification des actions dirigées envers celui-ci. Ensemble de manifestations comportementales résultant de l’altération de la conscience qu’à le patient de ces perturbations. “<em>Difficulté à détecter, répondre, s’orienter vers des stimuli signifiants, du côté opposé à une lésion cérébrale, ne pouvant pas être attribué à un déficit sensoriel ou moteur</em>”</p>
+<p>On décrit différents sous-types selon différents facteurs :</p>
+<ul>
+<li>Modalité sensorielle ou motrice</li>
+<li>Localisation dans l’espace
+<ul>
+<li>Personnel</li>
+<li>Extrapersonnel proche</li>
+<li>Extrapersonnel lointain</li>
+<li>Espace imaginaire</li>
+</ul></li>
+<li>Cadre de référence spatiaux
+<ul>
+<li>Egocentrique</li>
+<li>Allocentrique</li>
+</ul></li>
+<li>La nature des symptômes
+<ul>
+<li>Déficitaire (négative) : omission ou négligence</li>
+<li>Produtive (positive) : dans l’espace ipsi-lésionnel</li>
+</ul></li>
+</ul>
+<p>Donc on parle des négilgenc<strong>es</strong> au pluriel car il y a différentes manifestations.</p>
+<p><img src="../../assets/Pasted image 20261112181601.png" class="img-fluid"></p>
+<p>Dans les manifestations productives :</p>
+<ul>
+<li>Persévérations</li>
+<li><strong>Allochirie</strong> : déplacement du côté de la lésion de la partie de l’objet qui aurait du être dessinée du côté contralésionel</li>
+</ul>
+<p>Types de négligences perceptives et motrices :</p>
+<ul>
+<li><p><strong>Négligence visuelle</strong> : l’absence de prise en compte des stimuli visuels de l’espace gauche</p></li>
+<li><p><strong>Négligence auditive</strong> : patient ne réagit pas à une stimulation sonore ou verbale provenant de l’hémi-espace gauche</p></li>
+<li><p><strong>Négligence motrice</strong> : sous utilisation de l’hémicorps gauche qui peut mimer une hémiparésie ou une hémiplégie</p></li>
+<li><p><strong>Négligence personnelle ou corporelle</strong> : manque d’exploration ou de conscience de la partie contralésionnelle du corps ou de la face</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Header</th>
+<th>Hémianopsie</th>
+<th>Négligence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Déficit</td>
+<td>Sensoriel</td>
+<td>Cognitif</td>
+</tr>
+<tr class="even">
+<td>Atteinte</td>
+<td>Rétinotopique</td>
+<td>Égocentrique</td>
+</tr>
+<tr class="odd">
+<td>Perception</td>
+<td>Atteinte</td>
+<td>Intacte</td>
+</tr>
+<tr class="even">
+<td>Poursuite oculaire</td>
+<td>Possible</td>
+<td>Limitée</td>
+</tr>
+<tr class="odd">
+<td>Représentation</td>
+<td>Préservée</td>
+<td>Atteinte</td>
+</tr>
+<tr class="even">
+<td>Écriture</td>
+<td>Préservéee</td>
+<td>Incomplète</td>
+</tr>
+<tr class="odd">
+<td>Compensation</td>
+<td>Possible</td>
+<td>Impossible</td>
+</tr>
+<tr class="even">
+<td>Bissection de lignes</td>
+<td>biais controlésionnel</td>
+<td>biais ipsilésionnel</td>
+</tr>
+</tbody>
+</table></li>
+</ul>
+<p>70% des cas, il y a une comorbidité hémianopsie + négilgence. <strong>Important d’apprendre comment les séparer.</strong></p>
+<p>Il y a 3 types de théories pour expliquer le mécansime de ce trouble :</p>
+<p><img src="../../assets/theorie_negligence.png" class="img-fluid"></p>
+<p>Mais beaucoup de dissociations, on pense donc qu’il pourrait y avoir différents types de négligences.</p>
+<p>J’ai pas écouté mais c’est pas grave je pense. En tout cas approche combinée de rééducation marche toujours mieux qu’un moyen d’action seul.</p>
+<p>Conclusion :</p>
+<ul>
+<li>Syndrome neuropsychologique fréquent</li>
+<li>Syndrome neuropsychologique polymorphe…qui ne peut être résumé par une seule explication</li>
+<li>Syndrome neuropsychologique associé à une anosognosie: peu de compensation, conduites à risque, frein pour la PEC thérapeutique</li>
+<li>Syndrome neuropsychologique invalidant et ayant un impact fort sur la vie quotidienne et l’autonomie:
+<ul>
+<li>Lecture/écriture (aspect médico-légal) pour documents officiels administratifs et financiers</li>
+<li>Repas, toilette-habillage</li>
+<li>Conduite automobile et déplacements à pied ou transports en commun [</li>
+<li>Loisirs (sport, lecture, jeux,…)</li>
+</ul></li>
+<li>Risque de mise en danger (oubli de fermer les robinets, d’éteindre les lumières, d’éteindre le gaz,…)</li>
+</ul>
+<p>Syndrome neuropsychologique étant un facteur péjoratif pour la récupération fonctionnelle (autonomie motrice, marche, posture). Enjeu principal de la rééducation neurologique du patient AVC.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Pour l’examen
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Pas connaître par cœur les épreuves</li>
+<li>Mais “Comment faire un diag différentiel entre négligence et hémianopsie ?” et on peut répondre par tâche expérimentale ou test clinique, même si on le sort de la tête tant qu’il marche</li>
+<li>Pas connaître localisations lésionnelles</li>
+<li>Manifestaitons</li>
+<li>Différents espaces</li>
+<li>Pas sur les prises en charges</li>
+</ul>
+</div>
+</div>
+<!-- source: 08_deficits_hd.md -->
+</section>
+<section id="les-troubles-visuo-spatiaux" class="level4">
+<h4 class="anchored" data-anchor-id="les-troubles-visuo-spatiaux">3.2.2. Les troubles visuo-spatiaux</h4>
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-20 last=2026-11-27 next=2026-12-12 history=2026-11-21:g, 2026-11-22:g, 2026-11-27:g -->
+<p>FIX: rattraper 15 minutes</p>
+<p>Pariétal postérieur droit très impliqué pour les jugements de blablabla</p>
+<p>Dans les épreuves visuo-spatiales, on s’attend à un déficit d’identification à cause de ??? et on ne s’attend pas à la latéralisation des performances.</p>
+<p>Effets de précédence locale/globale sont les capacités à identifier petites lettres dans grandes lettres et inversement. On va manipuler la congruence. On n’est pas sur du tout ou rien, on est sur de l’épuisement.</p>
+</section>
+<section id="lacalculie-spatiale" class="level4">
+<h4 class="anchored" data-anchor-id="lacalculie-spatiale">3.2.3. L’acalculie spatiale</h4>
+<p>Trouble du calcul consécutif à un défaut de la composante spatiale des calculs. Donc surtout les calculs posés.</p>
+<p><strong>Syndrome de Balindt</strong> vient de l’association de 3 symptômes :</p>
+<ul>
+<li><strong>Simultagnosie</strong> : difficulté à percevoir plusieurs objets en même temps</li>
+<li><strong>Apraxie du regard</strong> : incapacité à orienter volontairement le regard vers un stimulus dans le champ périphérique. Errance et ralentissement du regard assez caractéristique. <strong>Dissociation automatico-volontaire</strong>. Épuisement.</li>
+<li><strong>Ataxie optique</strong> : difficulté ou imprécision de réalisation des gestes perceptuellement guidés</li>
+</ul>
+<p>Lésion pariétale postérieure et jonction pariéto-occipitale. Souvent bilatéral, peut-être conséquence d’AVC, de dégénérescence.</p>
+<p>Évaluation de la simultagnosie : épreuve de la scène là</p>
+</section>
+<section id="les-apraxies-par-lésion-droite" class="level4">
+<h4 class="anchored" data-anchor-id="les-apraxies-par-lésion-droite">3.2.4 Les apraxies par lésion droite</h4>
+<section id="apraxie-constructive" class="level5">
+<h5 class="anchored" data-anchor-id="apraxie-constructive">Apraxie constructive</h5>
+<p><strong>Habilités praxiques constructives</strong> : capacité à construire des structures complexes en positionnant les éléments les constituant dans des rapports spatiaux correctes et réciproques. L’<strong>apraxie constructive</strong> serait une altération de ces capacités en l’absence de déficit perceptif ou moteur primaire. Mais il faut évaluer avant les déficits d’exploration visuelle tels que la <strong>NSU (négligence) ou simultagnosie</strong>, qui n’exclue pas le trouble pour autant, mais pouvant se confondre.</p>
+<p>On évalue par des tâches de dessin copié ou spontané. La manière dont le patient fait la construction de son dessin donne des indications sur certains processus. Je sais pas si j’ai bien pris la note la. Incapacité à construire une forme (dans le plan et dans l’espace).</p>
+<p>Persévération c’est une perturbation exécutive par excellence, même dans les aphasies. La patiente semble pouvoir identifier le visage</p>
+</section>
+<section id="apraxie-dhabillage" class="level5">
+<h5 class="anchored" data-anchor-id="apraxie-dhabillage">Apraxie d’habillage</h5>
+<p>Apraxie d’habillage est une incapacité ou difficulté à s’habiller par perte de la composante spsatiale qui intervient dans l’habillage. Difficulté à <strong>orienter</strong> les vêtements / corps. Concerne que ça.</p>
+</section>
+</section>
+<section id="troubles-des-référentiels-spatiaux" class="level4">
+<h4 class="anchored" data-anchor-id="troubles-des-référentiels-spatiaux">3.2.5. Troubles des référentiels spatiaux</h4>
+<section id="généralités-1" class="level5">
+<h5 class="anchored" data-anchor-id="généralités-1">Généralités</h5>
+<p>Y’a pas de stimulus direct ou récepteur spatial spécifique pour déterminer la position dans l’espace. On utilise donc une intégration multisensorielle.</p>
+<p>On a longtemps considéré à tort de système vestibulaire comme l’organe de l’orientation ce n’est pas du tout le seul :</p>
+<p><img src="../../assets/Pasted image 20261120101819.png" class="img-fluid"></p>
+<p>Toutes les informations sont traitées dans le SNC dans la notion de <strong>cadre de référence spatiale</strong> : e sont des systèmes de coordonnées spatiales pour repérer notre position et situation. Pour simplifier, on a le référentiel <strong>égocentré</strong> et <strong>allocentré</strong>.</p>
+<p><strong>LIEN TRÈS FORT ENTRE PERCEPTION ET ACTION c’est l’intérêt du cours</strong>. Donc, on a de l’intégration sensorielle, le centre d’intégration est dans le cerveau, et permet des réponses posturales et représentations spatiales de l’espace, qui permet la posture, qui permet locomotion, navigation, action motrice, perception.</p>
+<p><img src="../../assets/Pasted image 20261120102755.png" class="img-fluid"></p>
+<p>FIX: sens de verticalité</p>
+<p>On mesure ce sens de verticalité dans l’obscurité absolue pour ne pas avoir d’indices pour ce qu’est la verticale. On peut donc évaluer la représentation. La <strong>verticale posturale</strong> est évaluée par un dispositif qui tourne le corps et le sujet doit évaluer dans quelle position il est mis pour qu’il soit bien vertical. On doit estimer deux indices : un indice d’orientation (est-ce qu’il y a un biais d’inclinaison ?) ou d’incertitude (quelle est la robustesse de la représentation) ?</p>
+<p>Les normes pour la verticale visuelle ou posturale sont entre [-2.5º; 2.5º].</p>
+<p>C’est une tâche dite purement perceptive, car il n’y a aucune dynamique, rien ne bouge., on évalue que le somesthésique. La rotation doit être vraiment passive.</p>
+<p>On fait souvent les 2 évaluations de verticale visuelle et posturale, car elles évaluent différentes composantes de la construction vé verticalité. La première vestibulaire, et l’autre dimension somesthésique. Il y a aussi la dimension visuelle</p>
+<p>//</p>
+<p>On intègre maintenant troubles de verticale spatiale aux troubles de la posture, comme la rétropulsion qu’on observe chez les personnes âgées.</p>
+<p>Dans Parkinson, on peut avoir le syndrome de Pise qui ont une inclinaison.</p>
+<p>Certains patients AVC ont un biais d’écriture où ils écrivent trop vers le haut, qui pourrait s’expliquer par un biais de verticalité.</p>
+<!-- FIX: PUTAIN G OUBLIE LE COURS DE SDC -->
+<hr>
+</section>
+</section>
+</section>
+</section>
+<section id="troubles-mnésiques" class="level2">
+<h2 class="anchored" data-anchor-id="troubles-mnésiques">5. Troubles mnésiques</h2>
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-07 last=2026-12-09 next=2026-12-15 history=2026-12-08:g,2026-12-09:g -->
+<!-- deck: ii_neuro_partie_psycho__4_troubles_mnesiques.md -->
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Très recopié du drive (❤️)</p>
+</div>
+</div>
+<p>HM cas d’épilepsie qui a subi une exérèse. Amnésie antérograde quasi-totale, mais capable de mémoriser les informations de manière imlpicite, notamment des informations matrices.</p>
+<section id="cadre-théorique-détude-en-neuropsychologie-clinique-de-la-mémoire" class="level3">
+<h3 class="anchored" data-anchor-id="cadre-théorique-détude-en-neuropsychologie-clinique-de-la-mémoire">5.1. Cadre théorique d’étude en neuropsychologie clinique de la mémoire</h3>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Je passe toute cette section sur la présentation des modèles de la mémoire pour des <a href="../../matieres/memoire/modele_memoire_cours.html">raisons évidentes</a>.</p>
+</div>
+</div>
+</section>
+<section id="évaluation-neuropsychologique" class="level3">
+<h3 class="anchored" data-anchor-id="évaluation-neuropsychologique">5.2. Évaluation neuropsychologique</h3>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p>Il est important de prendre en compte l’état émotionnel du patient et l’ensemlbe des caractéristiques du fonctionnement cognitif :</p>
+<ul>
+<li>Les capacités de vitesse du traitement de l’information</li>
+<li>Les capacités en MdT</li>
+<li>Les processus d’inhibition (intrusions de pensées)</li>
+<li>Les ressources attentionnelles</li>
+</ul>
+</div><div class="column" style="width:50%;">
+<p><img src="../../assets/carac_fonctionnement_memoire.png" class="img-fluid"></p>
+</div>
+</div>
+<section id="tests-neuropsychologiques-de-la-mémoire-explicite" class="level4">
+<h4 class="anchored" data-anchor-id="tests-neuropsychologiques-de-la-mémoire-explicite">5.2.1. Tests neuropsychologiques de la mémoire explicite</h4>
+<p>1 — <strong>BEM 144</strong> est un rappel immédiat et différé de matériel structuré et visuel. Sans contrôle de l’encodage, donc on ne l’utilise plus trop.</p>
+<p>2 — <strong>Rappel libre / Indicé 16 items</strong> évalue la mémoire explicite verbale.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/rappel_16_items.png" class="img-fluid figure-img" style="width:80.0%"></p>
+<figcaption>Procédure</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/procedure_rappel_16_items.png" class="img-fluid figure-img" style="width:80.0%"></p>
+<figcaption>Processus objectivés</figcaption>
+</figure>
+</div>
+<p>3 — <strong>Test des portes</strong> évalue la mémoire explicite visuelle.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/test_portes.png" class="img-fluid figure-img" style="width:80.0%"></p>
+<figcaption>Procédure</figcaption>
+</figure>
+</div>
+<p>4 — <strong>Amorçages par répétition et sémantique</strong> évaluent la mémoire implicite.</p>
+</section>
+</section>
+<section id="troubles-mnésiques-1" class="level3">
+<h3 class="anchored" data-anchor-id="troubles-mnésiques-1">5.3. Troubles mnésiques</h3>
+<p>2 types de troubles mnésiqes :</p>
+<ol type="1">
+<li>Le <strong>syndrome amnésique</strong> ou “amnésie pure” est un trouble mnésique sévère disproportionné par rapport à tout autre déficit cognitif dans le profil cognitif du patient.</li>
+<li>Les <strong>troubles mnésiques “hors syndrome amnésique”</strong> sont des troubles mnésiques non purs, soit une baisse de l’efficience mnésique associée à un tableau de déficits cognitifs hétérogènes.</li>
+</ol>
+<p><img src="../../assets/syndromes_amnesies.png" class="img-fluid"></p>
+<p><img src="../../assets/syndromes_amnesie_2.png" class="img-fluid" style="width:80.0%"></p>
+<section id="syndrome-amnésique-permanent" class="level4">
+<h4 class="anchored" data-anchor-id="syndrome-amnésique-permanent">5.3.1. Syndrome amnésique permanent</h4>
+<p>Le <strong>syndrome amnésique permanent</strong> : ensemble clinique caractérisé par un déficit mnésique sévère disproportionné par rapport à toute autre déficit cognitif. Perturbation massive de la mémoire épisodique par lésion du circuit hippocampo-mamillo-thalamique. Il peut manifester plusieurs perturbations de la mémoire :</p>
+<ul>
+<li>L’<strong>amnésie standard</strong>, perturbation de la ME.</li>
+<li>Sa principale caractéristique, “<strong>l’oubli à mesure</strong>” : impossibilité de mémoriser les événements, oubli des faits dès qu’ils se sont produits.</li>
+<li><strong>Amnésie antérograde</strong> : incapacité à apprendre de nouvelles informations ou épisodes après l’atteinte cérébrale</li>
+<li><strong>Amnésie rétrograde</strong> : incapacité à se remémorer des informations ou épisodes acquis avant l’atteinte cérébrale. À une portée variable, les souvenirs récents sont moins conservés.</li>
+</ul>
+<p>Conséquences comportementales : désorientation temporo-spatiale, anosognosie, perte d’autonomie. Il y a cependant une <strong>persévération de la mémiore procédurale pouvant être testée avec la tour de Hanoï</strong>. Aussi de la <strong>mémoire implicite</strong>, montré par des amorçages normaux dans des tâches d’identification perceptive.</p>
+<p><img src="../../assets/tour_hanoi.png" class="img-fluid"></p>
+<p>1 — Le premier trouble est le <strong>syndrome amnésique hippocampique</strong> ou amnésie pure:</p>
+<p>Perturbation isolée de la mémoire épisodique avec :</p>
+<div class="columns">
+<div class="column" style="width:67%;">
+<ul>
+<li>Difficultés d’apprentissage</li>
+<li>Désorientation temporo-spatiale</li>
+<li>Anosognosoie modérée ou asente</li>
+<li>Amnésie antérograde</li>
+<li>Amnésie rétrograde absente ou limité dans le temps</li>
+</ul>
+</div><div class="column" style="width:33%;">
+<p><img src="../../assets/deficits_hippocampe.png" class="img-fluid"></p>
+</div>
+</div>
+<p>La MCT (empan et effet de récence normaux), MP et MS (précédemment à l’accident) sont préservés.</p>
+<p>En tests :</p>
+<ul>
+<li>Performances en reconnaissance &gt; rappel libre (Scores faibles / nuls)</li>
+<li>Efficacité des indices phonologiques vs inefficacité des indices sémantiques</li>
+<li>Préservation de la MCT (empan normal, effet de récence normal)</li>
+<li>Préservation des apprentissages procéduraux (piano, conduite, mots en miroir, labyrinthes, tour de Hanoi,…)</li>
+<li>Préservation de la MS pour les acquis sémantiques anciens (antérieurs à l’accident neuro)</li>
+</ul>
+<p>Il peut être causé par une <strong>encéphalite herpétique</strong> : lié à l’herpès, troubles de la mémoire rétrograde affectant épisodique et sémantique.</p>
+<p>2 — Le <strong>syndrome amnésique diencéphalique</strong> ou <strong>syndrome de Korsakoff</strong> est secondaire à une carence en vitamine B1, débutant souvent par un état confusionnel, avec problèmes de mouvements oculaires, confusion, somnolence.</p>
+<ul>
+<li>Amnésie antérograde massive</li>
+<li>Amnésie rétrograde plus étendue avec gradient temporel</li>
+<li>Fabulations</li>
+<li>Fausses reconnaissances</li>
+<li>Anosognosie très forte et euphorie</li>
+</ul>
+</section>
+<section id="syndrome-amnésique-transitoire" class="level4">
+<h4 class="anchored" data-anchor-id="syndrome-amnésique-transitoire">5.3.2. Syndrome amnésique transitoire</h4>
+<p>1 — <strong>L’ictus amnésique</strong> ou <strong>amnésie globale transitoire</strong> surviennent dans l’installation habituellement brutale d’un syndrome amnésique, régressant spontanément après un délai variable et ne laissant habituellement pas de séquelle.</p>
+<ul>
+<li>Oubli à mesure</li>
+<li>Frange d’amnésie rétrograde variable</li>
+</ul>
+<p>L’épisode est marqué d’une perplexité anxieuse, questions itératives, désorientation temporelle. Vigilance, comportement, conduites automatiques, fonctions cognitives et examen neurologiques normaux.</p>
+<p>2 — <strong>Amnésie post-traumatique</strong> : durée de quelques secondes à quelques semaines, survenant à partir traumatisme crânien. Se termine lorsque le patient a à nouveau le sentiment d’une continuité temporelle de son existence. Duré corrélée à la gravité.</p>
+</section>
+<section id="troubles-mnésiques-2" class="level4">
+<h4 class="anchored" data-anchor-id="troubles-mnésiques-2">5.3.3. Troubles mnésiques</h4>
+<p>Les pathologies organiques, affections psychiatriques peuvent affecter la mémoire. Les <strong>troubles mnésiques</strong> sont des altérations cognitives plus diffusve avec une intensité variables. Ils ne sont <strong>ni isolés, ni prédominants</strong>.</p>
+<div class="columns">
+<div class="column" style="width:67%;">
+<p>1 — <strong>Traumatisme crânien</strong>, fréquent après un TC léger (coma inférieur à 20 minutes). S’inscrit dans le cadre du syndrome subjectif des traumatisés crâniens, accompagné par d’autres symptômes. Rarement corroboré par des tests. C’est donc surtout par la plainte qu’on peut le connaître. <strong>Troubles de mémoire persistants</strong>, affectannt ME et/ou MS, peut être séquelle de TC sévère après que l’amnésie post-traumatique est régressé.</p>
+</div><div class="column" style="width:33%;">
+<p><img src="../../assets/trauma_cranien_deficits.png" class="img-fluid"></p>
+</div>
+</div>
+<p>2 — <strong>Pathologies sous-corticales</strong>, comme les maladies dégénératives (<strong>Parkinson</strong>, <strong>Huntington</strong>) ou <strong>lésions vasculaires</strong>. MLT, MdT, attention, FE, visuo-spatiaux, humeur peuvent être affectés. Pas de désorientation temporo-spatiale et d’oubli à mesure.</p>
+<p>3 — <strong>Troubles mnésiques dans les pathologies psychiatriques</strong> : anxiété par exemple, où c’est difficilement objectivable mais se traduit en une plainte et un vécu d’amnésie. Dans la dépression, difficultés de se concentrer, et trouble de la mémoire du passé lointain.</p>
+<p>4 — <strong>Amnésie psychogène</strong> ou <strong>amnésie dissociative</strong> est une sidération de la mémoire par manifestations psychiatriques, avec début brutal et en réponse à un évènement stressant impossible à accepter par le sujet. Le sujet est peu angoissé par ses troubles, qui concernent surtout des aspects autobiographiques. Partiels ou total. Préservation de tout le reste, y compris personnalité antérieure, ce qui exclut la simulation. La <strong>fugue dissociative</strong> est un cas particulier.</p>
+<p>5 — <strong>Amnésie rétrograde focale</strong> : déficit isolé de la mémoire rétrograde, surtout épisodique, sans trouble de la mémoire antérograde, de cause organique (et non psychogène comme dans le dernier trouble). Gradient temporel, avec préservation des vieux souvenirs.</p>
+</section>
+<section id="simulation" class="level4">
+<h4 class="anchored" data-anchor-id="simulation">5.3.4. Simulation</h4>
+<p>Les simulateurs sont des sujets qui se plaignent de leur mémorie pour éviter à des activités auxquels ils ne veulent pas faire face. Ils se plaignent généralement de tout oublier, mais est adapté au quotidien, sans désorientation. Se souvient généralement du clinicien. Déficits surtout autobiographiques, et donnent des réponses peu plausibles sur des questions de connaissances générales.</p>
+<p>En tests, bien meilleurs performances en reconnaissances qu’en rappel, sans indiçage. Tendance à échouer aux tests mnésiques très simples habituellement réussis par des amnésiques. Il faut avoir le plus de types d’informations possibles sur le patient. Diagnostic doit être posé avec prudence.</p>
+</section>
+<section id="rééducation-des-troubles-de-la-mémoire" class="level4">
+<h4 class="anchored" data-anchor-id="rééducation-des-troubles-de-la-mémoire">5.3.5. Rééducation des troubles de la mémoire</h4>
+<p>Pour prendre en charge, on va essentiellement :</p>
+<ul>
+<li>Instaurer des aides externes et structuration de l’environnement</li>
+<li>Approches environnementales</li>
+<li>Apprentissage de connaissances spécifiques et stratégies internes en se basant sur les compétences résiduelles</li>
+</ul>
+<p>Les stratégies de réstauration sont rarement efficaces</p>
+<p>Bien comprendre les modes de récupération.</p>
+<!-- cm11 -->
+</section>
+</section>
+</section>
+<section id="identification-dobjets-et-agnosies-visuelles" class="level2">
+<h2 class="anchored" data-anchor-id="identification-dobjets-et-agnosies-visuelles">6. Identification d’objets et agnosies visuelles</h2>
+<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-07 next=2026-12-08 -->
+<p>La logique de la démarche dans l’investigation des troubles de l’identification des objets est parfaitement représentative de la <strong>démarche générale en neuropsychologie</strong>&nbsp;:</p>
+<ul>
+<li>On dispose de modèles suffisamment détaillées pour permettre la formulation d’hypothèses vérifiables quant aux étapes de traitement de l’information susceptibles d’être interrompues après une lésion cérébrale</li>
+<li>On dispose d’épreuves spécifiques pour évaluer l’intégrité de ces étapes hypothétiques.</li>
+</ul>
+<p>Donc il est possible de poser un diagnostic relativement précis, ce qui permet d’orienter la prise en charge, et de contraindre la modélisation en cas d’incompatibilité entre les troubles observés et les troubles prédits par les modèles.</p>
+<section id="modèles-de-lidentification-visuelle-dobjets" class="level3">
+<h3 class="anchored" data-anchor-id="modèles-de-lidentification-visuelle-dobjets">6.1. Modèles de l’identification visuelle d’objets</h3>
+<p>Identification visuelle d’objets est capacité à reconnaître visuellement un stimulus visuel. Ce n’est pas dénommer. On possède des modèles du traitement de l’information visuelle, avec des étapes, et des épreuves pour tester les étapes. 2 grandes classes de modèles :</p>
+<ul>
+<li><strong>Non-abstractifs</strong> : identification des objets comme une réactivation de l’ensemble des épisodes d’apprentissages, où la mémoire est une banque de données d’épisodes. Peu utilisés en neuropsy.</li>
+<li><strong>Abstractifs</strong> : accès à la signification d’un objet se fait par l’activation, par des unités de reconnaissance modalité-spécifiques, d’une représentation abstraite stockée en mémoire sémantique.</li>
+</ul>
+<!-- On va donc utiliser les modèles abstractifs, qui utilisent les **traitements -->
+<!-- perceptifs** pour construire une représentation de la forme du stimulus, avant -->
+<!-- d'accéder à des représentations stockées construites au cours des rencontres -->
+<!-- antérieurs avec cet objet (**traitement associatif**). -->
+<p><img src="../../assets/modele_memoire_iphone.png" class="img-fluid"></p>
+<section id="principes-généraux-des-modèles-non-abstractifs" class="level4">
+<h4 class="anchored" data-anchor-id="principes-généraux-des-modèles-non-abstractifs">6.1.1. Principes généraux des modèles non abstractifs</h4>
+<p>Il existe des conceptions différentes pour le niveau sémantique :</p>
+<ul>
+<li><strong>Conception des systèmes sémantiques multiples</strong> : il exiterai des stocks sémantiques spécifiques à chaque modalité sensorielle</li>
+<li><strong>Conception unitaire de la mémoire</strong> : il y a un seul stock, contenant des traces dans leur intégralité. Pas d’abstrait ou conceptualisation, le sens n’est pas stocké de manière permanente sous forme d’unités de sens. Identifier serait ré-évoquer l’ensemble.</li>
+</ul>
+<p>Dans ce dernier, on a donc une banque de données d’épisodes, qui seraient chacun un pattern multimodal d’activation de propriétés sensorielles primitives. La situation actuelle activerait l’ensemble des traces mnésiques proportionnellement à la similarité avec l’épisode actuel. Elle renvoie un <strong>écho</strong> qui correspond à l’ensemble des activations des propriétés sensorielles activités par l’épisode actuel :</p>
+<p>2 caractéristiques de l’écho :</p>
+<ul>
+<li><strong>Intensité</strong> : fonction de l’activation totale de la mémoire</li>
+<li><strong>Contenu</strong> : partie commune à toutes les traces activées.
+<ul>
+<li>1 seule trace activée : tout le contenu d’un souvenir épisodique</li>
+<li>Si beaucoup de traces : seul ce qui est commun ressort de manière décontextualisée, donne une connaissance sémantique</li>
+</ul></li>
+</ul>
+<p>Cet écho est <strong>réinjecté</strong> : le sens n’est pas figé les souvenirs ont donc des processus dynamiques. Le sens n’est jamais stocké, il se modifie à chaque écho. Il est donc réinterprété par le sujet au moment de sa réinjection.</p>
+<p>Dans ces modèles, on modélise donc l’identification visuelle comme :</p>
+<ol type="1">
+<li>Situation actuelle</li>
+<li>Activation de traces similaires</li>
+<li>Écho : activation de toutes les caractéristiques communes aux traces activées, c’est-à-dire le premier sens évoqué</li>
+<li>Rétroinjection : nouvel écho, plus riche que les précédents</li>
+</ol>
+</section>
+<section id="sec-modeles-abstractifs" class="level4">
+<h4 class="anchored" data-anchor-id="sec-modeles-abstractifs">6.1.2. Principes généraux des modèles abstractifs</h4>
+<p>Ici, reconnaître un objet serait accéder à des unités symboliques, stockées en mémoire sémantiques et abstraites de nos expériences antérieures. C’est le modèle qu’on connait avec traitement perceptif permettant d’activer des unités de sens. Donc 3 grandes étapes (<a href="#fig-modele-abstractif" class="quarto-xref">Figure&nbsp;1</a>), elles-mêmes divisibles en différents processus :</p>
+<ol type="1">
+<li><strong>Perception</strong> : analyse des informations visuelles pour construire une description structurée de la forme de l’objet.</li>
+<li><strong>Reconnaissance de la forme</strong> : le produit de la perception va contacter une représentation stockée de la forme de l’objet.</li>
+<li><strong>Identification</strong> : quand une représentation de la forme structurale est correctement activée, elle active à son tour l’unité de sens qui lui correspond dans le système sémantique.</li>
+</ol>
+<section id="traitement-perceptif" class="level6">
+<h6 class="anchored" data-anchor-id="traitement-perceptif">Traitement perceptif</h6>
+<ol type="1">
+<li><strong>Traitement sensoriel</strong> : le cerveau extrait des caractéristiques de bas niveau aux étapes précoces.</li>
+<li><strong>Processus perceptifs précoces</strong> : traitement des caractéristiques élémentaires de la forme ou primitives visuelles. Peut être fait à différentes échelles spatiales (local et global)</li>
+<li><strong>Processus intermédiaires</strong> permettent de coder les relations entre les traits détectés et permettent de coordonner forme locale et globale en un tout structuré, et souvent dépendant du point de vue (souvent appelé “2.5D”). Ils permettent les mécanismes de discrimination figure/fond</li>
+<li><strong>Processus tardifs</strong> permettent de construire une représentation invariante, en 3D, indépendante du point de vue. Permet la constance de la forme. Traitement des constances perceptives.</li>
+</ol>
+</section>
+<section id="traitements-associatifs" class="level6">
+<h6 class="anchored" data-anchor-id="traitements-associatifs">Traitements associatifs</h6>
+<p>Le produit du traitement perceptif doit <strong>contacter une représentation</strong> qui spécifie les caractéristiques physiques de l’objet appelée “représentation structurale stockées” (<strong>RSS</strong>) ou “<strong>pictogène</strong>” : représentation prototypique de l’apparence des objets connus. Le contact de ces RSS permet une reconnaissance de la forme, traduit par familiarité ou déjà-vu, sans encore être à la signification.</p>
+<p>Enfin, l’<strong>identification</strong>&nbsp;: l’activation de la RSS permet l’accès à la <strong>représentation sémantique</strong> correspondant à l’objet, stockée en mémoire sémantique.</p>
+<div id="fig-modele-abstractif" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-modele-abstractif-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../../assets/2026-12-08-20-23-46.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-modele-abstractif-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Synthèse
+</figcaption>
+</figure>
+</div>
+<p>Mais on ne sait pas 2 choses :</p>
+<ul>
+<li>Comment sont <strong>organisés</strong> les concepts en mémoire</li>
+<li><strong>Combien</strong> a-t-on de systèmes sémantiques</li>
+</ul>
+<p>Deux conceptions s’opposent : systèmes multiples contre unique.</p>
+<p>Dans la <strong>conception multiple</strong>, il y aurait un système sémantique verbal, et un visuel, qui sont en <strong>relation.</strong> C’est argumenté par déficits sémantiques <strong>modalités-spécifiques</strong> : présenter une image de chien ne provoque pas de reconnaissance, mais mot si. Ça laisse penser que image et mot ne donne pas accès au même stock. D’autre ont répondu que ça pourrait plutôt être un <strong>problème d’accès</strong>.</p>
+<p>Pour ces auteurs, la mémoire sémantique serait multisensorielle et donc un stock unique, ils vont donc interroger son <strong>organisation</strong>, car il est dur d’envisager un stock si gros et non organisé. On observe en pathologie des déficits <strong>catégorie-spécifique</strong>, quelle que soit la modalité d’entrée, certains patients perdent les connaissances de certaines catégories uniquement. Problème : ces déficits ne tiennent pas compte des frontières catégorielles, mais plutôt des <strong>propriétés</strong>.</p>
+<p>On fait donc l’hypothèse d’une <strong>organisation du système sémantique en propriétés</strong>&nbsp;: il y en aurait des plus visuelles, et d’autres fonctionnelles. Les concepts seraient donc représentés par activation d’un sous-ensemble de ces propriétés. Les propriétés n’auraient pas le même poids dans la représentation des concepts des différentes catégories.</p>
+</section>
+</section>
+</section>
+<section id="évaluation" class="level3">
+<h3 class="anchored" data-anchor-id="évaluation">6.2. Évaluation</h3>
+<section id="calssification" class="level4">
+<h4 class="anchored" data-anchor-id="calssification">6.2.1. Calssification</h4>
+<p>L’<strong>agnosie</strong> est un trouble de l’identification visuelle de stimuli connus, en l’absence d’un trouble sensorielle élémentaire, d’un déficit attention ou d’un trouble cognitif généralisé. Ces déficits sont très rares à l’état pur, et sont la conséquence de l’interruption du traitement de chacune des étapes définies par les modèles abstractifs (<a href="#sec-modeles-abstractifs" class="quarto-xref">Section&nbsp;1.5.1.2</a>), ce n’est donc pas un syndrome unitaire.</p>
+<ul>
+<li><strong>Agnosie associative</strong> : déficit de l’identification visuelle dû à une impossibilité d’associer</li>
+<li>L’<strong>agnosie aperceptive</strong> est un déficit de l’identification visuelle dû à un trouble du traitement perceptif. Impossibilité de construire une représentation perceptive correcte</li>
+</ul>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p>Il existe des modèles plus fins proposés sur le modèle H&amp;R qui distnigue :</p>
+<ul>
+<li>Agnosie aperceptive
+<ul>
+<li>Agnosie de la forme</li>
+<li>Agnosie intégrative</li>
+<li>Agnosie de transformation</li>
+</ul></li>
+<li>Agnosie associative
+<ul>
+<li>Perte des RSS</li>
+<li>Agnosie d’accès sémantique</li>
+<li>Agnosie asémantique</li>
+</ul></li>
+</ul>
+</div><div class="column" style="width:50%;">
+<p><img src="../../assets/classification_agnosies.png" class="img-fluid"></p>
+</div>
+</div>
+<p>Avant de parler d’agnosie, il faut variment vérifier qu’il y a échec de l’identification des choses visuelles. On peut avoir un trouble du traitement visuo-spatial sans agnosie. La définition a donc ces 2 critères essentiels :</p>
+<ul>
+<li>Critère d’inclusion : trouble d’identification</li>
+<li>Critère d’exclusion : absence de troubles sensoriels, ou, du moins leur insuffisance à rendre compte à eux seuls du déficit</li>
+</ul>
+<section id="première-étape-mettre-en-valeur-trouble-didentification-visuelle-dobjet" class="level5">
+<h5 class="anchored" data-anchor-id="première-étape-mettre-en-valeur-trouble-didentification-visuelle-dobjet">Première étape : mettre en valeur trouble d’identification visuelle d’objet</h5>
+<p>Le patient échoue dans une tâche de dénomination. Diagnostique différentiel important avec l’<strong>aphasie</strong>, souvent co-occurents. Il faut passer par des <strong>tests non-verbaux</strong>. Donc, ne peut être pris pour dSS l’identification :</p>
+<ul>
+<li>Mimer l’objet</li>
+<li>Dénomination</li>
+<li>Démonstration de l’utilisation d’objets.</li>
+</ul>
+<p>Le test d’appariement est donc une bonne approche pour évaluer la dysfonction de nos étapes d’intérêt, n’ayant pas de composante verbale, et utilisant une consigne simple pouvant être faite non-verbalement. Le patient doit dire lequel des deux objets du bas est le même que celui du haut. Il y a 3 variantes :</p>
+<div class="quarto-layout-panel" data-layout-ncol="3">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/appariement_lion.png" class="img-fluid figure-img"></p>
+<figcaption>QCM à partir d’images</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/appariement_identite.png" class="img-fluid figure-img"></p>
+<figcaption>Par identité</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/appariement_fonctionnel.png" class="img-fluid figure-img"></p>
+<figcaption>Fonctionnel</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<p>Échouer ce test permet de parler d’agnosie visuelle, mais ne <strong>précise pas la nature de déficits</strong> (le type d’agnosie).</p>
+</section>
+<section id="deuxième-étape-écarter-un-trouble-sensoriel-élémentaire" class="level5">
+<h5 class="anchored" data-anchor-id="deuxième-étape-écarter-un-trouble-sensoriel-élémentaire">Deuxième étape : écarter un trouble sensoriel élémentaire</h5>
+<p>On cherche donc à exclure les déficits sensoriels élémentaires comme cause du trouble de l’identification qui a été mis en évidence. On commence déjà évidemment par un examen visuel approfondi en ophtalmologie. Puis en psychologie, on dispose d’outils pour détecter la présence de déficits visuel élémentaires, comme le test de dépistage de détection de forme, où le patient doit détecter la présence ou absence de la lettre X sur un fond visuel bruité. Il faut que ce test soit réussi car ça veut dire que les traitements de bas-niveaux vont bien, il “voit bien”, et que le problème est donc perceptif ou associatif (les traitements de bas niveau sont en dessous).</p>
+<p><img src="../../assets/depistage_detection_fromes.png" class="img-fluid" style="width:20.0%"></p>
+<p>On va maintenant étudier chaque étape du modèle du traitement de l’identification visuelle :</p>
+<!-- FIX: diapo agnosies aperceptives téléphone violet -->
+<p>Associative / aperceptive ?</p>
+<ul>
+<li>Plainte : aperceptives se plaignent de perte d’acuité. Déficit limité à la vision. <!-- FIX: diapo 1ere etape de la caractérisation d'une agnosie... --></li>
+</ul>
+<p>Ne pas connaître par cœur les tests, on peut inventer, mais il faut savoir faire ces évaluations.</p>
+<!-- FIX: diapo de toutes les étapes de l'agnosie -->
+<p>//</p>
+<p>Dissociation catégorielles :</p>
+<p>//</p>
+</section>
+</section>
+</section>
+<section id="prosopagnosie" class="level3">
+<h3 class="anchored" data-anchor-id="prosopagnosie">Prosopagnosie</h3>
+<p>Trouble d’identification d’un visage singulier. On ne sait pas attribuer une identité. Pas de familiaritee des gens qu’il connait. Diagnostique différentiel avec l’anomie des noms propres (ou prosopanomie), où le patient ne peut pas donner le nom d’individus mais fournit des informations biographiques correctes.</p>
+<p>Différent types :</p>
+<ul>
+<li>Congénitale / dévelopementale</li>
+<li>Progressive</li>
+<li>Acquise (par lésion, la plus courante)</li>
+</ul>
+<p>Lésions bilatérales du cortex occipito-temporal.</p>
+<p>//</p>
+<p>Quelles questions posent la prosopagnosie pour la neuropsychologie cognitive ?</p>
+<ul>
+<li>La percpetion et identification des viasges peut-elle être attiente sélectivment</li>
+</ul>
+<p>//</p>
+<p>L’existence de ce troule spécifique suggère que le visage est un stimulus visuel spécifique. //</p>
+<p>Certains disent que c’est pas un trouble de l’identification des visages, mais l’ide;//</p>
+<p>questions type examen prises en photo</p>
+<p>Il faut réussir a bien traduire symptomes en langage neuropsycho. Il faut non seulement faire une liste, mais faut faire lien avec grand syndromes etc</p>
+<!-- end of the lecture for the SRS / flashcard system -->
+<hr>
+</section>
+</section>
+<section id="questions-types-dexamen" class="level2">
+<h2 class="anchored" data-anchor-id="questions-types-dexamen">Questions types d’examen</h2>
+<blockquote class="blockquote">
+<p>A la suite de X maladie, le patient YA présente tels syndrome cognitif. On réallse avec ce patient l’expérience suivante.</p>
+<p><strong>Résultats</strong> : YA ne fait aucune erreur dans la tache de …. Le tableau suivant présente ses temps de réaction pour …. YA est ensuite testé sur l’épreuve X. Sa performance est …..</p>
+<p><strong>Questions</strong> : Quel était le but de cette expérience chez le patient YA ? Comment peut-on interpréter les résultats observés ? En fonction de l’ensemble des données, dans quelle grande catégorie de syndrome peut-on situer le déficit du patient ?</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>Mme SV consulte pour des troubles xxxox. Elle se plaint de difficultés XXXXXX. Voici les premiers résultats de l’évaluation neuropsychologique.</p>
+<ul>
+<li>Epreuve de XXXXX</li>
+<li>En ce qui concerne la fonction XXXXX.</li>
+<li>Les capacités de XXXXX sont parfaitement préservées.</li>
+<li>La performance de Mme SV est estimé à 10 dans le test de XXXXXX.</li>
+</ul>
+<p>À partir de ces premiers éléments :</p>
+<ul>
+<li>Quelle(s) hypothèse(s) faites-vous quant à la pathologie de la patiente ? Précisez vos arguments.</li>
+<li>Quelles sont les épreuves cruciales pour confirmer cette (ces) hypothèse(s) et quels résultats en attendez-vous ? Quels signes associés annexes rechercheriez-vous ?</li>
+</ul>
+</blockquote>
+<blockquote class="blockquote">
+<p>Un patient après un AVC souffrant du syndrome cognitif X présente, par ailleurs, le comportement suivant quand on lui demande de faire XXX.</p>
+<ul>
+<li>Quelles sont les deux hypothèses que l’on peut faire devant ce comportement&nbsp;?</li>
+<li>Quels tests permettraient d’établir un diagnostic différentiel&nbsp;?</li>
+</ul>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Question 3 (10 points)</strong> — Vous trouverez ci-dessous les observations cliniques rédigées dans le compte-rendu du bilan neuropsychologique de monsieur XXX réalisé en Mois Année. Sur la base de ces informations cliniques, rapportez tous les éléments que vous pouvez tirer de ces observations au sujet du fonctionnement cognitif de monsieur X. Pour vous aider à rédiger votre réponse, vous pouvez utiliser les numéros de ligne pour faciliter la référence aux éléments cliniques ciblés. Il est attendu une interprétation (en termes de symptômes ou manifestations cliniques) des éléments observés et non pas une simple description ou listing des observations d’intérêt.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>«&nbsp;Un patient porteur du syndrome A se voit initialement diagnostiquer un syndrome B. Analysez les éléments pouvant conduire à cette confusion clinique et discutez la façon dont une évaluation neuropsychologique rigoureuse permet de différencier les deux syndromes.&nbsp;»</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>«&nbsp;Comparez et opposez le syndrome amnésique d’origine A et le syndrome d’origine B. Discutez les similitudes et différences en termes de&nbsp;:</p>
+<ul>
+<li>profils cognitifs,</li>
+<li>mécanismes neuro-anatomiques,</li>
+<li>retentissement fonctionnel.</li>
+</ul>
+<p>Illustrez par des exemples cliniques.&nbsp;»</p>
+</blockquote>
+<!-- TODO: Mais donc dans ces questions on demande d'interpréter des résultats
+de tests. Est-ce qu'on doit au moins connaître leur noms par cœur ou est-ce que
+leurs tâches seront présentées ? -->
+<hr>
+<div id="fig-aphasies" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-aphasies-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../../assets/points_communs_aphasies.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-aphasies-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Points communs entre les aphasies
+</figcaption>
+</figure>
+</div>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../../matieres/neuro/neuro_partie_neuro.html" class="pagination-link" aria-label="Partie I - Neurologie">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Partie I - Neurologie</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../../matieres/cog_visu/cognition_visuelle_mermillod.html" class="pagination-link" aria-label="Partie I - M. Mermillod">
+        <span class="nav-page-text">Partie I - M. Mermillod</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
