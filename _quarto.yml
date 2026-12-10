@@ -11,8 +11,6 @@ website:
   page-navigation: true
   navbar:
     left:
-      - href: index.qmd
-        text: "Home"
       - href: cours.qmd
         text: "Cours"
       - href: annales.qmd
