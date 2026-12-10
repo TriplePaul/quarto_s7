@@ -238,6 +238,10 @@ cherchait à parler de processus perceptuels et conceptuels :
 :::::
 :::
 
+Ces courbes ne correspondent pas aux courbes ROC faites en TD, où on a tracé les
+courbe pour 1 seul participant. Dans ce cas, la recollection peut avoir une
+pente. Ici, pas de pente car c'est des sommes d'études.
+
 ::: {.callout-tip collapse=true title="Lecture du grahpique"}
 *Tout cette explication est faite par IA car on y comprenait rien désolé :(*
 
@@ -1047,6 +1051,10 @@ caractéristiques partagées.
 Donc l'inhibition peut traverser les catégories, peu importe l'indice. C'est la
 représentation qui est inhibée, et cela se propage selon les caractéristiques
 partagées.
+
+::: {.callout-note}
+Pas de lien à faire au modèle intégratif de la mémoire, il n'explique pas ça.
+:::
 
 #### 5.3.2. Oubli dirigé
 
