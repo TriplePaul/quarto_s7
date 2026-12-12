@@ -967,20 +967,22 @@ c'est le nombre, ici c'est autre hcose pouis le nombre.
 Différences entre difficultés d'apprentissgae tarnsitoires et troubles durables.
 Tedi MATHS.
 
-TEDI-MATH : six facettes des compétences numériques sont examinées PAS A
+TEDI-MATH : **six facettes des compétences numériques** sont examinées PAS A
 APPRENDRE MAIS SAVOIR CE QUE CA MESURE ET DSNS QUOI CA SINSCRIT :
 
-- Comptage : degré de maitrise de la séquence verbale numérique
-- Épreuve de compréhension du système de numération évaluée par quatre groupes
-  d'épreuves qui étudient le système numérique aravbe, le système numérique
-  oral, le système en vase 10 et le transcodage
-- Dénombrment : évaluent les cinq principes decirts par Gelman et Gallistel
-- Opéraations logiques piagétiennes évaluées dans des situatinos psécifiquement
-  numériques
-- Esimtaiton des grandeurs évaluée par une épreuve de coimparaison de aptterns
-  de ponits et une épreuve d'appréciation de l'aacceart relatif de deux nombre
-  pa rappoart à un cible
-- Oérations addition soustraction multiplciations
+- **Comptage** : degré de maitrise de la séquence verbale numérique
+- Épreuve de **compréhension du système de numération** évaluée par quatre
+  groupes d'épreuves qui étudient le système numérique aravbe, le système
+  numérique oral, le système en vase 10 et le transcodage
+- **Dénombrment** : évaluent les cinq principes decirts par Gelman et Gallistel
+- **Opérations logiques piagétiennes** évaluées dans des situatinos
+  psécifiquement numériques
+- **Esimtaiton des grandeurs** évaluée par une épreuve de coimparaison de
+  aptterns de ponits et une épreuve d'appréciation de l'aacceart relatif de deux
+  nombre pa rappoart à un cible
+- **Oérations** addition soustraction multiplciations
+
+![](/assets/tedi_maths.png)
 
 Différences dans le domaine du nombre et du calcul (oe nombre est au milieu)
 
