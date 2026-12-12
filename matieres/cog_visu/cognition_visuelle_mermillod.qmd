@@ -485,4 +485,248 @@ crois.
 
 --------------------------------------------------------------------------------
 
-<!-- source: 5_oeil.md -->
+<!-- source: nouvea_cours omg -->
+
+Attaques adverses sont des manipulations des IA (par blockbox ou whitebox) pour
+fausser la catégorisation.
+
+2 hypothèses pour résister aux attaques adverses :
+
+- Première hypothèse est que BFS est miexu pour re´sists aux attaques adverses.
+- Dans aires visuelles, plus de connexions top-down que bottom-up. On va donc
+  chercher à les reproduire pour essayer de guider la cognition, c'est
+  l'hypothèse du **cerveau prédictif**, fondée sur les basses fréquences
+  spatiales. Et ça permettrai de résister aux attaques adverse.
+
+Donc ça va dans le sens de dialogue de la cognition vers l'IA, mais qu'en est-il
+de l'inverse ?
+
+Nos statistiques sont linéaires, et tente de résoudres des problèmes non
+linéaires. C'est toujours mieux.
+
+<!-- FIX: demander qu'est-ce qui me contre indiquerait de demander de faire ça
+aux patrons ou à muller -->
+
+Fonctionnemnet du CNN : on met un vecteur de données, couches
+convolutions-pulling extraient les feautres, et on demande de catégoriser, il va
+trouver les fonctions comlpexes de relations non linéaires. Ce ne sont pas des
+boîtes noires.
+
+Cartes de sailances utilisées sont les mêmes que celles utilisées par les
+humains.
+
+On prend des IRM au cours du temps (donc 4D, donc des tenseurs). Volume
+cérébraux en entrées, fonctions cognitives en sortie. Le neurone fait du brain
+decoding, donc à partir des données IRM, dit ce à quoi est en train de penser à
+personne.
+
+On va détemirner quelles sont les zones cérébrales qui ont permis à connaître
+les activités cognitives faites par les participants. On peut aussi se servir de
+l'ia pour savoir qu'est-ce qu'il y a dans le signal EEG pour voir la différence
+entre un sujet contrôle et TSA.
+
+**Transformeurs** font des multiplications de matrices. C'est utilisé pour le
+langage : on a des plies de mots formant des matrices, et les transformeurs vont
+plutot qu'avoir des ocuches convlutions-pulling, on a des matrices
+attentionnelles (attentnio multitete) et chaque vecteur va ˆ´tre d´copmse é en
+série query-key-value. C'est toujours des CNN mais l'information est encodée
+d'une autre manière.
+
+C'est hyper efficace pour faire du brain-decoding pour analyse de l'activité
+EEG. On peut faire de l'ECoG pour faire du pilotage d'exosquelettes.
+
+On peut aussi l'utiliser pour mesurer la plasticité cérébrale, ce qui permet
+d'étudier le super-aging, et identifier les facteurs qui permettent d'y
+parvenir. Frugalité on en a besoin, c'est des données personnelles, et pour
+piloter un exosquelette, il faut que les ia soient implantées, donc il faut
+limiter la consommation d'énergie sinon ça prend beaucoup trop.
+
+## Retour sur les voies de traitement visuel chez les humains
+
+### Vision des couleurs (V4)
+
+3 types de cônes, répartir dans des endroits différents dans la rétine. On a
+tous des matrices différentes de ceux-ci. Pourtant on voit tous la même chose.
+C'est grâce au démosaïçage, que font notamment les appareils photos (qui sont
+aussi des échantillonneurs discrets). Beaucoup de travaux montrent qu'avoir des
+localisations aléatoires des cônes limite la création d'artefacts dus à la
+répartition systématique qu'on a sur les appareils photos. En s'inspirant des
+CNN, on arrive à reproduire un système de démosaïçage universal qui marche sur
+n'importe quelle rétine.
+
+Dans V5, ou MT, il y a des neurones qui sont sensibles à des "flux visuels" donc
+des éléments qui se dirigent dans le même sens. La destruction de MT chez les
+singe fait énormément augmenter le seuil de cohérence nécessaire à détecter du
+mouvement. En remontant encore plus la chaîne de traitement dans le STS, on sait
+détecter des mouvements plus complexes : en partant de la cohérence de MT, des
+neurones sont capables de détecters des mouvements complexes comme la marche.
+
+![](/assets/codage_mouvement.png)
+
+Enfin, on arrive sur des zones pariétales de plus haut niveau où il y a des
+neurones sensibles à des zones différentes, avec des champs récepteurs qui ont
+codé pour des localisations spatiales, qui codent pour des parties du corsp en
+se basant pour la vision. Je crois que c'est les neurones miroir. Ils ont été
+trouvés sur le système moteur et émotionnel.
+
+<!-- FIX: Vérifier quej efais pas uen confusion -->
+
+On aurait 2 types d'empathie : affective, et cognitive (lié au cortex
+préfrontal).
+
+- Enfin, intégration dans la voie ventrale sur le cortex périrhinal.
+- Mias quand on regarde autour de nous on a une percpetion unifiée, cette
+  inclusion se fait dans l'enthorihnal, ça veut dire que les 2 voies sont
+  fusionnées, on intègre les flux perceptifs. C'est le **binding**.
+- Enfin, l'hippocampe stocke ces informations.
+
+Patient implanté à l'hippocampe, stimulé et enregistrement d'un neurone, et un
+neurone répond spécifiquemnet à Jennifer aniston, tour de pise, etc. Ce sont
+donc des neurones catégorie-spécifique, donc il y en a différentes pour
+différentes représentations d'une prsonne. Le plus de représentation de neurones
+est le nom écrit, ce sont donc des neurones très abstraits reliés au concept.
+
+Mais donc ça pose le problème du neurone grand-mère : les représentations
+sont-elles distribuées en réseaux ou localisés dans les neurones ? Y'a eu des
+très gros débats entre les communautés. Ces neurones sont très reliés à la
+conscience (exogène). Ils observent une activité beaucoup plus fréquente lors de
+la reconnaissance des stimuli particuliers.
+
+### Chapitre 3a
+
+Modèle coarse-to-fine : on perçoit en premier la forme global, traitement plus
+rapide des basses fréquences (en lien aux voies de traitement). Images avec
+information différente en BFS et HFS nosu permettent de faire un amorçage. On
+fait varier le temps de présentation, et les participants devaient reconnaître
+les images en HF ou BF.
+
+![](/assets/oliva_exp.png)
+
+Effet d'interaction croisée. On se baserait sur un "primal sketch" sur lequel on
+intègre petit à petit les hautes fréquences. L'avantage pour les BFS semble
+dépendre de l'entraîenment et de la tâche (expérience sur les visages). La
+modélisation peut aider ici à comprendre ces résultats de psychologie.
+
+Donc on a utilisé des perceptrons multicouche et filtres de Gabor, mis sur le
+spectre d'amplitude, donc indépendance de la tâche ce qui simule les cellules
+complexes de V1.
+
+On fait une tâche et montre que c'est les basses fréquences qui permettent les
+meileures classifications de choses visuelles, selon les catégories. En
+utilisant IA, on pourrait savoir quels types de stimuli utilisent plutôt hautes
+fréquences ou basse fréquences. C'est un modèle de la cognition humaine pour la
+perception visuelle.
+
+### chapitre 3b
+
+MOdèle du cerveau prédictif et de Bar. On a vu qu'on avait plus de connexions
+top-down. On induit des champs magnétiques qui va générer des champs électriques
+qui peut inhiber ou activer le cortex. Quand on laisse passer l'information
+ascendantes, mais qu'on empêche le retour par la TMS à un timing tardif, pas de
+perception consciente.
+
+Partie pariétal du cortex sont dédiées aux voix magnocellulaires, donc le
+contexte.
+
+Le modèle de Bar : on génère des guesses basées sur les BFS.
+
+![Modèle de Bar](/assets/modele_bar.png)
+
+Stimulus reconnu consciemment ou pas, donnés de MEG :
+
+![](/assets/meg_bar.png)
+
+- 130ms : activité normale, dont activité orbitofrontale
+- 180ms : Syncrhonisation de phase entre cortex OF et IF
+- 215ms : Reconnaissance consciente du stimulus
+
+Kauffmann et al. ont testé en IRMf et retrouvent activité orbitofrontale activé
+à peu près en même temps. Par DCM, qui décide ce qui est le plus probable
+(Grandchamps est le boss de ça au LPNC). C'est étonnant car OF est plutôt lié à
+l'identification des émotions. Donc pourquoi l'oribofrontal ? Ça serait car les
+ciruicts de prédictions seraient mis en œuvre pour des stmiuli émotionnels.
+Ceux-ci seraient beaucoup mis en œuvre pour les stimuli émotionnels.
+
+Mais à quoi ça sert ? Les CNN fonctionnent très bien sur la base de processus
+uniquement bottom-up ? Et qu'ils peuvent même être plus performants en étant
+beacoup plus simples ? Car le but d'un organisme c'est de survivre, on est donc
+une machine à générer des prédictions. Est-ce que ces circuits de prédictions
+sont pas utiles pour désambiguiser les stimuli ? On utilisé des vidéos
+d'émotions, donc stimuli subtils, pour prédire les émotions ? On a utilisé les
+visages d'Ekman qui vont du neutre à plusieurs émotions.
+
+On utilise des neurones de prédictinos et 6 de classifications qui doivent
+prédire l'émotion qui va arriver. Le modèle de Bar simule top-down et séries
+temporelles qui réinjecte couche d'entré sur jsp quoi effet boule de neige. Sur
+la ouche cachée ocpie de ce qu'il y avait a t-1 sur t.
+
+![](/assets/test_modeles_merm.png)
+
+On cherche à comparer les performances modèles, qui sont modulées par plusieurs
+choses.
+
+![](/assets/comparaison_modeles_merm_suite.png)
+
+Mais le SRN a plus de neurones, et c'est peu écologique. On a donc refait avec
+un perceptron multitcouche avec 2x lpus de neurones, ce qui le différencie est
+donc cette absence de rétroinjections. C'est le graphique de droite.
+
+Donc 3 modèles :
+
+1. CtF
+2. Bar
+3. Ledoux
+
+Une primauté de l'émotion sur la cognition ? Est-ce que l'émotion peut être lpus
+rapide de la reconnaissance visuelle consciente ?
+
+![Modèle classique vs. Ledoux](/assets/ldeoux_vs_classique.png)
+
+Connexions directes entre LGN ou rétine sur l'amygdale. Chez les humains on
+utilise des patients lesés à V1, on a pris des visages HFS/BFS, et testé si les
+émotions de peur activaient plus l'amygdale dans une tâche irrelevant. Pas
+oublier que BFS ont plus d'énergie !!! Il prend les images, et retourne la
+partie qui l'intéresse pas donc ça rend son traitement sémantique impossible. Il
+y a donc un boost sur P100 qui est lié à V1 (ERP). On peut donc avoir une
+activité très rapide de l'amygdale, qui active tout le système cognitif par
+arousal et produit un niveua de V1. Ce n'est pas provoqué en HFS car ça ne peut
+pas passer par amygdale.
+
+Mais comme on sait pas trop si c'est V1, on fait une tˆåche de conditionnement à
+la peur : on associe un stimulus à un danger, il prédit donc le danger (c'est
+que sa couleur qui varie). Puis stimulus dagereux ou non. Et quand c'est BFS ça
+marche bien, HFS non.
+
+Enfin neuropsychologie. Patients anopsiques (blindsights) qui n'ont pas de
+percpetion consciente, saventi dentifier au-delà du hasard les émotions.
+
+Autre étude qui montre que chez blindsights c'est BFS qui activent amygdale. On
+a donc une conjonction de preuves qui incitent à dire que Ledoux a raison. Sauf
+qu'un autre chercheur, Pessoa, fait son super modèle.
+
+![Haut Ledoux, bas Pessoa. Pointillés sont connexions probables](/assets/ledoux_pessoa.png)
+
+Étude en sEEG amygdale on trouve résultats contradictoires. Je sais pas ce que
+c'est. jsp.
+
+MEG DCM où on teste trentaine de modèles probabilistes. jsp. Mais peut-être que
+depuis le début c'est pas les BFS mais le contraste qui.
+
+Résumé : tout ça c'est des bonnes preuves mais on sait pas par ou ça passe sEEG
+on a des preuves pour BFS mais quand contraste pas normalisé, et quand on le
+fait on ne réplique pas les résultats, on
+
+Mais donc que peut apporter l'IA ? On va utiliser des Gabor, avec comme dans le
+TD, on a 2 clusters très clairs en BFS, alors que beaucoup d'enchevètrement pour
+les BFS. Mais notre système cognitif utilise beaucoup plus de dimensions que nos
+systèmes linéaires. Donc peut-être qu'on mesure pas des dimensions qui sont
+pertinentes. Donc on fait CNN et on continue nos bons vieux résultats, donc les
+BFS sont plus utiles pour reconnaître les émotions.
+
+Conclusion : notre système cognitif, en fournissant accès direct au BFS, serait
+plus efficace pour détecter danger dans l'environnemnet. bravo paul.
+
+<!-- FIX: graphique de fourier -->
+
+Il pause des questions de cours : cours est complexes, maiss questions sons
+simples. Ressortir juste le cours.
