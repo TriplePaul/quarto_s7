@@ -373,7 +373,11 @@ expressions théâtrales par exemple. À **18 mois**, une action intentionnelle,
 mais échouée, peut être imitée dans l'intention originelle et donc réussie. À
 trois ans, ils savent compléter nos phrases.
 
+::: {layout-ncol=2}
 ![](/assets/Pasted image 20261001092046.png)
+
+![](/assets/comparaison_mimicking.png){width=20%}
+:::
 
 Donc, on peut utiliser l'imitation pour comprendre les bases de la compréhension
 d'autrui. Ça nous renseigne aussi sur la structure des relations entre action et
