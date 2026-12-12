@@ -461,7 +461,7 @@ Integrated model :
 :::::
 
 ::::: {.column width="50%"}
-![](../../assets/modele_bullier.png)
+![](/assets/modele_bullier.png)
 :::::
 :::
 
@@ -515,7 +515,7 @@ les études précédentes.
 :::::
 
 ::::: {.column width="33%"}
-![](../../assets/resultats_macaques.png)
+![](/assets/resultats_macaques.png)
 :::::
 :::
 

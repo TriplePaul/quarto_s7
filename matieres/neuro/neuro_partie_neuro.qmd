@@ -871,7 +871,7 @@ informativité, participation) :
 
 ![BREF](/assets/bref.png)
 
-![5 mots Dubois](../../assets/dubois.png)
+![5 mots Dubois](/assets/dubois.png)
 
 ![Horloge](/assets/horloge.png)
 

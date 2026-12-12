@@ -473,7 +473,7 @@ Résultats par région d'intérêt :
 
 ![](/assets/hippocampe_bic.png)
 
-![](../../assets/parahippocampe_bic.png)
+![](/assets/parahippocampe_bic.png)
 
 On voit que chaque objet avait sa propre scène. Mais ça ne ressemble pas à la
 vraie vie : on se retrouve souvent dans les mêmes contextes et on doit retrouver
@@ -1247,7 +1247,7 @@ les visages distinctifs.
 
 ::: {.columns}
 ::::: {.column width="50%"}
-![Étude dans le sens 1](../../assets/etude_sens_2.png){width=70%}
+![Étude dans le sens 1](/assets/etude_sens_2.png){width=70%}
 :::::
 
 ::::: {.column width="50%"}
