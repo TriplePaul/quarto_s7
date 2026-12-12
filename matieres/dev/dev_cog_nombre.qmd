@@ -424,7 +424,7 @@ vont donc être rencontrés par l'enfant dans différents contextes :
 - Niveau 4 : **chaîne terminale** (7 ans), peut compter n à partir de x dans
   n'importe quel sens. Commence à comprendre le rapport entre les nombres
 
-![](../../assets/nombre_langage.png)
+![](/assets/nombre_langage.png)
 
 Il faut garder en tête que les nombres oraux ont des nombres de phonèmes assez
 importants. Deux façons principales d'écrire les nombres : chiffres indo-arabes
@@ -790,7 +790,7 @@ Plusieurs phases :
       successivement
    2. Groupe 2 : les enfants reçoivent dans leur main droite trois objets
       successivement
-2. Test : reçoivent soit successivement deux ou trois objets
+2. Test : voient soit successivement deux ou trois objets
 
 La quantité est basée sur le nombre de fois où on met un objet dans la main de
 l'enfant. On ne peut donc pas faire d'habituation contrôlée par le bébé (où il
@@ -950,6 +950,13 @@ Origines possibles :
 - Syndrome d'alcoolisation foetale
 
 Types de dyscalculies :
+
+<!--
+DONC il y a une hypothèse par dysfonctin du SNA et une de dysfonction du
+transcodage. Ça causerait une dyscalculie primaire, donc un déficit retatif au
+sens ud nombre. Cela se repère sur les épreusves de nuage de opints et ligne
+numérique.
+-->
 
 - Primaire ou pure : relative au sens du nombre, deux hypothèses. Difficultés
   dans apprentissages. 2 types correspondants aux grandes hypotheses :
