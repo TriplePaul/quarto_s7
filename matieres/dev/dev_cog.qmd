@@ -477,12 +477,20 @@ d'expliquer l'effet d'orientation, et effet tatcher (endroit / envers).
 
 #### 3.1.3. Effet Thatcher et effets en faveur d'un système spécifique
 
+::: {.columns}
+::::: {.column width="67%"}
 On a tenté cet effet chez les nouveaux-nés : on les familiarise, moitié avec le
 visage à l'envers, l'autre à l'endroit. En phase de test, on présente des
 visages normaux et altérés. À l'envers, pas de différence de réponse, alors que
 surprise et orientation quand c'est à l'endroit. Traitement serait donc
 **similaire à l'adulte** à quelques jours de vie. On aurait donc bien un système
 spécifique de détection des visages.
+:::::
+
+::::: {.column width="33%"}
+![](/assets/tatcher_specifique.png){width=70%}
+:::::
+:::
 
 On peut cependant noter un certain nombre de subtilités dans ce traitement,
 comme effet Thatcher, où on fait un traitement très **globaliste** des visages
@@ -522,6 +530,8 @@ non-humains. C'est le cas, les enfants perdent la capacité à séparer les imag
 de primates. Mais comment est-ce possible ? Cette discrimination ne sert à rien,
 voilà pourquoi. Ça s'exprime aussi dans "l'*other race effect*".
 
+![](/assets/onkey_baby.png){width=50%}
+
 L'analyse visuelle d'une scène implique des **parcours d'exploration
 spécifique**. Les visages ont souvent la même structure. Dans les situations
 réelles, cette exploration s'adapte aux demandes du contexte (par exemple por
@@ -531,7 +541,8 @@ portent sont dse signaux très important pour le développement de la cognition
 sociale, car on y fait très attnetion. **Si on veut apprendre à fonctionner
 socialement, il faut faire attention aux éléments qui sont socialement
 importants.** Il faut les détecter, les déchiffrer, et y répondre de manière
-appropriée.
+appropriée. Le développement atypique peut causer des déficits en altérant cette
+attention.
 
 #### 3.2.2. L'identification des regards dans le développement atypique
 
@@ -542,20 +553,28 @@ Partie résumée graphiquement dans @fig-dev-atypique.
 Syndrome de Williams est un déficit génétique rare, qui s'associe à une
 attention extrêmement prolongée vers les visages. Déficits de cognition sociale,
 hyper sociables. Dans TSA c'est réduction de l'attention vers les visages qui
-est associé à des déficits sociaux. Modulation du regard est maladroite. On
-prend des enfants du même âge, avec des nouveaux distincts de compétences
+est associé à des déficits sociaux. Modulation du regard est maladroite.
+
+On prend des enfants du même âge, avec des niveaux distincts de compétences
 nonverbales dû au développement typique ou atypique. Effet principal du type de
 développement sur le temps de fixation sur les visages, TSA moins et William's
-plus. On va s'intéresser à la capacité d'infére l'objet fixé à partir de
-l'information extraite à partir des informations du visage. On code 3 types de
-réponse : cible, erreur plausible, erreur implausible. Quand on donne
-instruction qu'il faut regarder, les enfants TSA peuvent le faire. Mais si on
-regarde le pattern, on passe beaucoup de temps sur le visage mais on fait
-beaucoup d'erreurs, ils ne sont pas trop capable d'inférer l'objectif. Si on
-leur donne comme consigne de détecter l'objet regardé, ils passeront plus de
-temps à détecter les visages. Enfants WD font aussi plus d'erreur malgré
-beaucoup de temps passé.
+plus. On va s'intéresser **à la capacité d'inférer l'objet fixé à partir de
+l'information extraite à partir des informations du visage**. On code 3 types de
+réponses :
 
+- Cible
+- Erreur plausible (objet dans la direction du regard)
+- Erreur implausible (objet loin du regard)
+
+Quand on donne instruction qu'il faut regarder, les enfants TSA peuvent le
+faire. Mais si on regarde le pattern, on passe beaucoup de temps sur le visage,
+mais on fait beaucoup d'erreurs, ils ne sont pas trop capables d'inférer
+l'objectif. Si on leur donne comme consigne de détecter l'objet regardé, ils
+passeront plus de temps à détecter les visages. Enfants WD font aussi plus
+d'erreur malgré beaucoup de temps passé.
+
+::: {.columns}
+::::: {.column width="50%"}
 Très vite une hypothèse est venue : le TSA vient d'un déficit du CONSPEC, le
 mécanisme primitif d'orientation des visages. On prend des adultes avec TSA :
 point de fixation, et subliminalement on flashe un proto-visage en périphérie de
@@ -565,6 +584,12 @@ position de la lettre, incongruence. Mesure du temps d'identification
 (droite/gauche). Du côté congruent, on fait baisser vitesse de détection de
 manière significative. Même résultats chez enfants et adultes, donc argument que
 système fonctionne correctement.
+:::::
+
+::::: {.column width="50%"}
+![](/assets/dev_atypique_visages.png){width=90%}
+:::::
+:::
 
 On suit un groupe de familles dont un enfant à du TSA. On attend que la maman
 soit de nouveau enceinte. On a donc un groupe à risque d'autisme, et un autre
@@ -574,6 +599,8 @@ est que ce soit déterminable vers 6 mois. Résultat fondamental est que
 l'attention sur les yeux est présent à la naissance mais décline entre 2 et 6
 mois. Donc pas de déficit néo-natal chez enfants qui vont être diagnostiqués
 TSA. Ça correspond à période du narrowing et mécanisme corticalisé.
+
+![j'ai fait une carrote](/assets/conspec_ok_tsa.png){width=70%}
 
 --------------------------------------------------------------------------------
 
