@@ -71,6 +71,8 @@ négatif, c'est vis-à-vis de l'expérience subjective) du signal. Par exemple, 
 tâche aveugle va créer une perte d'information à un endroit donné. Information
 compensée par reconstruction grâce au signal de l'autre œil.
 
+<!-- TODO: ça serait bien de faire une liste des contraintes puis l'illustrer -->
+
 Caractéristiques de la rétine :
 
 - Distribution particulière des cônes et bâtonnets (on connaît)
@@ -194,7 +196,8 @@ fonction du contraste.
 ![](/assets/2026-11-26-09-40-57.png){width="70%"}
 
 ::: {.callout-warning}
-Mdr bonne chance je conseille vivement de ne meme pas lire cette section
+Mdr bonne chance je conseille vivement de ne meme pas lire cette section, j'ai
+mélangé mes notes à des explications par IA et c'est pas fameux
 :::
 
 Unités liées aux fréquences spatiales (différentes des dernières !) :
@@ -302,8 +305,8 @@ orientation, fréquence spatiale, mouvement, disparités. On a donc un codage
 d'une multitude de cartes rétinotopiques.
 
 #### 4. Atteintes des radiations optiques ou du cortex primaire
-<!-- srs : stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-23 last=2026-12-02 next=2026-12-08 history=2026-11-27:g,2026-12-02:g -->
-<!-- deck : i_cognition_visuelle_dup__4_atteintes_des_radiations_optiques.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-23 last=2026-12-13 next=2026-12-28 history=2026-11-27:g,2026-12-02:g,2026-12-13:g -->
+<!-- deck: i_cognition_visuelle_dup__4_atteintes_des_radiations_optiques.md -->
 
 ##### Hémianopsie & Blindsight
 
@@ -378,6 +381,10 @@ une tâche d'amorçage subliminale où le participant doit dire le plus vite
 possible si le chiffre est plus grand ou plus petit que 5, et être amorcé par
 des chiffres facilite ou inhibe la réponse motrice.
 
+::: {.callout-tip title="Résumé" collapse=true}
+![](/assets/atteintes_cortex_primaire.png){width=70%}
+:::
+
 <!-- source : 7_cog_visuelle.md -->
 
 ##### Modèle pathologique : double rôle de V1 et voies sous-corticales
@@ -395,7 +402,7 @@ deux phénomènes :
 3 hypothèses sur le rôle de V1 dans la **conscience visuelle** :
 
 1. L'activation des aires extrastriées qui dépend des afférences massives de la
-   voie géniculo-striée
+   voie géniculo-striée, et la lésion limite leur quantité
 2. La rétropropagation des signaux issus des aires corticales de niveau
    supérieur. Donc pas de conscience car l'information n'est pas réinjectée et
    traitée par V1. Aller de V1 aux aires supérieures n'est pas nécessaire.
@@ -407,13 +414,13 @@ deux phénomènes :
 Cette dernière **hypothèse de rétroinjection** est défendue par une étude. On
 présente des trigrammes aux sujets au temps 0, puis on perturbe V1 par TMS à un
 intervalle variable au cours de l'étude entre 0 et 200 ms. On va avoir une
-baisse de performance quand la TMS est active entre 800 et 100 ms après le
+baisse de performance quand la TMS est active entre 80 et 100 ms après le
 stimulus. Sachant que V1 actif de 40 à 60 ms. Cortex inféro-temporal actif à
 partir de 100-120 ms. On retrouve donc activité de V1 au même moment qui serait
 crucial pour catégoriser. Mais pour montrer qu'on a une rétro-injection il
 faudrait montrer qu'inhiber les zones supérieures baisse aussi les performances.
 
-![](/assets/resultats_trigrammes_v1.png){width="40%"}
+![La TMS empêche l'identification en inhibant le retour d'activation sur V1](/assets/tms_retour_v1.png){width=70%}
 
 Le blindsight serait donc des traitements résiduels des processus de la
 conscience visuelle, en absence de rétroinjéction.
@@ -484,20 +491,36 @@ rétro-injection elle-même.
 
 #### 2. Les connexions descendantes et boucles de rétro-injections
 
-Bullier se base sur des études qui montrent la latence d'activité de différentes
-aires. On s'attend à un rôle sur la spécialisation fonctionnelle précoce. Étude
-IRM où on mesure activité des aires visuelles. Le pic d'activation n'est pas
-dépendante de la présence ou non du stimulus. Donc ça va à l'encontre de l'idée
-que l'activité de V1 est uniquement causée par le stimulus.
+Bullier se base sur des études qui montrent la latence d'activité des
+différentes aires pour formuler son modèle. Dans un modèle purement ascendant,
+ce sont les aires de bas niveau qui produisent la détection : l'information
+ascendante étant rapide, la détection du stimulus devrait être prédite par
+l'activité précoce de V1, V2 et V3.
 
-Activité BOLD plus forte quand on perçoit la cible. Donc plus liée à la
-**performance qu'à la présence du stimulus**. Les auteurs vont donc défendre
-l'idée que ça renvoie à de l'**attention descendante**.
+C'est ce que montre l'étude en IRM fonctionnelle de Ress, Backus et Heeger
+(2000) : en mesurant l'activité BOLD de V1, V2 et V3 pendant une tâche de
+détection de motif, ils trouvent que l'activité de ces aires **prédit
+quantitativement la performance** --- plus la réponse est forte, plus le sujet
+détecte correctement le motif (r = 0,92). La prédiction du modèle ascendant est
+donc vérifiée, et V1--V3 ne sont pas de simples relais passifs.
 
-Dans une autre tâche, V1, normalement très bas niveau, répond pourtant aux
-contours illusoirs de figures de Kanizsa. Ça suggère donc qu'il y a une
-activation top-down de V1 par des effets interactifs, **qu'il y a donc une
-organisation perceptuelle interactive à des étapes précoces**.
+En revanche, la **réponse évoquée est la même que le motif soit présent ou
+absent** : ce n'est donc pas la réponse au stimulus qui porte la performance,
+mais des fluctuations endogènes de l'activité corticale. L'activité de V1 n'est
+pas uniquement causée par le stimulus. Les auteurs y voient un état interne du
+cortex, éventuellement lié à de l'**attention descendante** --- mais c'est une
+interprétation plausible, non démontrée par cette étude.
+
+*Note : dsl j'ai utilisé de l'ia pour comprendre ça mais au moins j'ai fait un
+joli dessin*
+
+![](/assets/v1_bulier.png)
+
+Pour soutenir que l'activation de V1 dans la détection de stimulus dépend de
+contrôle supérieur, dans une autre tâche, V1, normalement très bas niveau,
+répond pourtant aux contours illusoires de figures de Kanizsa. Ça suggère donc
+qu'il y a une activation top-down de V1 par des effets interactifs, **qu'il y a
+donc une organisation perceptuelle interactive à des étapes précoces**.
 
 ![](/assets/figure_kanizsa.png){width="30%"}
 
@@ -507,11 +530,11 @@ organisation perceptuelle interactive à des étapes précoces**.
 ::: {.columns}
 ::::: {.column width="67%"}
 Quel rôle de V1 pour la perception visuelle ? Tâche de discrimination
-figure/fond avec des macaques. Différenciation du signal à 90 ms. Il y a donc 2
-phases distinctes dans V1 : une réponse précoce liée au traitement ascendant et
-une tardive vers 90 ms qui apparaît que lorsque l'animal détecte la figure.
-Montre en aucun cas que c'est lié aux rétroinjections, même défaut que toutes
-les études précédentes.
+figure/fond avec des macaques. Différenciation du signal à 90 ms. Il y a donc
+**2 phases distinctes** dans V1 : une réponse précoce liée au traitement
+ascendant et une tardive vers 90 ms qui apparaît que lorsque l'animal détecte la
+figure. Montre en aucun cas que c'est lié aux rétroinjections, même défaut que
+toutes les études précédentes.
 :::::
 
 ::::: {.column width="33%"}
@@ -521,11 +544,13 @@ les études précédentes.
 
 ![](/assets/tache_macaque_figure_fond.png){width=70%}
 
-Donc étude qui tente d'y remédier par TMS à la fois sur V5 et V1. Inhiber V5 va
-faire voir une phosphène en mouvement. Ils vont donct inhiber V5 et perturber V1
-avant ou après la perturbation de V5. On remarque donc que V1 a un rôle causal
-sur la vision de phosphènes qu'après l'inhibition de V5, ce qui serait donc au
-moment où les rétroinjections arrivent.
+Donc, pour enfin aovir des preuves causales, on la TMS, qu'on va appliquer à la
+fois sur V5 et V1. Inhiber V5 va faire voir une phosphène en mouvement. Ils vont
+donct inhiber V5 et perturber V1 avant ou après la perturbation de V5. Ils
+observent que l'inhibition de V1 après V5 diminue la percpetion de ces
+phosphènes. V1 a donc un rôle causal sur la vision de phosphènes qu'après
+l'inhibition de V5, ce qui serait donc au moment où les rétroinjections
+arrivent.
 
 ![](/assets/tms_v5.png){.column width="70%"}
 
