@@ -909,184 +909,333 @@ Bien comprendre les modes de récupération.
 
 <!-- cm11 -->
 
-## 5. Identification d'objets et agnosies visuelles
+## 6. Identification d'objets et agnosies visuelles
 <!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-07 next=2026-12-08 -->
 
-### 5.1. Modèles de l'identification visuelle d'objets
+La logique de la démarche dans l'investigation des troubles de l'identification
+des objets est parfaitement représentative de la **démarche générale en
+neuropsychologie** :
+
+- On dispose de modèles suffisamment détaillées pour permettre la formulation
+  d'hypothèses vérifiables quant aux étapes de traitement de l'information
+  susceptibles d'être interrompues après une lésion cérébrale
+- On dispose d'épreuves spécifiques pour évaluer l'intégrité de ces étapes
+  hypothétiques.
+
+Donc il est possible de poser un diagnostic relativement précis, ce qui permet
+d'orienter la prise en charge, et de contraindre la modélisation en cas
+d'incompatibilité entre les troubles observés et les troubles prédits par les
+modèles.
+
+### 6.1. Modèles de l'identification visuelle d'objets
 
 Identification visuelle d'objets est capacité à reconnaître visuellement un
 stimulus visuel. Ce n'est pas dénommer. On possède des modèles du traitement de
 l'information visuelle, avec des étapes, et des épreuves pour tester les étapes.
-2 grandes classes de modèles :
+2 grandes classes de modèles :
 
-- **Non-abstractifs** : identification des objets comme une réactivation de
-  l'ensemble des épisodes d'apprentissages. Peu utilisés en neuropsy
-- **Abstractifs** : accès à la signihfication se fait par activation de ???
+- **Non-abstractifs** : identification des objets comme une réactivation de
+  l'ensemble des épisodes d'apprentissages, où la mémoire est une banque de
+  données d'épisodes. Peu utilisés en neuropsy.
+- **Abstractifs** : accès à la signification d'un objet se fait par
+  l'activation, par des unités de reconnaissance modalité-spécifiques, d'une
+  représentation abstraite stockée en mémoire sémantique.
 
-Ce dernier se base sur une construction unitaire de la mémoire : il y a un seul
-stock, contenant des traces dans leur intégralité. Pas d'abstrait ou
-conceptualisation, le sens n'est pas stockée de manièr permanente sous unite de
-sens. Identifier serait ré-évoquer l'enseble /dfsad;f;kl asd;klf as;dlkkl; ?
+<!-- On va donc utiliser les modèles abstractifs, qui utilisent les **traitements -->
+<!-- perceptifs** pour construire une représentation de la forme du stimulus, avant -->
+<!-- d'accéder à des représentations stockées construites au cours des rencontres -->
+<!-- antérieurs avec cet objet (**traitement associatif**). -->
 
-On a donc une banque de données d'épisodes, qui seraient chacun un pattern
-multimodal d'activation de propriétés sensorielles primitives. La situation
-actuelle activerait l'ensemble des traces mnésiques proportionnellement à la
-similiarité avec l'eépisode actuel. Elle renvoie un écho qui correspond à
-l'ensemble des activation des propriétés sensorilles activités par l'épsiodes
-actuel :
+![](/assets/modele_memoire_iphone.png)
 
-2 caractéristiques del 'écho :
+#### 6.1.1. Principes généraux des modèles non abstractifs
 
-- Intensité : fonction de l'activation totale de la mémoire
-- Contenu : partie commune à toutes les traces activées.
-  - 1 seule trqace activeee ; un souvenir épisodique
-  - Si beaucoup de traces : seul ce qui est commun ressort de manière
-    décontextuallisé, donne une connaissance sémantique
+Il existe des conceptions différentes pour le niveau sémantique :
 
-Cet écho est réinjecté : le sens n'est pas figé les souvenirs ont donc des
+- **Conception des systèmes sémantiques multiples** : il exiterai des stocks
+  sémantiques spécifiques à chaque modalité sensorielle
+- **Conception unitaire de la mémoire** : il y a un seul stock, contenant des
+  traces dans leur intégralité. Pas d'abstrait ou conceptualisation, le sens
+  n'est pas stocké de manière permanente sous forme d'unités de sens. Identifier
+  serait ré-évoquer l'ensemble.
+
+Dans ce dernier, on a donc une banque de données d'épisodes, qui seraient chacun
+un pattern multimodal d'activation de propriétés sensorielles primitives. La
+situation actuelle activerait l'ensemble des traces mnésiques
+proportionnellement à la similarité avec l'épisode actuel. Elle renvoie un
+**écho** qui correspond à l'ensemble des activations des propriétés sensorielles
+activités par l'épisode actuel :
+
+2 caractéristiques de l'écho :
+
+- **Intensité** : fonction de l'activation totale de la mémoire
+- **Contenu** : partie commune à toutes les traces activées.
+  - 1 seule trace activée : tout le contenu d'un souvenir épisodique
+  - Si beaucoup de traces : seul ce qui est commun ressort de manière
+    décontextualisée, donne une connaissance sémantique
+
+Cet écho est **réinjecté** : le sens n'est pas figé les souvenirs ont donc des
 processus dynamiques. Le sens n'est jamais stocké, il se modifie à chaque écho.
+Il est donc réinterprété par le sujet au moment de sa réinjection.
 
-Dans ces modèles, on modélise donc l'identification visuelle par :
+Dans ces modèles, on modélise donc l'identification visuelle comme :
 
-- Situation actuelle
-- Activation de traces similaires
-- Écho : caractéristique commune à toutes les traces activeees //
+1. Situation actuelle
+2. Activation de traces similaires
+3. Écho : activation de toutes les caractéristiques communes aux traces
+   activées, c'est-à-dire le premier sens évoqué
+4. Rétroinjection : nouvel écho, plus riche que les précédents
 
-### Les modèles abstractifs
+#### 6.1.2. Principes généraux des modèles abstractifs {#sec-modeles-abstractifs}
 
-Reconnaître un objet est accéder a des unités symboliques, stockées en mémoire
-sémantiques, et abstraites den os expéreinces antérieures. C'est le modèle qu'on
-connait avec traitement perceptif permettant d'activer des unités de sens. Donc
-3 grandes étapes : perception, reconnaissance de la forme, identification. Ces
-étapes sont divisbles en différents processus.
+Ici, reconnaître un objet serait accéder à des unités symboliques, stockées en
+mémoire sémantiques et abstraites de nos expériences antérieures. C'est le
+modèle qu'on connait avec traitement perceptif permettant d'activer des unités
+de sens. Donc 3 grandes étapes (@fig-modele-abstractif), elles-mêmes divisibles
+en différents processus :
 
-#### Traitement perceptif :
+1. **Perception** : analyse des informations visuelles pour construire une
+   description structurée de la forme de l'objet.
+2. **Reconnaissance de la forme** : le produit de la perception va contacter une
+   représentation stockée de la forme de l'objet.
+3. **Identification** : quand une représentation de la forme structurale est
+   correctement activée, elle active à son tour l'unité de sens qui lui
+   correspond dans le système sémantique.
 
-1. Traitement sensoriel : le cerveau extrait des caractéristqiues de bas niveau
-   aux étapes précoces.
-2. Processus perceptifs précoces : rraitement des cdarctérsitqies élémentaires
-   de la forme, ou primitives visuelle. Peut être fait à différentes échelles
-   spatiales (local et glboal)
+###### Traitement perceptif
 
-Ça donne des représentations indépendantes, constitutées par les primitives
-visuelles
+::: {.columns}
+::::: {.column width="67%"}
+1. **Traitement sensoriel** : le cerveau extrait des caractéristiques de bas
+   niveau aux étapes précoces.
+2. **Processus perceptifs précoces** : traitement des caractéristiques
+   élémentaires de la forme ou primitives visuelles. Peut être fait à
+   différentes échelles spatiales (local et global)
+3. **Processus intermédiaires** permettent de coder les relations entre les
+   traits détectés et permettent de coordonner forme locale et globale en un
+   tout structuré, et souvent dépendant du point de vue (souvent appelé "2.5D").
+   Ils permettent les mécanismes de discrimination figure/fond
+4. **Processus tardifs** permettent de construire une représentation invariante,
+   en 3D, indépendante du point de vue. Permet la constance de la forme.
+   Traitement des constances perceptives.
+:::::
 
-**Processus intermédiaires** permettent de coder les relations entre les traits
-détéctés et permettent de coordoner forme locale et globale en un tout
-structuré, et souvent dépendant du point de vue (souvent appelé "2.5D"). Il
-permet les mécanismes de discrimination figure/fond
+::::: {.column width="33%"}
+![](/assets/traitement_perceptif.png){width=80%}
+:::::
+:::
 
-**Proceessus tardifs** permettent de construire une représentation invariante,
-en 3D, indépendante du point de vue. Permet la constance de la forme. Traitement
-des constances perceptives.
+###### Traitements associatifs
 
-#### Traitements associatifs :
+Le produit du traitement perceptif doit **contacter une représentation** qui
+spécifie les caractéristiques physiques de l'objet appelée "représentation
+structurale stockées" (**RSS**) ou "**pictogène**" : représentation prototypique
+de l'apparence des objets connus. Le contact de ces RSS permet une
+reconnaissance de la forme, traduit par familiarité ou déjà-vu, sans encore être
+à la signification.
 
-Le roduit du traitement percpetif doit contacter une représentation qui spécifi
-les caractéristiques physiques de l'objet apelé "représentation structurale" ou
-"pictogene" : représentation prototypique de l'apparence des objets connus.
+Enfin, l'**identification** : l'activation de la RSS permet l'accès à la
+**représentation sémantique** correspondant à l'objet, stockée en mémoire
+sémantique.
 
-//
+![Synthèse](/assets/2026-12-08-20-23-46.png){#fig-modele-abstractif}
 
-Identification : activation de la répreésentaiotn sßemantique qui permet l'accès
-à la représentation sémantique correposndant à l'objet, stockée en mémoire
-sémantique. Impossible d'écouter y'a des bruits d'enfants désolé les gars.
+Mais on ne sait pas 2 choses :
 
-<!-- FIX: le diapo du modèle du téléphone -->
+- Comment sont **organisés** les concepts en mémoire
+- **Combien** a-t-on de systèmes sémantiques
 
-Mémoire sémantique est un stock d'unités symboliques abstraites. Comment
-sont-elles organisées ? On sait pas trop et y'a une grosse controverse. A-t-on
-un seul gros stock ? Est-ce qu'ils contient plusieurs stocks ?
+Deux conceptions s'opposent : systèmes multiples contre unique.
 
-Il y aurait un système sémantique verbal, et un visuel, qui sont en relation. Ce
-qui argumente ça sont les déficits sémantiques modalités-spécifiques : présenter
-une image de chian ne provoque pas de reconnaissance, mais mot si. Ça laisse
-penser que image et mot ne donne pas accès au même stock. D'autre ont répondu
-que ça pourrait plutôt être un problème d'accès. Pour ces auteurs, la mémoire
-sémantique serait multisensorielle et donc un stock unique,
+Dans la **conception multiple**, il y aurait un système sémantique verbal, et un
+visuel, qui sont en **relation.** C'est argumenté par déficits sémantiques
+**modalités-spécifiques** : présenter une image de chien ne provoque pas de
+reconnaissance, mais mot si. Ça laisse penser que image et mot ne donne pas
+accès au même stock. D'autre ont répondu que ça pourrait plutôt être un
+**problème d'accès**.
 
-Ils vont donc interroger son organisation, car il est dur d'envisager un stock
-si gros et non organisé. On observe en pathologie des déficits
-catégorie-spécifique, quelque soit la modalité d'entrée, certains patients
-perdent les connaissances de certaines catégories uniquement. Problème : ces
-déficits ne tinnent pas compte des frontières catégorielles, mais plutôt des
-propriétés.
+Pour ces auteurs, la mémoire sémantique serait multisensorielle et donc un stock
+unique, ils vont donc interroger son **organisation**, car il est dur
+d'envisager un stock si gros et non organisé. On observe en pathologie des
+déficits **catégorie-spécifique**, quelle que soit la modalité d'entrée,
+certains patients perdent les connaissances de certaines catégories uniquement.
+Problème : ces déficits ne tiennent pas compte des frontières catégorielles,
+mais plutôt des **propriétés**.
 
-Il y aurait donc des propriétés plus visuelles, et d'autres fonctionnelles. Les
-concepts seraient donc représentés par activation d'un sous-ensemble de ces
-propriétés. Lesp ropriétés n'auraien tpas le même poids dans la représentaiton
-des concepts des diffeerents catégories.
+On fait donc l'hypothèse d'une **organisation du système sémantique en
+propriétés** : il y en aurait des plus visuelles, et d'autres fonctionnelles.
+Les concepts seraient donc représentés par activation d'un sous-ensemble de ces
+propriétés. Les propriétés n'auraient pas le même poids dans la représentation
+des concepts des différentes catégories.
 
-### Agnosies visuelles
+### 6.2. Évaluation
 
-C'est un touble de l'identification visuelle de stimuli connus, en l'absence
-d'un trouble sensorielle élémentaire, d'un déficit attention ou d'un trouble
-cognitif généralisé.
+#### 6.2.1. Classification
 
-- L'agnosie aperceptive est un déficit de l'identification visuelle dû à un
+L'**agnosie** est un trouble de l'identification visuelle de stimuli connus, en
+l'absence d'un trouble sensorielle élémentaire, d'un déficit attention ou d'un
+trouble cognitif généralisé. Ces déficits sont très rares à l'état pur, et sont
+la conséquence de l'interruption du traitement de chacune des étapes définies
+par les modèles abstractifs (@sec-modeles-abstractifs), ce n'est donc pas un
+syndrome unitaire.
+
+- **Agnosie associative** : déficit de l'identification visuelle dû à une
+  impossibilité d'associer
+- L'**agnosie aperceptive** est un déficit de l'identification visuelle dû à un
   trouble du traitement perceptif. Impossibilité de construire une
-  représentation pereptive correcte
-- Agnosie associative : déficit de l'identification visuelle dû à une
-  impossibilité d'associer ?? ? ? ? ? ?//
+  représentation perceptive correcte
 
-Il existe des modèles plus fins proposés sur le modèle H&R qui distnigue :
+::: {.columns}
+::::: {.column width="50%"}
+Il existe des modèles plus fins proposés sur le modèle H&R qui distnigue :
 
 - Agnosie aperceptive
-  - Agnosie de lafrome
-  - Agnosie intégartive
+  - Agnosie de la forme
+  - Agnosie intégrative
   - Agnosie de transformation
-- Agnosie assocaitive
+- Agnosie associative
   - Perte des RSS
   - Agnosie d'accès sémantique
   - Agnosie asémantique
+:::::
+
+::::: {.column width="50%"}
+![](/assets/classification_agnosies.png){#fig-classification-agnosies}
+:::::
+:::
+
+#### 6.2.2. Diagnostic
+
+##### Première étape : mettre en valeur trouble d'identification visuelle d'objet
 
 Avant de parler d'agnosie, il faut variment vérifier qu'il y a échec de
-l'identification des choses ivsuelles. On peut avoir trouble du traitment visuo
-spatial sans agnosie.
+l'identification des choses visuelles. On peut avoir un trouble du traitement
+visuo-spatial sans agnosie. La définition a donc ces 2 critères essentiels :
 
-Définition a 2 critères essentiels :
-
-- Critère dinclusion : trouble d'identification
-- Critère d'exclusion : absence de troubles sensoriels ou duomins leur
+- Critère d'inclusion : trouble d'identification
+- Critère d'exclusion : absence de troubles sensoriels, ou, du moins leur
   insuffisance à rendre compte à eux seuls du déficit
 
-Étapes de la démarche :
+Le patient échoue dans une tâche de dénomination. Diagnostique différentiel
+important avec l'**aphasie**, souvent co-occurents. Il faut passer par des
+**tests non-verbaux**. Donc, ne peut être pris pour dSS l'identification :
 
-1. Mettre en valeur trouble d'identification visuelle. Le patient échoue dans
-   une tâche de dénomination. Diagnostique différentiel important avec
-   l'aphasie, souvent co-occurents. Donc mimer l'objet peut pas être pris comme
-   identification. Donc ni dénomination ni déonstration de l'uitlsation d'objets
-   sont suffisant pour permettre ???. on doit passer par des tests non-verbaux
-   comme test d'appriment. Ils peuvent être fonctoinnels, d'identité. Si un des
-   tests est échoué, on peut parler d'agnosie visuelle, mais n'en précise pas le
-   type <!-- FIX: diapo test d'appariement -->
-2. Écarter un trouble sensoriel élémentaire. On utilise test de dépistage de
-   détection de forme : images bruyantes où il faut deetecter une lettre. Pas de
-   base théorique. Il faut que ce test soit réussi car ça veut dire que les
-   traitements de bas-niveaux vont bien, il "voit bien".
+- Mimer l'objet
+- Dénomination
+- Démonstration de l'utilisation d'objets.
 
-On va maintenant étudier chaque étape du modèle du traitement de
-l'identification visuelle :
+Le test d'appariement est donc une bonne approche pour évaluer la dysfonction de
+nos étapes d'intérêt, n'ayant pas de composante verbale, et utilisant une
+consigne simple pouvant être faite non-verbalement. Le patient doit dire lequel
+des deux objets du bas est le même que celui du haut. Il y a 3 variantes :
 
-<!-- FIX: diapo agnosies aperceptives téléphone violet -->
+::: {layout-ncol=3}
+![QCM à partir d'images](/assets/appariement_lion.png)
 
-Associative / aperceptive ?
+![Par identité](/assets/appariement_identite.png)
 
-- Plainte : aperceptives se plaignent de perte d'acuité. Déficit limité à la
-  vision. <!-- FIX: diapo 1ere etape de la caractérisation d'une agnosie... -->
+![Fonctionnel](/assets/appariement_fonctionnel.png)
+:::
+
+Échouer ce test permet de parler d'agnosie visuelle, mais ne **précise pas la
+nature de déficits** (le type d'agnosie).
+
+##### Deuxième étape : écarter un trouble sensoriel élémentaire
+
+On cherche donc à exclure les déficits sensoriels élémentaires comme cause du
+trouble de l'identification qui a été mis en évidence. On commence déjà
+évidemment par un examen visuel approfondi en ophtalmologie. Puis en
+psychologie, on dispose d'outils pour détecter la présence de déficits visuel
+élémentaires, comme le test de dépistage de détection de forme, où le patient
+doit détecter la présence ou absence de la lettre X sur un fond visuel bruité.
+Il faut que ce test soit réussi car ça veut dire que les traitements de
+bas-niveaux vont bien, il "voit bien", et que le problème est donc perceptif ou
+associatif (les traitements de bas niveau sont en dessous).
+
+![](/assets/depistage_detection_fromes.png){width=20%}
+
+La troisème étape est la caractérisation de l'agnosie
+
+#### 6.2.3. Caractériser l'agnosie
+
+##### Les agnosies percpetives
+
+La première étape de cette étape est de situer le déficit dans la dichotomie
+associative/aperceptive. Plusieurs indices peuvent nous renseigner :
+
+Agnosie du traitement sensoriel :
+
+- Plainte : parle clairement de perte d'acuité, déficit limité à la vision
+- Déficit strictement limité à la modalité visuelle, l'exploration tactile
+  permet la reconnaissance
+- Comportements d'exploration visuelles
+- Erreurs surtout visuelles et morphologiques, surtout des confusion entre des
+  stimuli qui se ressemblent
+- Conscience du trouble assez bonne
+- Influence du formation de présentation : plus c'est ressemblant à quelque
+  chose de vrai (photo vs silouhette), plus c'est facile
+
+On peut donc le tester spécifiquement par des comparaison de formes simples, ou
+détections de primitives visuelles parmi des distracteurs (repérer un x parmis
+des o, qui va prendre beaucoupo de temps).
+
+Agnosie **de la forme** atteint les processus précoces, déficit de la détection
+des traits élémentaires, voir @fig-classification-agnosies :
+
+- Acuité visuelle préservée, peut compter des points
+- Identification tactile immédiate
+- Pour tous types de stimuli
+- Comportement en "aveugle"
+- "Anosognosie inverse" : pense aveugle du fait que le monde n'a pas de sens
 
 Ne pas connaître par cœur les tests, on peut inventer, mais il faut savoir faire
 ces évaluations.
 
-<!-- FIX: diapo de toutes les étapes de l'agnosie -->
+Agnosie **intégrative** (processus intermédiaires, déficit de l'intégration des
+éléments globaux et locaux en une configuration structurée). Évalués par :
 
-//
+- Copie de dessin très dure, aucune appréhension du contour global, détail par
+  détail
+- Discrimination figure/fond
+- Comparaison de formes complexes
+- Précédence globale
 
-Dissociation catégorielles :
+::: {.columns}
+::::: {.column width="90%"}
+Alors que les sujets sains sont sensibles à l'effet de précédence globale sur
+les figures de Navon, les sujets agnosiques y ont soit une sensibilité exagérée,
+soit ne traitenet que les éléments locaux (effet inversé).
+:::::
 
-//
+::::: {.column width="10%"}
+![](/assets/figure_navon.png)
+:::::
+:::
+
+Agnosie de **transformation** atteint les processus tardifs (voir
+@fig-classification-agnosies), perturbe la construction de représentation
+indépendante du point de vue. Incapacité à identifier les objets, seulement
+s'ils sont présentés sous des angles non habituels. Aussi appelée
+pseudo-agnosie.
+
+On peut l'évaluer par appariement de différents points de vues d'objets
+complexes ou formes sans signification. Elle remet un peu en question la
+hiéarchie de traitement, car elle implique que la description 3D est une étape
+optionnelle. En effet, le patient est capable d'identifier, seulement avec des
+conditions plus restreintes.
+
+##### Les agnosies associatives
+
+Maintenant, pour les niveaux post-perceptifs, on va faire une démarche double :
+
+1. Évaluer l'intégrité des représentations auxquelles il faut accéder
+   (disponibilité des RSS)
+2. Évaluer s'il est possible de les activer à partir de la modalité visuelle
+   (accessibilité des RSS)
 
 ### Prosopagnosie
+
+<!-- FIX: finir de reprendre la partie prosopagnosie -->
 
 Trouble d'identification d'un visage singulier. On ne sait pas attribuer une
 identité. Pas de familiaritee des gens qu'il connait. Diagnostique différentiel
