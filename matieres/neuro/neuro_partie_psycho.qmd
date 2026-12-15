@@ -729,9 +729,9 @@ visuel. Sans contrôle de l'encodage, donc on ne l'utilise plus trop.
 
 4 --- **Amorçages par répétition et sémantique** évaluent la mémoire implicite.
 
-### 5.3. Troubles mnésiques
+### 5.3. Classification des troubles mnésiques
 
-2 types de troubles mnésiqes :
+2 types de troubles mnésiques :
 
 1. Le **syndrome amnésique** ou "amnésie pure" est un trouble mnésique sévère
    disproportionné par rapport à tout autre déficit cognitif dans le profil
@@ -740,7 +740,7 @@ visuel. Sans contrôle de l'encodage, donc on ne l'utilise plus trop.
    mnésiques non purs, soit une baisse de l'efficience mnésique associée à un
    tableau de déficits cognitifs hétérogènes.
 
-![](/assets/syndromes_amnesies.png)
+![](/assets/syndromes_amnesies.png){width=80%}
 
 ![](/assets/syndromes_amnesie_2.png){width=80%}
 
@@ -877,6 +877,8 @@ particulier.
 surtout épisodique, sans trouble de la mémoire antérograde, de cause organique
 (et non psychogène comme dans le dernier trouble). Gradient temporel, avec
 préservation des vieux souvenirs.
+
+![](/assets/troubles_mnesiques.png){width=40%}
 
 #### 5.3.4. Simulation
 
