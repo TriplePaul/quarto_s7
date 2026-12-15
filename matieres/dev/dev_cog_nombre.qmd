@@ -10,7 +10,7 @@ Estimation de l'intégrité de la prise de note : `8/10`
 :::
 
 ## 1. Histoire du nombre
-<!-- srs: stage=4 ease=2.50 interval=28 lapses=0 created=2026-10-20 last=2026-11-21 next=2026-12-19 history=2026-10-22:g, 2026-10-26:e, 2026-11-10:h, 2026-11-21:g -->
+<!-- srs: stage=4 ease=2.50 interval=28 lapses=0 created=2026-10-20 last=2026-11-21 next=2026-12-19 suspended=1 history=2026-10-22:g, -->
 
 Chiffres : unités qui nous permettent d'écrire les nombres. Ils ont une histoire
 chaotique et mondiale. Les nombres n'ont longtemps pas existé. Les 3 premiers
@@ -170,7 +170,7 @@ nombres est très important pour le calcul, il faut que l'enfant réussisse ces
 --------------------------------------------------------------------------------
 
 ## 3. Approche fonctionnaliste {#approche_fonctionnaliste}
-<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-30 last=2026-12-07 next=2026-12-22 history=2026-11-30:g,2026-12-01:g,2026-12-07:g -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-30 last=2026-12-07 next=2026-12-22 suspended=1 history=2026-11-30:g,2026-12-01:g,2026-12-07:g -->
 <!-- deck: ii_dev_cog_nombre__3_approche_fonctionnaliste.md -->
 
 ### 3.1. Analyse de l'activité de dénombrement
@@ -392,7 +392,7 @@ logique ne sont pas si pertinentes que ça.
 --------------------------------------------------------------------------------
 
 ## 5. Nombres et langage
-<!-- srs: stage=2 ease=2.65 interval=6 lapses=0 created=2026-11-14 last=2026-12-06 next=2026-12-12 history=2026-11-14:e,2026-12-06:g -->
+<!-- srs: stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-14 last=2026-12-12 next=2026-12-28 suspended=1 history=2026-11-14:e,2026-12-06:g,2026-12-12:g -->
 <!-- deck: i_dev_cog_nombre__5_nombres_et_langage.md -->
 
 Le nombre est un apprentissage qui se fait dans une culture donnée. Les nombres
@@ -521,7 +521,7 @@ les premiers, la précision de l'approximate number sense.
 --------------------------------------------------------------------------------
 
 ## 7. Nombre, quantité et espace
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-14 last=2026-12-04 next=2026-12-10 history=2026-11-15:g,2026-12-04:g -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-14 last=2026-12-10 next=2026-12-25 suspended=1 history=2026-11-15:g,2026-12-04:g,2026-12-10:g -->
 <!-- deck: i_dev_cog_nombre__7_nombre_quantite_et_espace.md -->
 
 ### 7.1. Effets Stroop
@@ -640,7 +640,8 @@ Qu'est-ce qui fait qu'un enfant choisit une stratégie plutôt qu'une autre ?
   anxiété
 
 ### 9.2. Compter sur les doigts
-<!-- srs: stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-18 last=2026-11-25 next=2026-12-11 history=2026-11-19:e, 2026-11-22:g, 2026-11-25:g -->
+<!-- srs: stage=2 ease=2.65 interval=6 lapses=0 created=2026-11-18 last=2026-12-11 next=2026-12-17 suspended=1 history=2026-11-19:e,2026-12-11:g -->
+<!-- deck: i_dev_cog_nombre__9_2_compter_sur_les_doigts.md -->
 
 Compter sur les doigts serait très adapté, car ça fait une bonne stratégie qui
 est tout le temps accessible. Il faut tout de même passer d'une stratégie
@@ -720,8 +721,8 @@ la quantité, score neuropsy.
 --------------------------------------------------------------------------------
 
 ## 11. Le nombre chez le bébé
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-01 last=2026-12-03 next=2026-12-09 history=2026-12-02:g,2026-12-03:g -->
-<!-- deck: ii_dev_cog_nombre__11_le_nombre_chez_le_bebe.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-12-01 last=2026-12-09 next=2026-12-24 suspended=1 history=2026-12-02:g,2026-12-03:g,2026-12-09:g -->
+<!-- deck: iii_dev_cog_nombre__11_le_nombre_chez_le_bebe.md -->
 
 ### 11.1. Méthodes d'études comportementales chez l'enfant
 

@@ -21,7 +21,7 @@ l'expérience. Sont exclus les changements temporaires dus à la maladie, les
 lésions, la maturation, les psychotropes.
 
 ## 1. Apprentissage et conditionnement
-<!-- srs: stage=4 ease=2.65 interval=49 lapses=0 created=2026-09-18 last=2026-11-11 next=2026-12-30 history=2026-09-21:g, 2026-09-24:g, 2026-10-08:g, 2026-11-11:e -->
+<!-- srs: stage=4 ease=2.65 interval=49 lapses=0 created=2026-09-18 last=2026-11-11 next=2026-12-30 suspended=1 history=2026-09-21:g, -->
 
 ### 1.1. Le conditionnement classique
 
@@ -185,7 +185,7 @@ présentation du SC doit déclencher une réponse réflèxe après le
 conditionnement.**
 
 ## 2. Imitation et apprentissages
-<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-22 last=2026-11-15 next=2026-12-23 history=2026-09-23:g, 2026-09-28:g, 2026-10-13:g, 2026-11-15:g -->
+<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-22 last=2026-11-15 next=2026-12-23 suspended=1 history=2026-09-23:g, -->
 
 ### 2.1. Imitation Néonatale : Définition
 
@@ -233,7 +233,7 @@ s'appelé ici **provocation.** On considère que l'imitation par l'enfant est un
 acte volontaire.
 
 ### 2.2. Les mécanismes de l'imitation néonatale
-<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-10-01 last=2026-11-24 next=2027-01-01 history=2026-10-02:g, 2026-10-07:g, 2026-10-23:g, 2026-11-24:g -->
+<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-10-01 last=2026-11-24 next=2027-01-01 suspended=1 history=2026-10-02:g, -->
 
 On a fait différente hypothèse pour savoir comment ça marche. On a un signal
 dans nos champs visuel, qui a une structure. À l'issue de cette perception,
@@ -393,7 +393,7 @@ idk
 <!-- source: 5_visages.md -->
 
 ## 3. Reconnaître les visages
-<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-10-20 last=2026-11-27 next=2027-01-04 history=2026-10-25:g, 2026-10-26:g, 2026-11-11:g, 2026-11-27:g -->
+<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-10-20 last=2026-11-27 next=2027-01-04 suspended=1 history=2026-10-25:g, -->
 
 ### 3.1. Le débat sur l'origine de la préférence pour les visages
 
