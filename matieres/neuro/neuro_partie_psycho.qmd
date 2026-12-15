@@ -1121,6 +1121,169 @@ questions type examen prises en photo
 Il faut réussir a bien traduire symptomes en langage neuropsycho. Il faut non
 seulement faire une liste, mais faut faire lien avec grand syndromes etc
 
+## 7. Fonctions exécutives
+<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-10 next=2026-12-11 -->
+
+### 7.1. Principes
+
+Les FE sont les fonctions qui permettent d'exercer un contrôle intentionnel sur
+la pensée et les actions en supervisant la mobilisation de toutes les autres
+fonctions cognitifs engagées dans une action orientée vers un but dans 2
+situations :
+
+- Pas de routine
+- Situation complexes
+
+Un aspect cognitif et un comportemental.
+
+Gage montre l'importance du cortex préfrontal dans la planification de nouveaux
+comportemenx, et montre le paradoxe entre fonctionnemnet normal d'apparence et
+désorganisation de la pensée.
+
+Pas de relation univoque entre fonctions cogntives et frontale, alors qu'avant
+on pensait que cognitif = frontal. On parle maintenant de **syndrome
+dysexecutif** car c'est pas que les lésions frontale.
+
+Maturaiton lente du lobe frontal dans l'enfance.
+
+Modélisations cognitives : on passe de très cliniques basee sur études de cas à
+psychométriques, et quantification.
+
+Approche de luria est 3 sous-régions qui ont chacunes une fonction :
+
+- Prémotrice : organisation
+
+On est passés à des modèles plus cognitifs, dont baddeley de la MDT, où les
+ressources attentionnelles sont importantes.
+
+- Il appèle effet de longueur de mot l'observation que la longueur de mot
+  diminue les rappels. Il postule à partir de là la boucle phonologique.
+- Effet de suppression articulatoire, au sein de la couble phonologique, qui
+  permet le maintien temporaire des infos pour agir dessus.
+
+![](/assets/baddley_model.png){width=50%}
+
+On va s'intéresser aux aspects cliniques. Pour qu'on en fasse l'hypothèse, faut
+qu'il y ait un contraste par rapport au comportement d'avant. Il faut qu'il y
+ait manifestation cognitive ET comprtementale.
+
+### 7.2. Chez l'enfant
+
+<!-- FIX: remplcaer SDE par  -->
+
+Cadre étioloigque développemntal :
+
+- TDA/H
+- TSA
+- Dysleie, dysphasie, dyscalculie
+- Phényl jsp quoi
+
+Manifestation chez l'enfant :
+
+1. N'ecoute pas (inhibition)
+2. Mal à s'adapter, idées fixes (flexibilité)
+3. Garde pas ses affaires en ordre, gere mal son temps (planification)
+4. 
+5. Se laisse distraire (inhibition)
+6. Envies fréquentes, oublis (répercussions sur la mémoire)
+7. Bout-en-train, agaçant
+8. Frustrations
+
+Ça se distingue du comprotement normal par sa **fréquence**,
+**multicontextualité** (école et maison), **attentes par rapport à l'âge**, et
+exclusions des autres causes générant des troubles du comportement.
+
+### 7.3. Chez l'adulte
+
+Chez l'adulte causees étiologiques :
+
+- Cadre étiologique
+  - Pathologie vasculaire cérébrale
+  - Accident vasculaire ischémique ou hémorragique
+  - Anévrisme
+  - Thrombose veineuse
+- Autres pathologies focales
+  - Tumeur cérébrale
+  - Abcès cérébral
+- Pathologies neurodégénératives
+  - Démences sous-cortico-frontale (Maladie de Parkinson, Maladie de Huntington,
+    Maladie de Wilson,...)
+  - Démences vasculaires
+  - Démences fronto-temporales et dégénerescence cortico-basale
+  - Maladie d'Alzheimer (troubles dysexécutifs avec l'évolution)
+  - Traumatismes crâniens sévères
+
+Manifestation :
+
+- Changements émotionnels ou de personnalité
+  - Troubles émotionnels (indifférence affective, amimie, irritabilité,
+    jovialité excessive)
+  - Trouble des conduites sociales
+  - Familiarité, propos ou cpts à connotation sexuelle, jeux de mots niais
+  - Logorrhée vs Pauvreté de l'élaboration verbale
+  - Anosognosie Méconnaissance du trouble par le patient. Trouble de la
+    conscience des déficits et de la maladie
+  - Anosodiaphorie Absence de sentiment par rapport à la maladie. Indifférence
+    affective vis-à-vis d'un état morbide
+  - Manque d'introspection
+  - Difficultés de jugement
+  - Désinhibition vs Inhibition
+- Changements motivationnels
+  - Aboulie trouble de la volonté se traduisant par une réduction de prise de
+    décision et d'action
+  - Apathie perte de motivation et d'intérêt
+  - Manque d'initiative, difficulté à initier
+  - Passivité généralisée Réduction des activités
+  - Difficultés à anticiper, prévoir, organiser, absence de projets à long terme
+  - Indécision excessive
+  - Hyperactivité motrice (il est « monté sur ressorts ») mais aussi idéatoire
+    avec un patient difficile à suivre
+- Changements comportementaux :
+  - Distractibilité patient qui se laisse souvent et facilement distraire par
+    des stimuli externes ou internes (intrusions de pensées)
+  - Impulsivité laisse échapper la réponse à une question qui n'est pas encore
+    entièrement posée , qui termine les phrases des autres, ne peut pas
+  - attendre son tour dans une conversation, qui a du mal à attendre son tour
+    dans une file d'attente ou dans jeux
+  - Persévérations et stéréotypies comportementales: Récurrence inappropriée
+    d'une action, d'un mot ou d'une idée préalablement
+  - effectués, entendus, traités,... Le sujet a des idées « fixes », a du mal à
+    s'adapter aux changements, aux imprévus
+  - Confabulations (parfois plausibles) récit imaginaire auquel un sujet croit
+    plus ou moins totalement
+  - Modification des conduites sexuelles et alimentaires
+  - Syndrome de dépendance à l'environnement
+    - Comportement d'utilisation des objets
+    - Exploration intempestive de l'environnement
+    - Comportement d'imitation
+    - Libération de réflexes archaïques d'agrippement (grasping), de préhension
+    - Comportement de succion
+  - Troubles de l'inhibition patient qui impose sa présence en faisant irruption
+    dans les conversations, les jeux ou les activités, qui peut se mettre
+  - à utiliser les affaires des autres sans le demander ou en recevoir la
+    permission
+  - Trouble de la planitication difficultés à garder ses affaires et ses
+    documents en ordre, travail brouillon ou désordonné, mauvaise gestion du
+  - temps, échoue à respecter les délais, qui ne finit pas ce qu'il commence
+
+Certains changements peuvent être vécus de manière favorable. Il faut donc
+vraiment interroger le changement : est-ce que ce qu'on observe maintenant c'est
+nouveau ou non.
+
+### Syndrome comportemental
+
+Soit versant inhibé (hypoactivité), ou désinhibé (hypoactivité). On dépiste par
+entretien, obesrvation, questionnaires (ISDC iventaire du syndrome dyseexécutif
+comportemental).
+
+### Syndrome cognitif
+
+Évluation avec BREF
+
+On sera pas intérrogés sur Parkinson
+
+<!-- end of the lecture for the SRS / flashcard system -->
+
 --------------------------------------------------------------------------------
 
 ## Questions types d'examen
