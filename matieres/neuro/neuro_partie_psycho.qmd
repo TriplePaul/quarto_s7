@@ -1156,14 +1156,14 @@ associatif (les traitements de bas niveau sont en dessous).
 
 La troisème étape est la caractérisation de l'agnosie
 
-#### 6.2.3. Caractériser l'agnosie
+#### 6.2.3. Caractériser l'agnosie (troisième étape)
 
 ##### Les agnosies percpetives
 
 La première étape de cette étape est de situer le déficit dans la dichotomie
-associative/aperceptive. Plusieurs indices peuvent nous renseigner :
+associative/aperceptive.
 
-Agnosie du traitement sensoriel :
+1 --- **Agnosie du traitement sensoriel** :
 
 - Plainte : parle clairement de perte d'acuité, déficit limité à la vision
 - Déficit strictement limité à la modalité visuelle, l'exploration tactile
@@ -1179,8 +1179,8 @@ On peut donc le tester spécifiquement par des comparaison de formes simples, ou
 détections de primitives visuelles parmi des distracteurs (repérer un x parmis
 des o, qui va prendre beaucoupo de temps).
 
-Agnosie **de la forme** atteint les processus précoces, déficit de la détection
-des traits élémentaires, voir @fig-classification-agnosies :
+2 --- **Agnosie de la forme** atteint les processus précoces, déficit de la
+détection des traits élémentaires, voir @fig-classification-agnosies :
 
 - Acuité visuelle préservée, peut compter des points
 - Identification tactile immédiate
@@ -1188,11 +1188,9 @@ des traits élémentaires, voir @fig-classification-agnosies :
 - Comportement en "aveugle"
 - "Anosognosie inverse" : pense aveugle du fait que le monde n'a pas de sens
 
-Ne pas connaître par cœur les tests, on peut inventer, mais il faut savoir faire
-ces évaluations.
-
-Agnosie **intégrative** (processus intermédiaires, déficit de l'intégration des
-éléments globaux et locaux en une configuration structurée). Évalués par :
+3 --- **Agnosie intégrative** (processus intermédiaires, déficit de
+l'intégration des éléments globaux et locaux en une configuration structurée).
+Évalués par :
 
 - Copie de dessin très dure, aucune appréhension du contour global, détail par
   détail
@@ -1212,7 +1210,7 @@ soit ne traitenet que les éléments locaux (effet inversé).
 :::::
 :::
 
-Agnosie de **transformation** atteint les processus tardifs (voir
+4 --- **Agnosie de transformation** atteint les processus tardifs (voir
 @fig-classification-agnosies), perturbe la construction de représentation
 indépendante du point de vue. Incapacité à identifier les objets, seulement
 s'ils sont présentés sous des angles non habituels. Aussi appelée
