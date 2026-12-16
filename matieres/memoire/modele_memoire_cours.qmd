@@ -274,8 +274,6 @@ connaissances.
 Important pour l'examen
 :::
 
-<!-- FIX: pas trop compris cette partie help (dont les dichotomies) -->
-
 Richardson-Klavehn et Bjor (1988) proposent une distinction importante avec une
 définition pragmatique. On va opposer des tests directs de mémoire à des tests
 indirects de mémoire :

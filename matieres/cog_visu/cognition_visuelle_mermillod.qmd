@@ -504,7 +504,7 @@ de l'inverse ?
 Nos statistiques sont linéaires, et tente de résoudres des problèmes non
 linéaires. C'est toujours mieux.
 
-<!-- FIX: demander qu'est-ce qui me contre indiquerait de demander de faire ça
+<!-- TODO: demander qu'est-ce qui me contre indiquerait de demander de faire ça
 aux patrons ou à muller -->
 
 Fonctionnemnet du CNN : on met un vecteur de données, couches

@@ -994,8 +994,6 @@ APPRENDRE MAIS SAVOIR CE QUE CA MESURE ET DSNS QUOI CA SINSCRIT :
 
 Différences dans le domaine du nombre et du calcul (oe nombre est au milieu)
 
-<!-- FIX: DIAPO VERTE -->
-
 faut identifier la cause des sypmtomes observes pour prendre le probleme a la
 racine et pas multiplier les prises en charge
 
