@@ -671,7 +671,7 @@ dorsale.
 > Il faut faire la différence netre modèles psychologiques et contraintes
 > biolgoiques, même si les deux sont intemement liés
 
-![](/assets/modele_goudale_milner.png)
+![Modèle de Goudale et Milner](/assets/modele_goudale_milner.png)
 
 Ils vont proposer que le traitement se différencierai selon les voies de
 traitements, qui seraient "séparées" :
@@ -682,7 +682,7 @@ traitements, qui seraient "séparées" :
 Ils vont supposer que ces processus sont **indépendants** fonctionnellement.
 Elles pourraient avoir des communications, mais elles seraient indirectes.
 
-##### 2.2. Modèles pathologique : double dissociation
+##### 2.2. Modèles pathologique : double dissociation {#sec-modele-patho}
 
 On va voir 2 pathologies : agnosie et ataxie.
 
@@ -715,187 +715,304 @@ passer par la voie ventrale.
 
 Maintenant, on va voir des limites des arguments présentés précédemment.
 
-##### Arguments expérimentaux chez le sujet sain
-<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-01 next=2026-12-02 -->
+##### 2.3. Arguments expérimentaux chez le sujet sain
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-01 last=2026-12-13 next=2026-12-19 history=2026-12-05:g,2026-12-13:g -->
 
-On va regarder, au lieu de l'effet d'une lésion, d'une condition expérimentale.
+::: {.columns}
+::::: {.column width="67%"}
+1 --- Illusion des cercles décrit un effet de contexte : on décrit la taille du
+cercle relativement aux choses qui sont autour (on a parlé des effets de
+contexte hier par les rétroinjections). Quand on fait une tâche de saisie de ces
+cercles centraux, on se rend compte que la **pince est correctement ajustée** à
+la taille du cercle, et non la taille perçue. C'est une **simple dissociation**
+en faveur de l'indépendance fonctionnelle : la voie de perception pour
+l'identification est perturbée par l'illusion, et non la voie de perception pour
+l'action.
+:::::
 
-Illusion des cercles décrit un effet de contexte : on décrit la taille du cercle
-relativement aux choses qui sont autour (on a parlé des effets de contexte hier
-par les rétroinjections). Quand on fait une tâche de saisie de ces cercles
-centraux, on se rend compte que la **pince est correctement ajustée** à la
-taille du cercle, et non la taille perçue. C'est une **simple dissociation** en
-faveur de l'indépendance fonctionnelle.
+::::: {.column width="33%"}
+![](/assets/illusion_ebbinghaus.png){width=67%}
+:::::
+:::
 
-Face illusion : masque représentant un visage, avec partie concave et convexe,
-qui va tourner de convexe à concave. On n'arrive pas à voir le visage concave
-comme convexe. Condition de notre tâche :
+2 --- **Face illusion** : animation d'un bloc tournant, avec 2 masques masque
+représentant un visage, un concave et un convexe. Le participant à un œil bandé
+pour ne pas pouvoir être aidé par les informations binoculaires. Condition de
+notre tâche :
 
-FIX : pas tout écouteé
+1. Illusoire : le masque concave, vue illusoirement comme convexe, est illuminé
+   par en-dessous
+2. Normale : le masque convexe est éclairé par au-dessus, il fait donc les mêmes
+   ombres que le masque de la première condition
+3. Vide : l'illusion du masque vide est abolie par une lumière forte d'au-dessus
 
-Histoire d'information binoculaire. Floute et met entille un œil pour ne pas
-utiliser informations bincoulaires
+Les participants devaient faire 2 tâches :
 
-1. Luminosité ne mettant pas en valeur que c'est un visage creux
-2. 
+- Estimations perceptuelles : dessiner la position perçue d'une cible sur le
+  front et joues des visages. On mesure la distance moyenne entre les marques
+  par rapport à la "reference plate" (surface du bloc)
+- Flicking task : le participant doit essuyer la marque du visage. Cette
+  condition ne succombe pas à l'illusion
 
-Ils vont demander aux sujets de dessinner sur une feuille la position du point
-de référence et donc estimer la distance. Il doit pointer soit sur la cible soit
-sur sa propre tête. Soit pointer soit dessiner je crois.
+Cette tâche reproduit la simple dissociation de la première illusion.
 
-Condition pointage normal : sujetp ointe bien point de référence. Condition
-illusion : dissociation car dans traitement explicite, reésultat illusoire,
-alors que dnas l'autre pointe bien vers la cible, en arrière du point e
-référence (graph de gauche / graph de droite). Ça montre que la voie de la
-percpetion pour l'dientificdation est affectée apr l'illusion mais perception
-pour la'ction ne l'est pas. Ça montre une dissociation simple.
+::: {layout-ncol=2}
+![](/assets/illusion_visage_concave.png)
 
-Autre type de tâche : illusion de Ponzo, barre du premier plan apparaît plus
-petite que celle à l'arrière plan, car on traite la perspective. La taille de la
-pince n'est pas affectée par le stimulus illusoire, mais la vitesse et force de
-préhension sont bien affectées par l'illusion.
+![Estimations perceptuelles vs. flicking task](/assets/resultats_visages_concave.png)
+:::
 
-Illusion affecdte donc non seulement la voie ventrale mais aussi la voie
-drosale. La critique de ces auteurs est donc qu'on ne regarde pas tous les
-apramtres de la tˆåche visuo-motrice, et donc on se met dans les meilleures
-conditions pour mettre e névidence un effet.
+::: {.columns}
+::::: {.column width="80%"}
+3 --- Un tâche qui permet de tromper la voie pour l'action est **illusion de
+Ponzo** : barre du premier plan apparaît plus petite que celle à l'arrière plan,
+car on traite la perspective. La taille de la pince n'est pas affectée par le
+stimulus illusoire, mais la vitesse et force de préhension sont bien affectées.
+Mais on critique cette tâche pour être très peu écologique.
+:::::
 
-2 autres illusions : on met contexte (carré incliné) et le sujet doit évaluer
-orientation de la barre (c'est le road and frame test). On est biaisé dans le
-sens du cadre.
+::::: {.column width="20%"}
+![](/assets/illusion_ponzo.png)
+:::::
+:::
 
-On va analyse la méthode uq'on a utilisé pour mettre en valeur double
-dissociation, donc une modularité du traitement. La simple dissociation qu'on a
-observé (par lésion ou conditions expérimentales). Sauf que la tâche où il y a
-un déficit peut être plus difficile que la tâche B. Une simple dissociation
-pourrait surgir juste d'une disposition asymétrique des tâches.
+4 --- 2 autres illusions : dans le **rod and frame test** on incline le contexte
+(carré) par rapport à la cible dont il doit identifier l'orientation. On est
+biaisé dans le sens du cadre pour l'identification uniquement. Dans la
+**simultaneous tilt illusion** en revanche on arrive aussi à faire biaiser la
+voie pour l'action.
 
-double dissociation
+Cependant, on peut faire une critique méthodologique à toutes ces études. Il est
+possible que la simple dissociation s'explique juste par uen asymétrie de la
+difficulté, qu'un type de tâche est plus difficile que l'autre.
 
-  | Header   | Tache A  | Tache B  |
+<!-- TODO: faire un modèle cognitif de ce qui est décrit parce que j'ai du mal à
+l'envisager en vrai 2 vrai -->
+
+Voici ce à quoi ressemble une double dissociation (qu'on a pu observer que sur
+des modèles lésés) :
+
+  |          | Tache A  | Tache B  |
   | -------- | -------- | -------- |
   | Lésion A | Déficit  | Préservé |
   | Lésion B | Préservé | Déficit  |
 
-Ici on peut rejeter l'idée qu'une tâche est plus dure que l'autre. On peut donc
-mieux conclure à une différence fonctionnelle (processus distincts dans ces deux
-voies) mais pas indépendance fonctionnelle, car les 2 tˆåchesp ourraient faire
+Pour les tâches de posatge sur les patients lesés (@sec-modele-patho), on peut
+rejeter l'idée qu'une tâche est plus dure que l'autre. On peut donc mieux
+conclure à une **différence fonctionnelle** (processus distincts dans ces deux
+voies) mais pas indépendance fonctionnelle, car les 2 tâches pourraient faire
 intervenir un processus particulier différent alors que le reste des processus
 mis en œuvre restent en commun.
 
 <!-- CM9 -->
 
-Modularité du traitement visuel, déjà au niveau cortical, puis au niveau des
-modèles.
+#### 3. Modularité du traitement visuel : des aires/modules spécialisées
+<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-13 next=2026-12-14 -->
 
-V2 serait imlpiquée dans le traitement des contours, notamment de la ségrégation
-figure/fond. En suivant la voie ventrale, l'aire V4 notamment impliquée dans la
-couleur et les contours. Une grosse proportion de neurones répond à des stimuli
-de couleurs spécifiquement. Une lésion de V4 peut fiare une achromatopsie
-corticale.
+##### 3.1. V2 et la ségrégation figure/fond
 
-<!-- FIX : diapo voie dorsale/ventrale -->
+Le traitement visuel serait mmodulaire, déjà au niveau cortical
+(neurofonctionnel), puis au niveau des modèles cognitifs.
 
-Puis les aires TEO/PIT et TE/AIT (nom varie selon la méthodlogie de découpe) :
-représentations visuelles complees, configurations et formes d'objet, alors que
-TEO/TE représentation plus élaborées des objets et reconnaissance avec
-invariancer (position taille, point de vue...).
+<!-- FIX: pas sur de ma phase d'au-dessus -->
 
-Donc cellues répondant à des patterns complexes, appretnant à des régularités
-visuelles d'une catégorie, par exemple un chat -> 2 boules. On peut donc mettre
-en évidence des simpliciations d'objets auxquelles elles répondent. On va donc
-av oir des régions spécifiques a des catégories et neurones répondant à c
-ertains objet dans le cortex inféro-temporal. Ça implique la FFA et LOC
-(complexe occipital lateral).
+V2 serait impliquée dans le traitement des contours, notamment de la ségrégation
+figure/fond. Suivons la **voie ventrale** :
 
-Tâche où distracteur est fait de la cible et d'un autre stimulus, on fait un
-morphing en différentes part de chaque stimulus. On applique une TMS sur une
-zone dédidée à perception des visages, une traitement des scènes, une zone
-contrôle. Autre tˆåche où on présente des visages plutôt que des maisons, aussi
-morphés (visage-visage). Quand on perturbe activité, altération des performances
-quand perturbation de FFA et OFA.
+- V4 est en partie impliquée dans la couleur et les contours. Une grosse
+  proportion de ses neurones répond à des stimuli de couleurs spécifiquement.
+  Une lésion de V4 peut causer une achromatopsie corticale
+- TEO/PIT : représentations visuelles complexes, configurations et formes
+  d'objet
+- TE/AIT : représentation plus élaborées des objets et reconnaissance avec
+  invariancer (position taille, point de vue...).
 
-Il y a donc une double dissociation etnre OFA et FFA. Étude chezp atient
-implanté qui montre, où la stimulation de la FFA va déformer les visages. Les
-zones supérieures rórientent les activités locales.
+![](/assets/modularite_traitement_visuel.png){width=80%}
 
-On a donc vue une certaine modularité, mais assez poreuse, il y a une
+::: {.columns}
+::::: {.column width="67%"}
+IT contient des cellules répondant à des patterns complexes, appartenant à des
+**régularités visuelles d'une catégorie**, par exemple le codage d'un chat est
+le même que pour deux boules, et peut être utilisé par d'autre stimuli
+ressemblants. On peut donc mettre en évidence des simplifications d'objets
+auxquelles elles répondent. On va donc avoir des régions spécifiques à des
+catégories et neurones répondant à certains objets dans le cortex
+inféro-temporal. Ces représentations impliquent aussi des cellules de la FFA et
+LOC (complexe occipital latéral).
+:::::
+
+::::: {.column width="33%"}
+![](/assets/chat_2_boules.png)
+:::::
+:::
+
+##### 3.2. Le cortex inféro-temporal et la reconnaissance d'objets
+
+<!-- Pourquoi ? -->
+On construit une tâche pour démontrer la modularité de la percpetion des visages
+et scènes. On présente une image, puis 2 dont une est un distracteur fait de la
+cible et d'un autre stimulus. Différents distracteurs sont faits d'un morphing
+de différentes part de chaque stimulus. Les images sont soit tout le temps des
+visages, soit tout le temps des scènes. Selon la condition, on applique une TMS
+à des zones distinctes lors de la présentation des 2 images :
+
+- Perception des visages
+- Traitement des scènes
+- Zone contrôle
+
+::: {layout-ncol=2}
+![Procédure et stimuli](/assets/tache_opa_ffa.png)
+
+![Résultats](/assets/resultats_ffa_ofa.png)
+:::
+
+Le seuil de discrimination est plus haut pour les scènes quand la tMS est
+appliquée sur l'OPA (occipital place area), et pour les visages c'est l'OFA. Il
+y a donc une **double dissociation** entre OFA et FFA. Une autre étude, chez un
+patient implanté montre que la stimulation de la FFA va déformer les visages.
+Ceci implique donc que les **zones supérieures réorientent les activités
+locales** car la stimulation d'une zone de haut niveua modifie des
+caractéristiques de bas niveau.
+
+On a donc vue une certaine modularité, mais assez **poreuse**, il y a une
 spécialisation dans une certaine mesure. On peut le retrouver en
 neuropsychologie avec certaines agnosies :
 
-- Agnosie de la forme : dysfonctionnement des traitemnest percreptifs de bas
-  niveau, liés à l'extraction des caractérsitqiues 2d du stimulus comme les
-  bords, els coins
-- L'agnosie intégraive : déficit de traitements qui sous-tendent les groupements
-  percpetifs et l\['intégration des caractérsitqiues visuelels éle´ntaires en
-  objet perceptif
-- Agnosie de transformation : échec dans l'étape finale de construction d'uen
-  représentation indépdante du pont de vue de l'observateur
+- **Agnosie de la forme **: dysfonctionnement des traitements perceptifs de bas
+  niveau, liés à l'extraction des caractéristiques 2D du stimulus comme les
+  bords, les coins
+- **L'agnosie intégraive **: déficit de traitements qui sous-tendent les
+  groupements perceptifs et l'intégration des caractéristiques visuelles
+  élémentaires en objet perceptif
+- **Agnosie de transformation **: échec dans l'étape finale de construction
+  d'une représentation indépendante du pont de vue de l'observateur
 
 Elles arrivent selon des lésions à différentes étapes de la voie ventrale. La
-prosopagnosie en particulier est intéressasnte
+prosopagnosie en particulier est intéressante, survenant par une lésion de la
+FFA.
 
-Le mouvmeent est uen variation de position au cours du temps. On encode pas de
+##### 3.3. V3/M5/STS/MST et la représentation du mouvement
+
+Le mouvement est une variation de position au cours du temps. On n'encode pas de
 manière continue, mais une variation de position au cours du temps, à partir
 d'un échantillonnage à une certaine fréquence. On passe donc du mouvement
-continu à un mouvement discret dit **apparent**, car il est recréé.
+continu à un mouvement discret dit **apparent**, car il est recréé à partir du
+signal visuel contraint par sa constitution.
 
-Le **aprerture problem** est que la direction du mouvemnet est ambigüe quand le
+![Définition tu mouvement](/assets/mouvement_cog_visuelle.png)
+
+::: {.columns}
+::::: {.column width="80%"}
+Le **aprerture problem** est que la direction du mouvement est ambigüe quand le
 champ récepteur est petit. Une barre qui va vers la gauche, ou vers le haut,
 peut produire la même stimulation sur une petite localité. Ça peut produire le
-barbe pole illusion qui peut chagner des directions de mouvements selon ce à
-tarvers quoi on le voit.
+**barber pole illusion** qui peut changer des directions de mouvements selon ce
+à tarvers quoi on le voit.
+:::::
 
-Dans la voie ventrale on a un codage de plus en plus complexe :
+::::: {.column width="20%"}
+![](/assets/aperture_problem.png){width=80%}
+:::::
+:::
 
-- V3 : forme à partir du mouvement
-- V5 : détection de mouvements cohérents
+Dans la voie dorsale on a un codage de plus en plus complexe :
 
+- V3 : **forme à partir du mouvement**
+- V5 : **détection de mouvements cohérents**
+
+![](/assets/voie_dorsale_mouvement.png){width=80%}
+
+::: {.columns}
+::::: {.column width="67%"}
 Cette dernière notion s'applique à des stimuli qui ont une direction de
-mouvement corrélée. V5 détecte cette cohérence. Ça permet de coder les
+mouvement corrélée. V5 détecte cette **cohérence.** Ça permet de coder les
 mouvements de notre propre corps, et dans l'autre sens, des objets particuliers
-qui se déplacent dans une scène. Abîmer MT cause une hausse du seuil de
+qui se déplacent dans une scène. **Abîmer MT** cause une hausse du seuil de
 détection de cohérence.
+:::::
+
+::::: {.column width="33%"}
+![](/assets/coherence_mouvement.png)
+:::::
+:::
+
+![Aires MST et STS](/assets/aires_mst_sts.png)
+
+##### 3.4. Akinétopsie
 
 L'**akinétopsie** est une incapacité à voir le mouvement, souvent après une
-lésion de V5. Cortex pariétal est impliqué dans transformation d'information
+lésion de V5. Cortex pariétal est impliqué dans la transformation d'information
 sensorielle en sortie motrice. Permet d'extraire les coordonnées visuelles pour
 agir. Impliqué dans les représentations spatiales, dans l'attention, et
 différentes activités motrices. Une lésion de celui-ci peut résulter en
 extinction et héminégligence.
 
-L'extinction est relatif à des espaces, donc pas centré sur le milieu du regard
-comme le champ visuel. Il y a différents espaces : égocentré, allocentré, etc.
-L'extinction est qu'un stimulus "s'étient" quand euh FIX : mettre la diapo lol
+##### 3.5. Extinction/héminégligence (pariétal)
+
+::: {.columns}
+::::: {.column width="80%"}
+L'**extinction** est relatif à des espaces, donc pas centré sur le milieu du
+regard comme le champ visuel. L'extinction est qu'un stimulus "s'éteint" quand
+un ou plusieurs stimuli sont présentés dans l'espace ipsilésionnel. Donc ici
+c'est dans la situation B qu'il ne voit pas le stimulus de droite uniquement.
+:::::
+
+::::: {.column width="20%"}
+![](../../assets/extinction_exemple.png){width=40%}
+:::::
+:::
 
 On le provoque par TMS et demande une tache de détection. Stimulus apparait dans
-CVG, CVD, ou de manière bilatérale. On montre donc le rôle crucial du cortex
-pariétal droit car il augmente les rrerus FIX : diapo
+CVG, CVD, ou de manière bilatérale. On montre donc le **rôle crucial du cortex
+pariétal** car il augmente les erreurs dans les conditions de présentation
+bilatéral mais pas dans les conditions de présentation unilatérale.
 
-Héminéglience : extinction en fait partie, c'est une pathologie liée à
+**Héminéglience** : extinction en fait partie, c'est une pathologie liée à
 l'incapacité de "rendre compte" (reporter la présence d'un stimulus) dans
-l'espace contralésionnel, et d'y répondre, et s'orienter. Je note pas mais y'a
-toutes les taches classiques.
+l'espace controlésionnel, et d'y répondre, et s'orienter. Cela peut concerner
+tous les différents espaces : égocentré, allocentré, etc.
 
 <!-- cm 10 -->
 
-NSU dépend des espaces. Patient a toujours la repreesntaiton de la gauche des
-objets cari l peut dessiner la gauche d'un paillon les yeux fermés. Pareil si on
-demande d'imaginer la place dans un sens ou dans l'autre, on perd la gauche de
-chaque point de vue. La possibilité de s'imaginer l'hémi-espace ocntrolésionnel
-serait alros préservé, seul l'accès à l'information serait perturbé = trouble de
+Patient a toujours la repreesntaiton de la gauche des objets cari l peut
+dessiner la gauche d'un paillon les yeux fermés. Pareil si on demande d'imaginer
+la place dans un sens ou dans l'autre, on perd la gauche de chaque point de vue.
+La possibilité de s'imaginer l'hémi-espace controlésionnel serait alors
+préservé, seul l'accès à l'information serait perturbé = trouble de
 l'exploration (des représentations mentales) ?
+
+La possibilité de s'imaginer l'hémi-espace controlésionnel serait préservé, seul
+l'accès à l'information serait perturbé, c'est donc un trouble de l'exploration
+(des représentations mentales) ? C'est un trouble qui interroge les liens entre
+perception, action et conscience.
+
+### C. La rapidité de la catégorisation visuelle
 
 EEG montre activité de catégorisation en environ 100 ms.
 
-ya des études qui font différence entre identifier, catégoriser, et détection de
-l'objet. D'abord on peut détecter, puis le catégoriser, puis l'identifier. La
-catégorisation et détection prendrait le même temps, identification prendrait
-plus de temps.
+Il y a des études qui font différence entre identifier, catégoriser, et
+détection de l'objet. D'abord on peut détecter, puis le catégoriser, puis
+l'identifier. La catégorisation et détection prendrait le même temps,
+identification prendrait plus de temps.
 
-Donc dans les modèles ascendants, on perçoit du local ou global.
+### D. Les modèles de la reconnaissance visuelle des scènes et des objets
 
-<!-- FIX : diapo modèles de reconnaissance d'objets -->
+Donc dans les modèles ascendants, on perçoit du local au global (**modèle
+décompositionnel)**.
+
+- Marr : au niveau catégoriel, les objets sont représentés osus forme d'un
+  assemblage structuré de cylindres plus ou moins déformés. Analyse locale pour
+  extraire puis reconstruire les structures schématiques.
+- Biederman : similaire, les objets peuvent être décomposées en géons, dont ont
+  a un "alphabet" (36) pour représenter tous les objets connus ou à venir.
+
+::: {layout-ncol=2}
+![Modèle de Marr](/assets/modele_marr.png)
+
+![Modèle de Biederman](../../assets/modele_biederman.png)
+:::
+
+<!-- FIX: diapo modèles de reconnaissance d'objets -->
 
 L'intégration est l'assemblage des différentes dimensions, localisaitons,
 temporellement. Certains pensent que pas besoin d'intégration par traitement des
@@ -904,5 +1021,3 @@ doit l'apprendre. Des modèles vont à l'inverse partir d'une supposition sur la
 catégorie de l'objet : on partirait de l'information de basse fréquence, traitée
 par la voie magno, puis on fait des suppositions sur les informations locales.
 On part donc du global vers le local.
-
-FAIRE SUJET BLANC ET TD AUSSI
