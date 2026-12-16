@@ -946,6 +946,8 @@ types d'indices sur lesquels on se base :
 
 Les indices mnémoniques :
 
+::: {.columns}
+::::: {.column width="80%"}
 - La **familiarité avec l'indice** : dans une tentative de rappel où il faut
   faire une prédiction pour la suite, on va utiliser la familiarité pour faire
   une prédiction du rappel de cette information. Permet une réponse rapide.
@@ -953,6 +955,12 @@ Les indices mnémoniques :
   retrieval fluency")
 - **Informations partielles** : même si on sait pas vraiment, on peut relier
   quelque chose de relié. Ça fait appel à la remémoration.
+:::::
+
+::::: {.column width="20%"}
+![](../../assets/indices_mnemoniques.png)
+:::::
+:::
 
 Patients d'alzheimer ne peuvent pas préidre la reconnaissance future d'un item
 oublié.
