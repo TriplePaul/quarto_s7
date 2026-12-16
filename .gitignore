@@ -1,6 +1,8 @@
 # Quarto
 /.quarto/
 _site/
+_stats/
+annales_correction.md
 *_files/
 **/*.quarto_ipynb
 
