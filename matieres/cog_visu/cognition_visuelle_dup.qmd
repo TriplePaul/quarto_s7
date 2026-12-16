@@ -1012,9 +1012,20 @@ décompositionnel)**.
 ![Modèle de Biederman](../../assets/modele_biederman.png)
 :::
 
-<!-- FIX: diapo modèles de reconnaissance d'objets -->
+En général 3 niveaux pour la reconnaissance de la 2D à la 3D :
 
-L'intégration est l'assemblage des différentes dimensions, localisaitons,
+- **Esquisse primaire** : esquisse primaire brute (extraction des primitives)
+  puis esquisse primaire complète (intégration des primitives, distinction
+  figure/fond)
+- **Esquisse intermédiaire en 2.5D** : Représentation comprenant les indices de
+  profondeur et d'orientation des surfaces visibles d'un objet (sur la base des
+  indices de texture et disparité rétinienne), centrée sur l'observateur
+  (impossible d'avoir une représentation des parties cachées de l'objet)
+- **Représentation 3D**, indépendante de l'observateur
+
+![](/assets/modeles_reconnaissance_objet.png)
+
+L'**intégration** est l'assemblage des différentes dimensions, localisaitons,
 temporellement. Certains pensent que pas besoin d'intégration par traitement des
 signaux simultanés des neurones de bas niveau mais j'arrive pas à savoir si on
 doit l'apprendre. Des modèles vont à l'inverse partir d'une supposition sur la
