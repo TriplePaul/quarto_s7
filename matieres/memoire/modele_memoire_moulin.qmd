@@ -1088,42 +1088,68 @@ La mémoire est toujours active, elle est porté par les sensations subjectives.
 La fluence joue un rôle très important dans l'attribution de mémoire. On peut
 envsiager un continuum entre la mémoire implicite et explicite.
 
+::: {.callout-note}
+Repris en partie par IA sur la base du cours du drive car j'avais beaucoup
+d'éléments manquants
+::
+
+La mémoire ne s'éteint jamais : elle est toujours active (systèmes épisodiques
+et autobiographiques toujours en marche). Elle est portée par les **sensations
+subjectives**. La **fluence** joue un rôle très important dans l'attribution de
+mémoire. On peut envisager un **continuum** entre mémoire implicite et
+explicite.
+
 ### 6.1. Souvenirs involontaires
 
-Étude où on a provoqué des souvenirs en stimulant le lobe temporal qui provoque
-le rappel d'épisodes
+#### D'où viennent les souvenirs involontaires
 
-Les **souvenirs involontaires** arrivent surtout quand l'attention est diffuse,
-qu'on est pas concentré. Des contenus arrivent dans l'esprit ?
+Les **souvenirs involontaires** apparaissent sans qu'on tente de les récupérer ;
+on n'a pas de contrôle sur ces souvenirs.
 
-Ebbinghaus a proposee qu'il y a 3 types de souvenirs :
+- **Proust** a parlé des souvenirs involontaires ; aspects intéressants du texte :
+  des choses qui entrent dans l'esprit comme ça, idée de fugacité du phénomène,
+  ça fait partie de soi.
+- **Vignal et al. (2007)** : chez un patient, stimulation directe du cerveau →
+  génération de souvenirs autobiographiques.
+- **Kvavilashvili & Mandler (2004)** : images mentales qui arrivent dans
+  l'esprit sans être pertinentes pour l'activité en cours (on ne comprend pas
+  pourquoi ça entre dans l'esprit) ; ça arrive quand la personne ne fait rien de
+  très intéressant.
+- **Schlagman & Kvavilashvili (2008)** : études avec journaux intimes → les
+  souvenirs involontaires surviennent quand on ne fait rien d'intéressant et que
+  l'attention n'est pas focalisée sur quelque chose.
+- **Ebbinghaus (1885)** a distingué **trois types de récupération** :
+  volontaire, non-volontaire, non-conscient.
+- **Berntsen (2010)** : la récupération involontaire est un **mode « basique »**
+  du système mnésique (« indispensable manifestations of the episodic memory
+  system ») ; ce n'est pas l'exception, c'est un mode de récupération
+  complètement normal.
 
-1. Volontaires (explicites épisodiques je crois)
-2. Inconscients (implicites)
-3. Non-volontaire, intéressant et particulier dans l'histoire de l'étude de la
-   mémoire. Bersten porpose que c'est le mode basique du système mnésique, qu'il
-   en est la base. C'est sur ce mode uniquement qu'on envisage la mémoire chez
-   les animaux par exemple.
+  | Sujet          | Propos / constat                                                                                                  |
+  | ---            | ---                                                                                                               |
+  | Universalité   | Expérimentés par tout le monde                                                                                    |
+  | Fréquence      | Autant que les souvenirs volontaires                                                                              |
+  | Système        | Même système que les souvenirs volontaires : seule la récupération est différente                                 |
+  | Fonctionnalité | Ils servent à quelque chose, mais ont aussi des effets indésirables (flashbacks, souvenirs intrusifs incontrôlés) |
 
-  | Sujet          | Propos / constat                                                                                  |
-  | ---            | ---                                                                                               |
-  | Universalité   | Les souvenirs involontaires sont expérimentés par tout le monde                                   |
-  | Fréquence      | Ils sont aussi fréquents que les souvenirs volontaires                                            |
-  | Système        | Ils partagent le même système : encodage et maintenance identiques, seule la récupération diffère |
-  | Fonctionnalité | Ils servent à quelque chose, mais ont aussi des effets indésirables                               |
+**Paradigme expérimental (Schlagman & Kvavilashvili, 2008)** : on recrée la
+situation du journal intime en laboratoire. Des lignes sont présentées à l'écran
+et il faut dire quand des lignes **verticales** apparaissent (la majorité sont
+horizontales). Des phrases apparaissent de temps en temps au milieu des lignes,
+consigne de les ignorer. Si des pensées viennent à l'esprit, appuyer sur un
+bouton et noter ces pensées.
 
-Un paradigme a permis de relancer les études sur le sujet, qui permet de
-provoquer des souvenirs involontaires. On présente ce genre de barres, et de
-temps en temps il y aura des lignes horizontales ou verticales. C'est très
-ennuyeux, 800 stimuli :
+**Méthodologie (Barzykowski, Ilczuk & Kvavilashvili, 2024)** :
 
-- 785 non cibles = lignes horizontales
-- 15 stimuli cibles = lignes verticales -> appuyer sur le bouton rouge
-- Chaque diapositive présentée pendant 2 secondes
-
-18 arrêts (méthode "probe-caught") ou plusieurs auto-interruptions (méthode
-"self-caught") -> description de la pensée. Je crois qu'il me manque un truc il
-utilse des images du campus
+- **800 stimuli** : 785 non-cibles (lignes horizontales) et 15 cibles (lignes
+  verticales → appuyer sur le bouton rouge) ; chaque diapositive présentée
+  pendant 2 secondes.
+- Tâche de vigilance mais très ennuyeuse.
+- Deux façons de récupérer les reports de souvenirs involontaires :
+  - méthode **« probe-caught »** : 18 arrêts dans l'expérience, on demande si la
+    personne a eu des pensées ;
+  - méthode **« self-caught »** : plusieurs auto-interruptions avec description
+    de la pensée.
 
 ::: {.columns}
 ::::: {.column width="50%"}
@@ -1135,30 +1161,63 @@ utilse des images du campus
 :::::
 :::
 
-C'est extrêmement ennuyeux donc on va avoir des souvenirs. Mais est-ce que c'est
-des choses aléatoires qui surgissent dans l'esprit ? Non : sur 238 souvenirs
-involontaires, la moajorité ont été rapportés comme ayant des déclencheurs
-identifiables. Dans le cerveau, les souvenirs involontaires sont associés à
-moins d'activité préfrontale par rapport aux souvenirs volontaires.
+**Résultats** :
 
-Dans la mémoire on aurait un système de base pour mémoire et sensation de
-familiairité
+- Toujours environ **5 à 7 souvenirs involontaires**. En même temps, d'autres
+  pensées viennent (notamment sur le futur) : ce ne sont pas des souvenirs
+  involontaires, mais ce sont des choses qu'on peut classifier.
+- Les souvenirs involontaires **ne sont pas complètement aléatoires** : on ne
+  peut pas prédire qu'on va en avoir un, mais la plupart des souvenirs rapportés
+  sont liés à quelque chose d'inscrit à l'écran. Sur 238 souvenirs
+  involontaires, la majorité (**91 %**) ont des déclencheurs (indices)
+  identifiables.
+
+**Dans le cerveau (Kvavilashvili et al., 2020)** : comparaison volontaire vs
+involontaire → globalement **moins d'activation du cortex préfrontal** dans les
+souvenirs involontaires ; moins de contrôle cognitif = davantage de traitement
+ascendant (bottom-up). On a des activations dans le réseau de la mémoire
+autobiographique mais moins dans le préfrontal : pas de stratégies mises en
+place pour récupérer ces souvenirs. Certaines zones déclenchent des souvenirs
+involontaires épisodiques ou sémantiques quand on les stimule.
+
+**Modèle de Conway** : en cas de souvenir involontaire, il y a suffisamment
+d'activation dans les souvenirs de base et ça émerge dans le sens inverse, avec
+récupération d'un souvenir relativement bien développé. Des choses de
+l'environnement activent une représentation épisodique à partir de laquelle on
+génère automatiquement un souvenir autobiographique.
+
+- Les **représentations épisodiques** de moments précis du passé sont à la base
+  de tout le système : les traces épisodiques servent de base à la construction
+  de tout le reste.
+- On récupère les événements et détails spécifiques ; un souvenir involontaire
+  peut être juste une image comme ça, ou un récit détaillé construit sur la base
+  de ces événements précis.
+- On cherche toujours à faire un lien entre le **moi** et ce qu'il y a dans
+  l'environnement.
+
+Modèle de base : un stimulus de l'environnement (= indice, susceptible de
+déclencher un rappel de souvenir) peut être familier ou non ; s'il est familier
+(**F**), ça peut déclencher les processus de récupération de l'information
+(remémoration = **R**). Le lien entre familiarité et récupération, c'est la
+**métacognition** : la familiarité signale que l'indice est connu, et qu'on peut
+récupérer les informations.
 
 ![](/assets/curot_memoire.png)
 
 ::: {.columns}
 ::::: {.column width="67%"}
-Ici avec le modele de conway (SMS) : plutôt que la recherche de haut en bas pour
-les informations, c'est un traitement ascendant qui part des épisodes pour
-déclencher les souvenirs invontaires. Système automatique surveille la scène et
-va déclencher les souvenirs à partir des choses qui émergent dans la percpetion,
-souvent ce qui est pertinent pour la scène actuel.
+Ici avec le modèle de Conway (SMS) : plutôt qu'une recherche de haut en bas pour
+les informations, c'est un traitement **ascendant** qui part des épisodes pour
+déclencher les souvenirs involontaires. Un système automatique surveille la
+scène et déclenche les souvenirs à partir de ce qui émerge dans la perception,
+souvent ce qui est pertinent pour la scène actuelle.
 
 Mais alors pourquoi est-ce qu'on a **pas des souvenirs involontaires en
-continu** ? Trois solutions :
+continu** ? Trois solutions (une 4e n'est pas présentée : la mémoire de travail,
+capacité limitée → si elle fait autre chose, pas de souvenirs qui entrent) :
 
 1. Inhibition
-2. "Attentionnal switch"
+2. « Attentional switch »
 3. Processus de seuil
 :::::
 
@@ -1169,54 +1228,76 @@ continu** ? Trois solutions :
 
 #### Inhibition
 
-Il y aurait des processus d'inhibition qui vont supprimer l'activation de choses
-non pertinentes. On souligne le rôle du "soi" pour mettre en place ce seuil. En
-preuve empirique : le TSPT. En effet, quadn il y a un attentat, pas tout le
-monde a un TSPT. Beaucoup ont des souvenirs intrusifs, d'autres non. On va
-tenter de comprendre qui est à risque ou non, en explorant le rôle de
-l'inhibition : ce types d'évènements seraient super pertinents pour le soi des
-personnes, et celles qui ont des rappels involontaires ont moins d'inhibition.
+Dans son modèle, Conway considère qu'il y a un système d'**inhibition** : les
+processus inhibiteurs empêchent l'activation de souvenirs indésirables et non
+pertinents. Rôle du **soi** : c'est le **soi de travail** qui contrôle
+l'activation des souvenirs à bas niveau ; le soi rejette les activations jugées
+non pertinentes. Seuls les souvenirs importants pour le soi et orientés vers les
+objectifs devraient venir à l'esprit.
 
-On a fait une tâche de Stroop.
+**TSPT (PTSD)** : les souvenirs intrusifs du TSPT font partie des souvenirs
+involontaires ; l'inhibition joue un rôle important dans leur génération. Après
+un attentat, tout le monde ne développe pas un TSPT → comparaison TSPT+ vs TSPT−
+avec un **test d'inhibition de type Stroop**. Résultats : les TSPT+ prennent
+plus de temps à répondre → plus d'interférence → le contrôle inhibiteur
+fonctionne moins bien (les TSPT− arriveraient à inhiber leurs souvenirs). Lien
+**corrélationnel** : le Stroop n'est pas un test de la mémoire.
 
 ![](/assets/tache_inhibition_ptsd.png){width=70%}
 
-#### "Attentionnal Switch"
+#### « Attentional Switch »
 
-On ne peut pas avoir l'attention qui est toujours portée à l'intérieur, car on
-fait des trucs dans le monde. On a un modèle neurocognitif : différence entre le
-Default Mode Network (DMN) et Dorsal Attentional Network (DAN). Le DMN est
-utilisé pour l'attention interne et pour les souvenirs. Le "attentional switch
-to memory (ASM)" arrive en même temps que les mémoires involontaires. Dans notre
-notre tâche de tout à l'heure, on peut utiliser des indices comportementaux
-comme le détournement du regard comme signe que le switch est en cours.
+« Comme l'attention ne peut pas être dirigée simultanément vers les stimuli
+externes et vers les souvenirs internes, il doit y avoir un basculement
+attentionnel du monde externe vers le monde interne afin d'initier la
+récupération mnésique. »
+
+- On ne peut pas se focaliser sur l'environnement et sur le monde intérieur en
+  même temps ; pendant une tâche ennuyeuse, on peut tourner son attention vers
+  l'intérieur et des souvenirs involontaires émergent.
+- **DAN** (Dorsal Attentional Network / réseau attentionnel dorsal) : attention
+  dirigée vers l'extérieur. **DMN** (Default Mode Network / réseau du mode par
+  défaut) : attention interne, souvenirs.
+- L'**attentional switch to memory** (ASM) arrive en même temps que les
+  souvenirs involontaires.
+- Preuves : les études sur le **détournement du regard** (gaze aversion). On
+  tourne souvent les yeux pour aider à récupérer ; le changement de regard est
+  un indice que l'on minimise les informations extérieures pour retourner à
+  l'intérieur.
+- Résultats : pour les choses qui entrent dans l'esprit comme ça, pas besoin de
+  détourner le regard ; quand on fait des efforts pour récupérer l'information,
+  on détourne le regard. Plus il est difficile de récupérer un souvenir
+  autobiographique, plus on détourne le regard. Cette différence ne s'observe
+  que dans le **rappel initial**, pas quand on demande d'**élaborer**.
 
 ![L'ASM active le DNM](/assets/dnm_dan_switch.png){width=60%}
-
-On a varié des difficultés de questions de rappel, et mesuré le % de temps que
-la personne passe à détourner le regard. On ne voit rien dans la phase
-d'élaboration : dès qu'on a l'information, l'élaborer ne cause pas plus d'effort
-selon la difficulté de la question.
 
 ![](/assets/detournement_regard.png){width=70%}
 
 #### Processus de seuil
 
-On a en continue l'activation des souvenirs dans le système de base, et parfois
-certains dépassent un seuil. Dans notre tache chiante, le seuil descend, donc on
-récupère des souvenirs car on aurait rien de mieux à faire. On peut donc moduler
-deux seuils : un de familiarité, un de rappel. Dans les souvenirs involontaires,
-on aurait une activation rapide qui dépasse vite les deux seuils. Ça fait donc
-deux modes d'activation pour le rappel : recherche volontaire qui active
-lentement, ou ça.
+- Avec le paradigme de base, on peut donner ou pas aux sujets l'idée que des
+  souvenirs involontaires vont arriver. Si on leur dit que c'est fort possible,
+  ils en génèrent plus → parce que ça **baisse le seuil** (adaptation
+  métacognitive du seuil selon l'attente). Attention critique : **biais de
+  demande ?**
+- On a **deux seuils** : le seuil de **familiarité** (s'il y a assez
+  d'activation) et le seuil de **rappel** (qui nécessite plus d'activation que
+  la familiarité).
+- Dans les souvenirs involontaires, ça dépasse les **deux seuils très
+  rapidement**.
+- Dans la tâche ennuyeuse, le seuil descend (on n'a rien de mieux à faire) → on
+  récupère des souvenirs. Deux modes d'activation pour le rappel : recherche
+  volontaire qui active lentement, ou récupération involontaire rapide.
 
 ![](/assets/resultats_seuil_episode.png){width=60%}
 
 ::: {.callout-tip title="Résumé intermédiaire"}
-Mémoire est donc un système automatique sous contrôle. On peut chercher un
-souvenir, ou le laisser émerger dans la conscience sans l'avoir appelé. L'idée
-de seuil met en valeur une continuité entre sensations subjectives et la
-récupération complète. C'est donc un phénomène métacognitif.
+La mémoire est un système automatique mais qui ne peut pas être purement
+automatique : il y a du contrôle quand même. On peut chercher un souvenir, ou le
+laisser émerger dans la conscience sans l'avoir appelé. Il y a une continuité
+entre les sensations subjectives et la récupération complète. La mémoire est
+portée par les sensations subjectives. Donc, un rôle de la métacognition ?
 :::
 
 ### 6.2. La fluence
@@ -1224,13 +1305,15 @@ récupération complète. C'est donc un phénomène métacognitif.
 ::: {.columns}
 ::::: {.column width="67%"}
 La fluence peut être un signal que quelque chose est pertinent pour le système
-mnésique.
+mnésique. **La fluence n'est rien sans interprétation de haut niveau** : quelque
+chose de bas niveau (la fluence) est interprété par quelque chose de haut
+niveau.
 
-AssBuzz chair est une chaise qui donne des vibrations subliminales car ce sont
-des très basse fréquences. L'hypothèse de base est que ces vibrations vont
-donner l'impression qu'on est en train de faire quelque chose de pertinent pour
-la mémoire. C'est un signal, et dans le contexte de la tâche de reconnaissance,
-c'est qu'on est en train de reconnaître quelque chose dans l'environnement.
+**AssBuzz chair** : une chaise qui donne des vibrations **subliminales** (ondes
+très basses), utilisée dans un test de reconnaissance de mots. Hypothèse : les
+vibrations changent les réponses dans le contexte de l'expérience, car les gens
+détectent quelque chose sans savoir quoi → ça change leur interprétation de ce
+qu'ils voient.
 :::::
 
 ::::: {.column width="33%"}
@@ -1238,20 +1321,33 @@ c'est qu'on est en train de reconnaître quelque chose dans l'environnement.
 :::::
 :::
 
-La tâche est une tâche de reconnaissance type, comme dans le TD. Bu quand on
-répond. Le buzz va augmenter les hits, mais aussi les fausses alarmes. Ça va
-donc introduire un biais. On aurait donc un système de haut niveau qui
-interprète tout ça : à la différence du boucher-dans-le-bus, on ne sait pas que
-ça vibre. La condition contrôle est le faire avec des vibrations superliminales.
-Ce processus de haut niveau les interprète en "j'ai déjà vu le mot", soit un
-feeling qui n'a rien à voir avec un rappel.
+**Résultats** : les vibrations changent la probabilité de dire « oui j'ai vu
+avant » pour les **mots difficiles à reconnaître** → plus de hits et de fausses
+alarmes ; et ça joue sur la confiance (elle diminue pour les hits et augmente
+pour les fausses alarmes). « When you truly have no memory, the buzz gives you a
+tingle of confidence, but when you have a memory, the buzz gives you a tingle of
+doubt. »
 
-On aurait des liens bidirectionnels. La familiarité <-> l'attractivité. Il y a
-un traitement altéré : les visages attractifs sont plus facile à traiter, et on
-va l'attribuer à de la familiarité. Jugement de haut niveau basé sur jugement de
-bas niveau. Donc voir les visages les rend attractif par simple exposition par
-médiation de fluence, et inversement. C'est donc pour ça qu'on a pas d'effet sur
-les visages distinctifs.
+L'implicite a donc un effet sur la mémoire.
+
+- **Condition contrôle** : vibrations non subliminales (supraliminales) → ça
+  change un tout petit peu la confiance, probablement parce que les personnes
+  pensent à la vibration ; autrement ça ne fonctionne pas.
+- À la différence du boucher-dans-le-bus, on ne sait pas que ça vibre : le
+  système de haut niveau interprète la vibration en « j'ai déjà vu le mot » → un
+  feeling qui n'a rien à voir avec un rappel.
+- Le système cognitif humain est multifonctionnel : une petite chose subliminale
+  synchronisée avec la tâche de mémoire influence nos pensées et nos
+  performances. C'est un exemple extrême de la fluence, un signal utilisé pour
+  prendre une décision dans le cadre de la mémoire.
+
+**Familiarité et attractivité** : étude avec des visages plus ou moins typiques.
+Les visages typiques sont jugés plus beaux que les visages distinctifs, mais cet
+effet dépend aussi du nombre d'expositions au visage. Effet inverse : une
+personne belle est jugée plus familière ; plus la personne est attractive, plus
+on a tendance à dire qu'on l'a vue en phase d'encodage → heuristique de la «
+**lueur chaude** ». Attribution de haut niveau ; relation **bidirectionnelle**
+entre familiarité et attractivité.
 
 ::: {.columns}
 ::::: {.column width="50%"}
@@ -1263,25 +1359,74 @@ les visages distinctifs.
 :::::
 :::
 
-### 6.3. Entre la mémoire implicite et exlpicite
+### 6.3. Entre la mémoire implicite et explicite
 
-Études cherchant à montrer le lien entre processus implictes et explicites.
-L'idée de base est que la fluence est une capcité de traiter les informations
-qui va nous donner un retour conscient sous forme de "feeling". Mais la fluence
-est basée sur des processus non-conscients. On peut prendre ce retour pour
-quelque chose d'explicite, donc même si on part de signaux non-conscients, on
-peut les utiliser pour des jugements explicites. On va voir des expériences qui
-les mettent en valeur.
+La fluence est souvent expliquée comme étant implicite. Mais la fluence renvoie
+à toutes ces sensations de bas niveau utilisées dans les jugements de la mémoire
+**explicite**. C'est aussi la fluence comme temps de réaction qui est impliquée
+dans les tests de la mémoire implicite.
 
-On va utiliser une tâche classique en amorçage pour la fluence : on présente
-desm ots très vite. Par essai et personne, 2 mesures : identifier le mot (TR),
-reconnaissance de mot. Putain g rien compris mère. Est-ce qu'il y a des
-différences dans les TR pour les mots ou on a dit chat ou non ?
+**Trois rappels des termes** :
 
-On a donc 2 effets simples : les fois où on dit "oui j'ai vu". //
+- **Mémoire implicite** : amélioration ou changement dans la performance d'une
+  tâche cognitive, résultat d'un événement antérieur, sans que le sujet fasse
+  référence explicitement et consciemment à cet événement.
+- **Amorçage** : méthode ou processus cognitif permettant de montrer l'influence
+  d'une tâche sur la performance d'une tâche ultérieure.
+- **Fluence perceptive** : facilité avec laquelle sont perçus des items ; peut
+  être utilisée par les sujets comme indicateur de la familiarité des items.
 
-Deux explications s'opposent :
+**Un ou deux systèmes dans la mémoire (implicite / explicite) ?** Tâche de base :
+**CID** (test d'identification continue : identifier le mot présenté).
+Manipulation du temps de présentation du mot, de plus en plus long. Expérience
+des sujets : quelque chose qui clignote mais qui ralentit. On mesure le **TR
+pour lire le mot** : tâche d'amorçage par répétition, qui mesure la mémoire
+implicite (plus on détecte le mot rapidement, plus c'est une preuve de mémoire
+implicite).
 
-- Les omissions sont détectées plus vites que les rejets corrects. // diapo
+Dès qu'on est capable de dire le mot, on prend le **TR d'identification**
+(mémoire implicite) et on demande à la personne si elle pense avoir vu le mot
+avant (**reconnaissance** = mémoire explicite). Si implicite et explicite sont
+indépendantes, on ne devrait pas avoir de lien entre les deux.
 
-La mémoire est donc de plutot bas niveau et pas comme dans l'ordinateur.
+**Résultats** : on classe les réponses de reconnaissance et, pour chaque
+catégorie, on regarde le TR pour identifier le mot. La relation est **linéaire** :
+
+- plus rapide quand c'est un mot qu'on pense avoir déjà vu que pour un mot qu'on
+  pense n'avoir pas encore vu ;
+- plus rapide pour les **détections** que pour les **omissions** ;
+- plus rapide pour les **fausses alarmes** que pour les **rejets corrects**.
+
+Relation systématique entre temps de réaction et catégorisation → **un seul et
+même système**.
+
+**Deux explications qui s'opposent** :
+
+- **Stark & McClelland (2000)** : la mémoire implicite et la mémoire explicite
+  sont deux processus différents mais qui interagissent (des omissions sont
+  identifiées plus vite que des rejets corrects).
+- **Berry, Shanks & Henson (2008)** : un seul processus responsable de la
+  mémoire implicite et de la reconnaissance, que l'on peut modéliser
+  mathématiquement.
+
+Les données laissent penser qu'il n'y a qu'un seul système ; dernière
+possibilité : deux processus différents, et c'est l'interprétation de haut
+niveau qui explique les résultats. **Principe de parcimonie** : on peut conclure
+qu'il n'y a qu'un seul système dans la mémoire.
+
+**Synthèse** :
+
+- Échange constant entre processus automatiques de bas niveau et processus
+  contrôlés de haut niveau.
+- La mémoire épisodique doit être soumise à une certaine forme de contrôle.
+- Pour que la mémoire épisodique soit adaptative, utile et fonctionnelle, elle
+  doit être « toujours activée ».
+- Discussion : s'agit-il de mémoire épisodique ou de mémoire autobiographique ?
+
+**Examen** : une question de synthèse sans une seule bonne réponse (mobiliser
+d'autres choses que le cours : remémoration vs familiarité, processus haut
+niveau vs bas niveau, mémoire autobiographique à l'intersection de l'épisodique
+et du sémantique ; construire un argument, ne pas hésiter à utiliser des
+schémas) et une question de création d'expérience (reprendre un paradigme vu en
+cours ; plusieurs paradigmes peuvent fonctionner) ; autant de points sur chacune
+des deux questions.
