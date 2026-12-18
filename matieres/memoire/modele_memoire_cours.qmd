@@ -203,19 +203,23 @@ Pour la mémoire sémantique :
 
 - Tâche très utilisée par le passé de **vérification de phrase** où on demandait
   de vérifier une phrase, style "Les perroquets ont des plumes", réponse
-  attendue : "Oui".
-- Tâches d'identification sémantique très différentes :
+  attendue : "Oui". TR permet de deviner l'orgnisation sémantique.
+- Tâches d'**identification sémantique**, très différentes, on interroge sur le
+  sens d'un item :
   - **Catégorielle** : on peut répondre sans connaître le stimulus particulier.
     On sait répondre sans connaître l'exemplaire, par exemple, on montre un
     cheval, réponse attendue "cheval"
   - **Spécifique** : on doit répondre en connaissant l'exemplaire particulier :
     par exemple, on montre l'Autriche, réponse attendue "Autriche"
 - **Décision lexicale** : on cherche à voir si un mot est dans notre lexique
-  interne et nos représentations.
+  interne et nos représentations. Mesure l'accessibilité des représentations.
 - **Identification perceptive** : on va demander d'identifier des items en
-  conditions dégradées, c'est-à-dire très peu longtemps, brouillé, etc...
+  conditions dégradées, c'est-à-dire très peu longtemps, brouillé, etc... Mesure
+  échec/réussite et temps de latence.
 - **Complétion de mots ou de fragments** : il faut compléter des phrases à trous
   avec la première chose qui vient à l'idée.
+
+![](/assets/mesures_memoire_semantique.png){width=80%}
 
 Tests de mémoire épisodique :
 
