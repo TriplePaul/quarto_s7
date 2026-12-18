@@ -446,15 +446,29 @@ manipulation)
 <!-- source: 07_heminegligence.md -->
 
 ### 3.2. Déficits consécutifs à des lésions de l'HD
-<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-12 last=2026-11-27 next=2026-12-12 history=2026-11-13:g, 2026-11-18:g, 2026-11-27:g -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-12 last=2026-12-12 next=2026-12-18 history=2026-11-13:g,2026-12-12:g -->
+<!-- deck: ii_neuro_partie_psycho__3_2_deficits_consecutifs_lesions_hd.md -->
+
+::: {.callout-note}
+Cours largement repris à partir du drive
+:::
+
+Pendant longtemps, on considérait l'hémisphère droit comme mineur et émotionnel.
+En vérité, il est spécialisé dans la cognition spatiale, naviguer un
+environnement 3D. Perception et action sont indssociables. La **cognition
+spatiale** est l'ensemble de capacités ayant un rôle essentiel dans le
+développement/fonctionnement moteur, cognitif, émotionnel et social. Ces
+fonctions sont impliquées dans :
+
+- Contrôle postural et gestuel
+- Interactions sociales
+- Construction des représentations spatiales pour les déplacements, mais aussi
+  dans les apprentissages
 
 #### 3.2.1. Héminégligence
+<!-- deck: i_neuro_partie_psycho__3_2_1_heminegligence.md -->
 
-Pendant longtemps, on considérait l'hémisphère droite comme mineur et
-émotionnel. En vérité, il est spécialisé dans la cognition spatiale, naviguer un
-environnement 3D. Perception et action sont indssociables. Ensemble de capacités
-ayant un rôle essentiel dans le développement/fonctionnement moteur,
-cognitif, émotionnel et social. L'HD n'est donc pas du tout inutile.
+##### Définition
 
 L'**héminégligence** est la négligence de l'espace gauche après lésion droite.
 C'est un trouble de l'utilisation et conscience de l'espace du côté opposé à la
@@ -463,6 +477,8 @@ de manifestations comportementales résultant de l'altération de la conscience
 qu'à le patient de ces perturbations. "*Difficulté à détecter, répondre,
 s'orienter vers des stimuli signifiants, du côté opposé à une lésion cérébrale,
 ne pouvant pas être attribué à un déficit sensoriel ou moteur*"
+
+![](/assets/definition_nsu.png){width=50%}
 
 On décrit différents sous-types selon différents facteurs :
 
@@ -484,24 +500,43 @@ manifestations.
 
 ![](/assets/Pasted image 20261112181601.png)
 
+##### Manifestations
+
+::: {.columns}
+::::: {.column width="67%"}
 Dans les manifestations productives :
 
-- Persévérations
+- Persévérations (répétition inappropriée d'un comportement qui se produit après
+  la fin, ou le changemnet d'une tˆåche, ou en l'absence de stimulation
+  appropriée)
 - **Allochirie** : déplacement du côté de la lésion de la partie de l'objet qui
   aurait du être dessinée du côté contralésionel
+- Hyperschématie : manifestations productives dans l'hémi-espace contralésionnel
+:::::
+
+::::: {.column width="33%"}
+![](/assets/allochirie.png){width=50%}
+:::::
+:::
 
 Types de négligences perceptives et motrices :
 
-- **Négligence visuelle** : l'absence de prise en compte des stimuli visuels de
-  l'espace gauche
-- **Négligence auditive** : patient ne réagit pas à une stimulation sonore ou
-  verbale provenant de l'hémi-espace gauche
+- **Négligence perceptive** : incapacité à réagir ou orienter son attention vers
+  des stimuli sensoriels présentés dans l'hémi-espace contralatéral à lésion
+  cérébral
+  - **Négligence visuelle** : l'absence de prise en compte des stimuli visuels
+    de l'espace gauche
+  - **Négligence auditive** : patient ne réagit pas à une stimulation sonore ou
+    verbale provenant de l'hémi-espace gauche
+  - **Négligence somato-sensorielle** : ignore les stimulations tactiles,
+    thermiques ou doulouerurs. Patient peut commettre des erreurs de
+    localisation des stimulations
 - **Négligence motrice** : sous utilisation de l'hémicorps gauche qui peut mimer
   une hémiparésie ou une hémiplégie
 - **Négligence personnelle ou corporelle** : manque d'exploration ou de
   conscience de la partie contralésionnelle du corps ou de la face
 
-  | Header               | Hémianopsie           | Négligence          |
+  |                      | Hémianopsie           | Négligence          |
   | -------------------- | --------------------- | ------------------- |
   | Déficit              | Sensoriel             | Cognitif            |
   | Atteinte             | Rétinotopique         | Égocentrique        |
@@ -512,10 +547,28 @@ Types de négligences perceptives et motrices :
   | Compensation         | Possible              | Impossible          |
   | Bissection de lignes | biais controlésionnel | biais ipsilésionnel |
 
+La **dyslexie de négligence ou alexie spatiale** est un trouble associé à la NSU
+de représentation spatiale ou de l'attention spatiale se répercutant sur la
+lexique (dépend donc des référentiels). Difficultés rencontrées :
+
+- Difficultés lors de la lecture du texte
+- Difficultés lors de la lecture de mots isolés
+- Erreurs de négligence plus fréquentes pour les non-mots, car les connaissances
+  lexicales peuvent aider pour les mots dégradés
+
+**Agraphie spatiale** : trouble de la représentation sptaiel ou attention bref
+même chose pour activité grapho-motrice.
+
 70% des cas, il y a une comorbidité hémianopsie + négilgence. **Important
 d'apprendre comment les séparer.**
 
-Il y a 3 types de théories pour expliquer le mécansime de ce trouble :
+##### Mécanismes
+
+La principale théorie principale est la **théorie attentionnelle**, que la NSU
+est un défaut de l'**orientation automatique de l'attention**, qui est
+représentée de manière dominante dans l'HD.
+
+Il y a 3 autres types de théories pour expliquer le mécansime de ce trouble :
 
 ![](/assets/theorie_negligence.png)
 
@@ -560,18 +613,49 @@ rééducation neurologique du patient AVC.
 <!-- source: 08_deficits_hd.md -->
 
 #### 3.2.2. Les troubles visuo-spatiaux
-<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-20 last=2026-11-27 next=2026-12-12 history=2026-11-21:g, 2026-11-22:g, 2026-11-27:g -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-20 last=2026-12-12 next=2026-12-18 history=2026-11-21:g,2026-12-12:g -->
+<!-- deck: ii_neuro_partie_psycho__3_2_2_les_troubles_visuo_spatiaux.md -->
 
-FIX: rattraper 15 minutes
+Les **troubles visuo-spatiaux** peuvent être étudiése slelon leurs deux
+versants.
 
-Pariétal postérieur droit très impliqué pour les jugements de blablabla
+1 --- **Versant spatial**, on observera des déficits dans des opérations qui
+impliquent la manipulation ou la compréhension de relations d'ordre spatiale
+portant sur des stimuli visuels. Différent processus peuvent dysfonctionner :
 
-Dans les épreuves visuo-spatiales, on s'attend à un déficit d'identification à
-cause de ??? et on ne s'attend pas à la latéralisation des performances.
+- Problème de traitement des données spatiales
+  - Présenter une image avec des chiffres, puis images avec un point qui
+    correspond à la position d'un des chiffres de l'image précédente
+- Déficit de localisation spatiale
+  - Comptage de points (exploration spatiale et capacité à voir plusieurs
+    éléments en même temps)
+- Déficit de traitement des relations spatiales complexes
+  - Analyse des cubes
+- Perte des notions topographiques
+  - Description de lieux, dessins de plans, etc
+- Déficit en jugement d'orientation spatiale
+  - Jugement d'orientation de lignes : demander a quel chiffre correspond les
+    lignes présentées
+- Déficit des capacités de rotation mentale, perturbation des opérations
+  spatiales
+  - Test de rotation spatiel : indiquer si une figure tournée correspond à la
+    figure de la cible
 
-Effets de précédence locale/globale sont les capacités à identifier petites
-lettres dans grandes lettres et inversement. On va manipuler la congruence. On
-n'est pas sur du tout ou rien, on est sur de l'épuisement.
+2 --- **Versant perceptif**, difficultés perceptifs quand les stimuli visuels
+sont, soit appauvris, soit au contraire, complexifiés.
+
+- Déficit des capacités de synthèse visuelle
+  - Lettres incomplètes, doit lire lettres dégradées à 70%
+  - Figures lacunaires de Rey, on dmeande que donnerait un dessin incomplet s'il
+    était entier
+- Troubles de discrimination perceptive, notamment figure/fond, par déficit de
+  l'intégration globale/locale en une configuration structurée
+  - Épreuve de 15 objets de pillon : identifier le plus d'objets possibles en un
+    temps donné (objets tous mélangés)
+
+![Démerdez vous](/assets/tests_visuo_spatiaux.png){width=70%}
+
+On ne s'attend pas à la latéralisation des performances.
 
 #### 3.2.3. L'acalculie spatiale
 
@@ -580,17 +664,17 @@ Donc surtout les calculs posés.
 
 **Syndrome de Balindt** vient de l'association de 3 symptômes :
 
-- **Simultagnosie** : difficulté à percevoir plusieurs objets en même temps
+- **Simultagnosie** : difficulté à percevoir plusieurs objets en même temps. Il
+  ne peut donc pas apprécier les relations spatiales entre les objets.
 - **Apraxie du regard** : incapacité à orienter volontairement le regard vers un
   stimulus dans le champ périphérique. Errance et ralentissement du regard assez
   caractéristique. **Dissociation automatico-volontaire**. Épuisement.
 - **Ataxie optique** : difficulté ou imprécision de réalisation des gestes
-  perceptuellement guidés
+  perceptuellement guidés. Tâtonnage, utilisation correcte des informations
+  tactiles.
 
 Lésion pariétale postérieure et jonction pariéto-occipitale. Souvent bilatéral,
 peut-être conséquence d'AVC, de dégénérescence.
-
-Évaluation de la simultagnosie : épreuve de la scène là
 
 #### 3.2.4 Les apraxies par lésion droite
 
@@ -604,10 +688,13 @@ primaire. Mais il faut évaluer avant les déficits d'exploration visuelle tels
 que la **NSU (négligence) ou simultagnosie**, qui n'exclue pas le trouble pour
 autant, mais pouvant se confondre.
 
-On évalue par des tâches de dessin copié ou spontané. La manière dont le patient
-fait la construction de son dessin donne des indications sur certains processus.
-Je sais pas si j'ai bien pris la note la. Incapacité à construire une forme
-(dans le plan et dans l'espace).
+Sa prévalence est aussi forte à gauche qu'à droite mais cause des symptômes
+distincts :
+
+- Lésion droite : apraxie par **trouble du traitement de l'espace**, incapacité
+  de construire une forme dans l'espace et le plan
+- Lésion gauche : apraxie constructive liée à un **trouble dysexécutif** :
+  production lente, simplification, relations sptiales préservées
 
 Persévération c'est une perturbation exécutive par excellence, même dans les
 aphasies. La patiente semble pouvoir identifier le visage
