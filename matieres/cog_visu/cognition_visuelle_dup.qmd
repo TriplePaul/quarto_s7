@@ -264,10 +264,12 @@ puis cônes. Se développe par une vision en tunnel puis vision centrale jusqu'�
 cécité. Bilatéral et grande variabilité.
 
 **Glaucome** : pression dans l'œil causé par un manque d'évacuation de l'humeur
-endommage le nerf optique.
+endommage le nerf optique. Cause une perte de la vision périphérique, puis
+centrale, et peut toucher les yeux de manières différentes.
 
 **Cataracte** : opacification pathologique du cristallin qui réduit
-progressivement la vision. Altération de la vision des couleurs.
+progressivement la vision. Altération de la vision des couleurs, diminution de
+la vision de loin, flou, éblouissement facile.
 
 **Rétinopathies diabétiques** : 40% des diabétiques, perte de l'étanchéité des
 capillaires rétiniens, ischémie, donc néovascularisation comme en DMLA causant
