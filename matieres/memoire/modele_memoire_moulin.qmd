@@ -1060,6 +1060,12 @@ Donc l'inhibition peut traverser les catégories, peu importe l'indice. C'est la
 représentation qui est inhibée, et cela se propage selon les caractéristiques
 partagées.
 
+OK EN GROS ça veut dire que :
+
+- Premier modèle : dans la famille fruit, j'inhibe banane parce que j'ai
+  entrainé tomate. Donc si je demande singe comme catégorie,
+- Deuxième modèle : j'inhibe
+
 ::: {.callout-note}
 Pas de lien à faire au modèle intégratif de la mémoire, il n'explique pas ça.
 :::
