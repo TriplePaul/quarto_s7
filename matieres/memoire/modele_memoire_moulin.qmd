@@ -1091,7 +1091,7 @@ envsiager un continuum entre la mémoire implicite et explicite.
 ::: {.callout-note}
 Repris en partie par IA sur la base du cours du drive car j'avais beaucoup
 d'éléments manquants
-::
+:::
 
 La mémoire ne s'éteint jamais : elle est toujours active (systèmes épisodiques
 et autobiographiques toujours en marche). Elle est portée par les **sensations
@@ -1151,14 +1151,10 @@ bouton et noter ces pensées.
   - méthode **« self-caught »** : plusieurs auto-interruptions avec description
     de la pensée.
 
-::: {.columns}
-::::: {.column width="50%"}
+::: {layout-ncol=2}
 ![](/assets/tache_barres_relou_1.png)
-:::::
 
-::::: {.column width="50%"}
 ![](/assets/tache_barre_relou_2.png)
-:::::
 :::
 
 **Résultats** :
