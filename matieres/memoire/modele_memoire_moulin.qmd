@@ -708,18 +708,18 @@ donc un effet systématique du pic de réminiscence. Et ce n'est pas un test de
 mémoire autobiographique. Pareil pour les connaissances de culture générale.
 Pareil si on demande aux gens leurs albums préférés et plein de trucs.
 
-Mais pourquoi ? 5 théories.
+Mais pourquoi ? 5 théories.
 
 - Combinaison des effets de nouveauté et primauté
-- **Explication neuropsychologique** : lié à la maturation du cerveau, on a pas
+- **Explication neuropsychologique** : lié à la maturation du cerveau, on a pas
   de très bonnes de structures de stockage avant 20 ans
-- **Explication d'identité** : la période de pic de réminiscence est importante
+- **Explication d'identité** : la période de pic de réminiscence est importante
   pour la formation du soi. Théorie stadiste pour expliquer le développement de
   la personalité. Et c'est débile
-- **Explication adaptative** : c'est l'âge important pour la reproduction
-- **Approche narrative** : prend en compte le récit de notre vie. Un **script
+- **Explication adaptative** : c'est l'âge important pour la reproduction
+- **Approche narrative** : prend en compte le récit de notre vie. Un **script
   culturel de vie** désigne un ensemble de repères temporels et d'événements de
-  vie socialement partagés (par exemple : tomber amoureux, se marier, avoir un
+  vie socialement partagés (par exemple : tomber amoureux, se marier, avoir un
   enfant), considérés comme typiques et normatifs dans une culture donnée. Ces
   scripts influencent la façon dont nous organisions et rappelons nos souvenirs
   autobiographiques.
@@ -1145,14 +1145,13 @@ on n'a pas de contrôle sur ces souvenirs.
 
 ![](/assets/proprietes_memoire_involontaire.png){width=50%}
 
-**Paradigme expérimental (Schlagman & Kvavilashvili, 2008)** : on recrée la
-situation du journal intime en laboratoire. Des lignes sont présentées à l'écran
-et il faut dire quand des lignes **verticales** apparaissent (la majorité sont
-horizontales). Des phrases apparaissent de temps en temps au milieu des lignes,
-consigne de les ignorer. Si des pensées viennent à l'esprit, appuyer sur un
-bouton et noter ces pensées.
+**Paradigme expérimental** : on recrée la situation du journal intime en
+laboratoire. Des lignes sont présentées à l'écran et il faut dire quand des
+lignes **verticales** apparaissent (la majorité sont horizontales). Des phrases
+apparaissent de temps en temps au milieu des lignes, consigne de les ignorer. Si
+des pensées viennent à l'esprit, appuyer sur un bouton et noter ces pensées.
 
-**Méthodologie (Barzykowski, Ilczuk & Kvavilashvili, 2024)** :
+**Méthodologie** :
 
 - **800 stimuli** : 785 non-cibles (lignes horizontales) et 15 cibles (lignes
   verticales → appuyer sur le bouton rouge) ; chaque diapositive présentée
