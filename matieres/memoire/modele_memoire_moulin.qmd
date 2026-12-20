@@ -1138,7 +1138,7 @@ on n'a pas de contrôle sur ces souvenirs.
   | Système        | Même système que les souvenirs volontaires : seule la récupération est différente                                 |
   | Fonctionnalité | Ils servent à quelque chose, mais ont aussi des effets indésirables (flashbacks, souvenirs intrusifs incontrôlés) |
 
-![](/assets/proprietes_memoire_involontaire.png){width=30%}
+![](/assets/proprietes_memoire_involontaire.png){width=50%}
 
 **Paradigme expérimental (Schlagman & Kvavilashvili, 2008)** : on recrée la
 situation du journal intime en laboratoire. Des lignes sont présentées à l'écran
