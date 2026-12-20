@@ -429,7 +429,7 @@ non linéaires.
 
 On peut compresser l'information par les convolutions des champs récepteurs. Ces
 convolutions sont des matrices de 3x3 qui vont coder des formes primitives, et
-une fois compressé, on fait du pulling pour rassembler les traits utiles pour
+une fois compressé, on fait du pooling pour rassembler les traits utiles pour
 une tâche donnée. On passe de filtres élémentaires à généraux. Et par
 apprentissage, on retrouve des Gabor qui vont eux-mêmes être convolués et pull,
 et on va monter en abstraction vers des vraies figures de nez, visages...
@@ -441,7 +441,7 @@ de Gabor (cellules complexes), puis dans le perceptron multicouche.
 Rosenblatt a fait le premier réseau de neurone artificiel. 80's on passe de
 perceptrons aux perceptrons multicouches, avec l'utilisation de descente du
 gradient avec les dérivées des erreurs. La nouvelle révolution est le couplage
-de perceptrons multicouche et couches convolutions-pulling et ils proposent les
+de perceptrons multicouche et couches convolutions-pooling et ils proposent les
 deep neural network ou DNN.
 
 Conférence NIPS 2012 a montré la puissance du deep learning. On a montré qu'il
@@ -515,7 +515,7 @@ linéaires. C'est toujours mieux.
 aux patrons ou à muller -->
 
 Fonctionnemnet du CNN : on met un vecteur de données, couches
-convolutions-pulling extraient les feautres, et on demande de catégoriser, il va
+convolutions-pooling extraient les feautres, et on demande de catégoriser, il va
 trouver les fonctions comlpexes de relations non linéaires. Ce ne sont pas des
 boîtes noires.
 
@@ -534,7 +534,7 @@ entre un sujet contrôle et TSA.
 
 **Transformeurs** font des multiplications de matrices. C'est utilisé pour le
 langage : on a des plies de mots formant des matrices, et les transformeurs vont
-plutot qu'avoir des ocuches convlutions-pulling, on a des matrices
+plutot qu'avoir des ocuches convlutions-pooling, on a des matrices
 attentionnelles (attentnio multitete) et chaque vecteur va ˆ´tre d´copmse é en
 série query-key-value. C'est toujours des CNN mais l'information est encodée
 d'une autre manière.
