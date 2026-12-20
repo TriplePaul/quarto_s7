@@ -191,7 +191,7 @@ encodage et test favorise les performances.
 ![](/assets/banner_familarite.webp)
 
 ## 1. La familiarité
-<!-- srs : stage=4 ease=2.65 interval=42 lapses=0 created=2026-10-23 last=2026-11-28 next=2027-01-09 history=2026-10-26:e, 2026-10-30:g, 2026-11-10:g, 2026-11-28:g -->
+<!-- srs: stage=4 ease=2.65 interval=42 lapses=0 created=2026-10-23 last=2026-11-28 next=2027-01-09 history=2026-10-26:e, 2026-10-30:g, 2026-11-10:g, 2026-11-28:g -->
 
 ::: {.callout-note}
 Courbes ROC seront probablement à l'examen
@@ -428,8 +428,8 @@ awareness that this feeling of recognition is inappropriate".
 ![](/assets/banner_recollection.webp)
 
 ## 2. La récollection
-<!-- srs : stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-10 last=2026-11-30 next=2026-12-14 history=2026-11-28:g, 2026-11-29:g, 2026-11-30:g -->
-<!-- deck : i_modele_memoire_moulin__2_la_recollection.md -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-10 last=2026-12-17 next=2026-12-23 history=2026-11-28:g,2026-12-17:g -->
+<!-- deck: ii_modele_memoire_moulin__2_la_recollection.md -->
 
 ### 2.1. Contexte théorique
 
@@ -679,7 +679,8 @@ l'hippocampe.
 ![](/assets/banner_memoire_autobiographique.webp)
 
 ## 3. La mémoire autobiographique
-<!-- srs : stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-20 last=2026-11-28 next=2026-12-13 history=2026-11-21:g, 2026-11-22:g, 2026-11-28:g -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-20 last=2026-12-18 next=2026-12-24 history=2026-11-21:g,2026-12-18:g -->
+<!-- deck: i_modele_memoire_moulin__3_la_memoire_autobiographique.md -->
 
 ### 3.1. L'empan de vie et le pic de réminiscence
 
@@ -820,8 +821,8 @@ de tout perdre.
 ![](/assets/banner_metamemoire.webp)
 
 ## 4. La métamémoire
-<!-- srs : stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-23 last=2026-12-06 next=2026-12-12 history=2026-11-28:g,2026-12-06:g -->
-<!-- deck : i_modele_memoire_moulin__4_la_metamemoire.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-23 last=2026-12-16 next=2026-12-31 history=2026-11-28:g,2026-12-06:g,2026-12-16:g -->
+<!-- deck: ii_modele_memoire_moulin__4_la_metamemoire.md -->
 
 ### 4.1. Définitions
 
@@ -985,7 +986,8 @@ jugements métacognitifs utilisent des processus disponibles.
 ![](/assets/banner_inhibition.webp)
 
 ## 5. L'inhibition
-<!-- srs : stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-06 next=2026-12-07 -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-06 last=2026-12-18 next=2026-12-24 history=2026-12-16:g,2026-12-18:g -->
+<!-- deck: ii_modele_memoire_moulin__5_l_inhibition.md -->
 
 ### 5.1. L'oubli
 
@@ -1096,6 +1098,8 @@ liste, il y a donc bien eu un oubli de la première liste.
 ![](/assets/banner_memoires_involontaires.webp)
 
 La mémoire est toujours active, elle est porté par les sensations subjectives.
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-06 last=2026-12-20 next=2026-12-26 history=2026-12-19:g,2026-12-20:g -->
+<!-- deck: iii_modele_memoire_moulin__6_la_memoire_automatique_et_involontaire.md -->
 La fluence joue un rôle très important dans l'attribution de mémoire. On peut
 envsiager un continuum entre la mémoire implicite et explicite.
 

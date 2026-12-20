@@ -516,6 +516,7 @@ de connexions latérales ou d'afférences do cortex. C'est pas le cas des IA je
 crois.
 
 --------------------------------------------------------------------------------
+<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-22 last=2026-11-14 next=2026-12-21 history=2026-09-24:g, 2026-09-28:g, 2026-10-12:g, 2026-11-14:g -->
 
 <!-- source: nouvea_cours omg -->
 

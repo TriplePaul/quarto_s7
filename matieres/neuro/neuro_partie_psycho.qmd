@@ -155,8 +155,8 @@ entraînement des capacités visuelles inconscientes résiduelles.
 <!-- source: 6_aphasies.md -->
 
 ### 3.1. Déficits consécutifs à des lésions de l'HG
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-10-15 last=2026-12-02 next=2026-12-08 history=2026-10-21:g,2026-12-02:g -->
-<!-- deck: i_neuro_partie_psycho__3_1_deficits_consecutifs_lesions_hg.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-10-15 last=2026-12-08 next=2026-12-23 history=2026-10-21:g,2026-12-02:g,2026-12-08:g -->
+<!-- deck: ii_neuro_partie_psycho__3_1_deficits_consecutifs_lesions_hg.md -->
 
 #### 3.1.1. Les aphasies
 
@@ -446,7 +446,7 @@ manipulation)
 <!-- source: 07_heminegligence.md -->
 
 ### 3.2. Déficits consécutifs à des lésions de l'HD
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-12 last=2026-12-12 next=2026-12-18 history=2026-11-13:g,2026-12-12:g -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-12 last=2026-12-18 next=2027-01-02 history=2026-11-13:g,2026-12-12:g,2026-12-18:g -->
 <!-- deck: ii_neuro_partie_psycho__3_2_deficits_consecutifs_lesions_hd.md -->
 
 ::: {.callout-note}
@@ -613,7 +613,7 @@ rééducation neurologique du patient AVC.
 <!-- source: 08_deficits_hd.md -->
 
 #### 3.2.2. Les troubles visuo-spatiaux
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-20 last=2026-12-12 next=2026-12-18 history=2026-11-21:g,2026-12-12:g -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-20 last=2026-12-18 next=2027-01-02 history=2026-11-21:g,2026-12-12:g,2026-12-18:g -->
 <!-- deck: ii_neuro_partie_psycho__3_2_2_les_troubles_visuo_spatiaux.md -->
 
 Les **troubles visuo-spatiaux** peuvent être étudiése slelon leurs deux
@@ -763,8 +763,8 @@ qui pourrait s'expliquer par un biais de verticalité.
 --------------------------------------------------------------------------------
 
 ## 5. Troubles mnésiques
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-07 last=2026-12-09 next=2026-12-15 history=2026-12-08:g,2026-12-09:g -->
-<!-- deck: ii_neuro_partie_psycho__4_troubles_mnesiques.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-12-07 last=2026-12-15 next=2026-12-30 history=2026-12-08:g,2026-12-09:g,2026-12-15:g -->
+<!-- deck: iii_neuro_partie_psycho__4_troubles_mnesiques.md -->
 
 ::: {.callout-note}
 Très recopié du drive (❤️)
@@ -997,7 +997,8 @@ Bien comprendre les modes de récupération.
 <!-- cm11 -->
 
 ## 6. Identification d'objets et agnosies visuelles
-<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-07 next=2026-12-08 -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-07 last=2026-12-17 next=2026-12-23 history=2026-12-16:g,2026-12-17:g -->
+<!-- deck: ii_neuro_partie_psycho__6_identification_d_objets_et_agnosies_visuelles.md -->
 
 La logique de la démarche dans l'investigation des troubles de l'identification
 des objets est parfaitement représentative de la **démarche générale en

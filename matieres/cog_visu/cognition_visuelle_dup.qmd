@@ -6,8 +6,8 @@ toc-depth: 4
 # Partie II - E. Dupierrix
 
 ## Introduction
-<!-- srs : stage=2 ease=2.65 interval=6 lapses=0 created=2026-11-12 last=2026-12-05 next=2026-12-11 history=2026-11-13:e,2026-12-05:g -->
-<!-- deck : i_cognition_visuelle_dup__introduction.md -->
+<!-- srs: stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-12 last=2026-12-12 next=2026-12-28 history=2026-11-13:e,2026-12-05:g,2026-12-12:g -->
+<!-- deck: ii_cognition_visuelle_dup__introduction.md -->
 
 Il y a l'expérience phénoménologique consciente immédiate en 3D, riche,
 détaillée, unifiée, continue. Il y a plusieurs processsus qui produisent cette
@@ -230,7 +230,8 @@ $F = 30 \times AV$.
 ![](/assets/conversion_snellen.png)
 
 #### 2. Les atteints visuelles périphériques et syndrome de Charles Bonnet
-<!-- srs : stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-17 last=2026-11-27 next=2026-12-13 history=2026-11-18:e, 2026-11-21:g, 2026-11-27:g -->
+<!-- srs: stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-17 last=2026-12-19 next=2027-01-04 history=2026-11-18:e,2026-12-13:g,2026-12-19:g -->
+<!-- deck: ii_cognition_visuelle_dup__les_atteints_visuelles_peripheriques.md -->
 
 Ces pathologies ont un impact sur le signal visuel envoyé au cerveau, et on veut
 savoir comment le cortex va s'y adapter et comment le cerveau va changer. (but
@@ -603,7 +604,8 @@ FIN DU COURS REPRIS CORRECTEMENT
 :::
 
 ## Chapitre 2 - Perception des formes, des objets et des scènes
-<!-- srs : stage=1 ease=2.50 interval=1 lapses=0 created=2026-11-24 last=2026-12-05 next=2026-12-06 history=2026-12-05:g -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-24 last=2026-12-19 next=2027-01-03 history=2026-12-05:g,2026-12-13:g,2026-12-19:g -->
+<!-- deck: i_cognition_visuelle_dup__chapitre_2_perception_des_formes_des_objets.md -->
 
 ::: {.callout-tip title="Objectifs pédagogiques"}
 - Comprendre les **contraintes biologiques** du traitement cortical du signal
@@ -718,7 +720,8 @@ passer par la voie ventrale.
 Maintenant, on va voir des limites des arguments présentés précédemment.
 
 ##### 2.3. Arguments expérimentaux chez le sujet sain
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-01 last=2026-12-13 next=2026-12-19 history=2026-12-05:g,2026-12-13:g -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-12-01 last=2026-12-19 next=2027-01-03 history=2026-12-05:g,2026-12-13:g,2026-12-19:g -->
+<!-- deck: i_cognition_visuelle_dup__2_3_arguments_experimentaux_chez_le_sujet.md -->
 
 ::: {.columns}
 ::::: {.column width="67%"}
@@ -809,7 +812,8 @@ mis en œuvre restent en commun.
 <!-- CM9 -->
 
 #### 3. Modularité du traitement visuel : des aires/modules spécialisées
-<!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-13 next=2026-12-14 -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-13 last=2026-12-17 next=2026-12-23 history=2026-12-16:g,2026-12-17:g -->
+<!-- deck: i_cognition_visuelle_dup__3_modularite_du_traitement_visuel.md -->
 
 ##### 3.1. V2 et la ségrégation figure/fond
 

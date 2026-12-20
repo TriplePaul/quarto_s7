@@ -16,7 +16,8 @@ ne cherche pas a enseigner des savoirs, qui sont trop changeants, mais du
 savoir-faire. Pour comprendre le domaine il faut comprendre ses enjeux.
 
 ## 1. Rôle et nature des modèles en Psychologie Cognitive
-<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-09 last=2026-11-10 next=2026-12-18 history=2026-09-11:g, 2026-09-15:g, 2026-09-29:g, 2026-11-10:g -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-09-09 last=2026-12-18 next=2026-12-24 history=2026-09-11:g,2026-12-18:g -->
+<!-- deck: ii_modele_memoire_cours__1_role_et_nature_des_modeles_en_psychologie.md -->
 
 ### 1.1. Quelles contraintes pour un modèle de la mémoire ?
 
@@ -270,7 +271,8 @@ création de nouveaux lien en mémoire sémantique plutôt que de nouvelles
 connaissances.
 
 ## 2. Comment faire appel à la mémoire ?
-<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-16 last=2026-11-11 next=2026-12-19 history=2026-09-17:g, 2026-09-22:g, 2026-10-06:g, 2026-11-11:g -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-09-16 last=2026-12-19 next=2026-12-25 history=2026-09-17:g,2026-12-19:g -->
+<!-- deck: i_modele_memoire_cours__2_comment_faire_appel_a_la_memoire.md -->
 
 ### 2.1. Le point de vue de l'expérimentateur : direct/indirect
 
@@ -1109,7 +1111,7 @@ unités de reconnaissance, mais alors, d'où pourrait venir la familiarité ?
 <!-- td5 -->
 
 ## 4. Sortir la familiarité des représentations avec les modèles de fluence
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-24 last=2026-12-03 next=2026-12-09 history=2026-12-01:g,2026-12-03:g -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-24 last=2026-12-14 next=2026-12-29 history=2026-12-01:g,2026-12-03:g,2026-12-14:g -->
 
 > Examen : à la fin du TD, il met à la fois le contenu du cours et un sujet type
 > examen pour pouvoir s'entraîner. On aura ptet une question sur la fluence, il
