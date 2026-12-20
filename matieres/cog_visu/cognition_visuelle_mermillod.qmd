@@ -137,12 +137,12 @@ $$
 $$
 
 On prend la variance des pixels de l'image qu'on diminue par la moyenne de
-l'image, qui donne le contrate moyen dans une image. On peut aussi le faire pour
-tous les canaux de couleur.
+l'image, qui donne le contraste moyen dans une image. On peut aussi le faire
+pour tous les canaux de couleur.
 
-Notre système perceptifs à d'autres caractérisitques qui lie le système visuel
-au contrate (je crois ?). On a une zone optimale pour l'acuité, vers 7 cycles
-par degré (alors que notre max est de 60 c/degrés).
+Notre système perceptif à d'autres caractéristiques qui lie le système visuel au
+contraste (je crois ?). On a une zone optimale pour l'acuité, vers 7 cycles par
+degré (alors que notre max est de 60 c/degrés).
 
 L'image suivante est la **contrast sensitivity function** et décrit une
 différence d'acuité qui dépend de l'excentricité. Celle-là est pour la vision
@@ -354,86 +354,111 @@ orientées avec une fréquence spatiales préférentielles.
 
 Gabor est définie par une sinusoïde (fréquence et orientation) et une gaussienne
 (zone de réception dans un petit espace local). Soit "quelle fréquence à quel
-angle", et "où". Ça modélise bien le pooling car les cellules de V1 regroupenent
+angle", et "où". Ça modélise bien le pooling car les cellules de V1 regroupement
 plusieurs centres récepteurs qui forment un "filtre allongé", sélectif à une
-orientation car est dans une direction partiuclière et fréquence car la distance
-entre zones ON et OFF détermine la largeur de la barre qu'il peut détacher.
+orientation, car est dans une direction particulière et fréquence, car la
+distance entre zones ON et OFF détermine la largeur de la barre qu'il peut
+détacher.
 
 ![test](/assets/Pasted image 20260915114154.png){width=60%}
 
-Il se déroule ensuite un nouveau processus dans pooling dans V1 qui récupère
-pusieurs cellules simples codant pour la mˆ´me fréquence spatiale et orientation
-à différnetes parties du champs visuel. Cela donne une **cellule complexe**
-codant indépendamennt de la position : c'est pour ça que le spectre de phase
-n'est pas si important.
+![Cellules simples je crois ?](/assets/transition_gabor.png){width=90%}
 
-> TODO: mais dcp qu'est-ce qui code la sinusoïde ? si chaque sinusoïde est pas
-> sur la même phase comment on peut coder des gabor ?
+<!-- > TODO: mais dcp qu'est-ce qui code la sinusoïde ? si chaque sinusoïde est pas -->
+<!-- > sur la même phase comment on peut coder des gabor ? -->
 
-Ça nous arrange car, quand on faisait des IA à l'époque, c'étrait très couteux
-de faire des convolutions sur toute une image.
+Les **cellules simples** de V1 codent pour des orientations préférentielles,
+pour une bande de fréquence données, à un endroit précis du champ visuel. Il se
+déroule ensuite un nouveau processus dans pooling dans V1 qui récupère plusieurs
+cellules simples codant pour la même fréquence spatiale et orientation à
+d'afférentes parties du champ visuel. Cela donne une **cellule complexe** codant
+indépendamment de la position : c'est pour ça que le spectre de phase n'est pas
+si important.
 
-Rosenblat découvre le perceptron, avec règle de Hebb, et un gars plus tard
-perceptron multicouche qui fonctionne avec de l'information
+Multiplier les Gabor avec un spectre d'amplitude sur le domaine de fourier
+permet donc de simuler les cellules complexes de V1 car il permet de s'abstraire
+du spectre de phase. V1 est organisé en différentes hypercolonnes, suivant la
+rétinotopie. Ces colonnes sont spécifiques à des orientations et fréquentiels
+spatiales, ont une dominance oculaire. Ce système **est très efficace en
+reconnaissance d'objets** mais n'est pas utilisé en IA (on sait pas pourquoi
+lol).
+
+Pourtant, ces mêmes principes (filtres orientés puis pooling) sont au cœur des
+réseaux de neurones convolutifs. Pour faire le lien, deux briques à distinguer :
+
+- **Perceptron** (Rosenblatt, 1958) : le premier réseau de neurones artificiel,
+  une unité qui somme ses entrées pondérées puis applique une non-linéarité
+  (seuil), avec des poids ajustés par une règle de type hebbien. Il ne sépare
+  que des problèmes linéairement séparables.
+- **Perceptron multicouche** (MLP, années 80) : des couches de perceptrons
+  empilées, entraînées par descente du gradient (rétropropagation de l'erreur),
+  ce qui permet d'apprendre des fonctions non linéaires grâce au remplacement de
+  la loi hebbienne par cette descente de gradient.
+
+Les **CNN** (convolutional neural networks) reprennent l'architecture de V1 :
+des **filtres de convolution** (petites matrices qui codent des formes
+primitives comme des barres orientées) alternés avec du **pooling** (on résume
+une petite zone par sa réponse la plus forte, ce qui rend la détection
+indépendante de la position exacte, comme les cellules complexes). Ces couches
+convolution-pooling compressent l'information avant de la donner aux perceptrons
+multicouches.
+
+![De V1 au Perceptron](../../assets/v1_to_perceptron.png){width=70%}
+
+![Perceptron Multicouche](/assets/perceptron_multicouche.png){width=70%}
+
+Un perceptron seul (une seule couche) n'a pas de convolutions : il reçoit
+directement un vecteur plat et le transforme en une sortie par somme pondérée +
+seuil. Ce sont les CNN qui introduisent les couches convolution-pooling
+**avant** les couches denses du MLP.
+
+::: {.callout-note title="Explications bonus IA" collapse=true}
+Concrètement, ce que contient une couche **convolution-pooling** et comment elle
+transforme l'image avant les perceptrons :
+
+- **Couche de convolution** : composée de $k$ **filtres** (ou noyaux), chacun
+  une petite matrice de poids apprenables (ex. 3×3). On pose le filtre sur
+  chaque position de l'image, on multiplie terme à terme avec les pixels
+  recouverts, on somme, on ajoute un biais et on applique une non-linéarité
+  (ReLU) : cette valeur forme un pixel de la **carte d'activation** du filtre.
+  $k$ filtres produisent donc $k$ cartes. Un même filtre garde ses poids partout
+  (**partage de poids**) : il détecte le même motif (barre orientée, coin,
+  texture) à toutes les positions, avec beaucoup moins de paramètres qu'une
+  couche dense qui relierait chaque pixel à chaque neurone.
+- **Couche de pooling** : sans poids, juste une fenêtre (ex. 2×2) et une
+  opération (max ou moyenne) glissées sur chaque carte. On garde la plus forte
+  activation de chaque fenêtre : la carte est réduite (ex. 224×224 → 112×112),
+  et une réponse décalée de quelques pixels donne la même valeur en sortie →
+  **invariance à la position**, comme les cellules complexes de V1.
+- **Enchaînement** : image d'entrée → [conv → ReLU → pooling] répété (les cartes
+  deviennent plus petites mais plus nombreuses : des pixels aux traits, puis aux
+  formes) → **aplatissement** (*flatten*) des cartes en un vecteur → **couches
+  du perceptron multicouche** (chaque neurone relié à tous les précédents,
+  matrice de poids pleine) → sortie (ex. probabilité par classe). Chaque couche
+  ne voit que la sortie de la précédente, et filtres comme poids du MLP sont
+  appris par descente du gradient.
+
+![Exemple de pooling "max"](/assets/pooling_max.png){width=60%}
+:::
+
+Pourquoi si tard ? Parce que convoluer un filtre sur toute une image était très
+coûteux en calcul : d'où l'idée de filtres locaux suivis d'un pooling, qui
+compressent l'information au fur et à mesure.
 
 <!-- source: 3_cog_visuelle.md -->
 
-Preuves mathématiques sont arrivées en 2018 pour montrer que modèles convolutifs
-sont insensibles à la phase, bien après les CNN qui l'ont fait, donc on a eu les
-modèles bio-inspirés avant les mathématiques.
+Les Preuves mathématiques sont arrivées en 2018 pour montrer que modèles
+convolutifs sont insensibles à la phase, bien après les CNN qui l'ont fait, donc
+on a eu les modèles bio-inspirés avant les mathématiques.
 
-Dans V1 (organisation rétinotopique) information de couleur se situe dans les
-blobs. Attention aux panneaux d'incendie. Le vélo, c'est très bien quand on est
-en ville.
-
-## Chapitre 2 --- Après V1 : processus de cognition visuelle
-<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-22 last=2026-11-14 next=2026-12-21 history=2026-09-24:g, 2026-09-28:g, 2026-10-12:g, 2026-11-14:g -->
-
-### 1. Le modèle double-voie
-
-Vision est un quart du cortex.
-
-![](/assets/Pasted image 20260922113003.png){width=80%}
-
-Dans le cortex inféro-temporal, on a des neurones qui sont sensibles à des
-formes spécifiques, comme des étoiles avec beaucoup d'angles. On découvre même
-des neurones **category-specific**, spécifiques à la catégorie de stimulus
-chaise. C'est-à-dire un neurone chaise. Mais c'est tout à fait envisageable avec
-une vision distribuée de la cognition. Ceux-ci sont indépendants de la position
-grâce au processus de convolution-pooling qui augment processus d'abstraction.
-On observe aussi une invariance à la taille, Quelle que soit la distance, on est
-capables de coder pour l'objet, ainsi qu'aux caractéristiques de surface.
-
-Conclusions :
-
-- Les cellules répondent à des fautes ou catégories, mais il n'y a pas de
-  cellules grand-mère
-- Diverses propriétés d'invariance observée
-- Organisation en champs récepteurs/pooling similaire aux processus à l'œuvre
-  dans le deeping learning
-
-Quand on donne une scène naturelle à un CNN, il fait toujours des Gabor à partir
-des stimulus dans les premières couches. Mais qu'est-ce qu'une convolution ?
-
-<!-- source: 4_cog_visuelle.md -->
-
-Histoire des IA
-
-<!-- FIX: je ne sais pas où inclure cette partie, rien dans le plan ne parle
-d'IA explicitement -->
-
-On a remplacé loi hebbienne par loi de descente du gradient, qui optimise
-l'apprentissage et permet de trouver de fonctions non-linéaires, qui limitait
-avant le premier perceptron. Toute la puissance de l'IA est de créer des modèles
-non linéaires.
-
-On peut compresser l'information par les convolutions des champs récepteurs. Ces
-convolutions sont des matrices de 3x3 qui vont coder des formes primitives, et
-une fois compressé, on fait du pooling pour rassembler les traits utiles pour
-une tâche donnée. On passe de filtres élémentaires à généraux. Et par
-apprentissage, on retrouve des Gabor qui vont eux-mêmes être convolués et pull,
-et on va monter en abstraction vers des vraies figures de nez, visages...
-L'information n'est pas pour autant localisée, on reste distribué.
+Dans dans l'exmple de la **reconnaissance de visages** : On peut compresser
+l'information par les convolutions des champs récepteurs. Ces convolutions sont
+des matrices de 3x3 qui vont coder des formes primitives, et une fois compressé,
+on fait du pooling pour rassembler les traits utiles pour une tâche donnée. On
+passe de filtres élémentaires à généraux. Et par apprentissage, on retrouve des
+Gabor qui vont eux-mêmes être convolués et pull, et on va monter en abstraction
+vers des vraies figures de nez, visages... L'information n'est pas pour autant
+localisée, on reste distribué.
 
 Dans des premiers modèles d'IA, on passe de transformation de Fourier, à filtres
 de Gabor (cellules complexes), puis dans le perceptron multicouche.
@@ -442,29 +467,29 @@ Rosenblatt a fait le premier réseau de neurone artificiel. 80's on passe de
 perceptrons aux perceptrons multicouches, avec l'utilisation de descente du
 gradient avec les dérivées des erreurs. La nouvelle révolution est le couplage
 de perceptrons multicouche et couches convolutions-pooling et ils proposent les
-deep neural network ou DNN.
+**deep neural network ou DNN**.
 
 Conférence NIPS 2012 a montré la puissance du deep learning. On a montré qu'il
 fallait just des données à ces systèmes pour apprendre, ils sont donc allés voir
 Google. 3 grands facteurs de la révolution :
 
-- Marketing avec rebranding en "deep learning" de ce qui existe depuis les
+- Marketing avec rebranding en "**deep learning**" de ce qui existe depuis les
   années 80
 - Grosses bases de données
 - Cartes graphiques
 
-Les transformeurs sont des multiplications de matrices, appelées couches
-attentionnelles, on prend des séquences de mots appelés tokens qu'on multiplie
-en matrices de covariance de données d'entrée. C'est ce qu'apprend le perceptron
-multicouche qui capte des relations à longue distance.
+Les **transformeurs** sont des multiplications de matrices, appelées **couches
+attentionnelles**, on prend des séquences de mots appelés **tokens** qu'on
+multiplie en matrices de covariance de données d'entrée. C'est ce qu'apprend le
+perceptron multicouche qui capte des **relations à longue distance**.
 
 On s'est ensuite intéressé à dépasser l'imitation de la perception et passer à
 l'intelligence humaine. On le faisait avec plein de jeux vidéos, puis échecs et
 go, qu'on ne pensait pas pouvoir se faire battre, car trop de possibilités. On
-va utiliser des algorithmes génétiques, ils font des cycles d'apprentissage sur
-les meilleurs et meilleurs modèles, et puis ça réussit. On a confronté ce modèle
-à Stockfish qui lui explore juste toutes les possibilités avec force brute de
-computation.
+va utiliser des **algorithmes génétiques**, ils font des cycles d'apprentissage
+sur les meilleurs et meilleurs modèles, et puis ça réussit. On a confronté ce
+modèle à Stockfish qui lui explore juste toutes les possibilités avec force
+brute de computation.
 
 Mais la vraie vie est différente que les échecs, on a fait jouer des **réseaux
 de neurones à StarCraft, le jeu de la vie humaine.** From scratch, il se fait
