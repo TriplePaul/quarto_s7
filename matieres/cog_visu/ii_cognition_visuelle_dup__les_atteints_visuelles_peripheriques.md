@@ -18,7 +18,9 @@ l'information
 
 2 - _Quel est le mécanisme de la DMLA ?_
 
-<!-- TEST:  -->
+La DMLA est causée par une dégénéresecnece des cellules de la macula, ce qui
+cause des distortions des lignes surtout les lignes droites, tâche cnetrale
+noire ou grise, baisse d'acuité, perte en vision centrale
 
 La DMLA est causée par une dégénérscence des cellules de la macula, qui va
 causer un blanchissement de la vision je crois ? Non c'est une perte de la
@@ -75,7 +77,8 @@ lésion qui cause des hallucainations
 
 13 - _Par quel mécanisme explique-t-on le syndrome de Charles Bonnet ?_
 
-<!-- TEST:  -->
+Rétro-injections sur V1 des aires supérieures qui deviennent plus excitables par
+le manque de stimulation
 
 Rétro-injection sur V1 des aires devenues plus facilement excitables par le
 manque de stimulation

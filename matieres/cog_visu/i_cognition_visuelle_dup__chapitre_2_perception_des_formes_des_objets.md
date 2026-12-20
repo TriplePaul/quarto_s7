@@ -40,7 +40,8 @@ convergence
 
 6 - _Quelle difficulté d'intégration subsiste dans la hiérarchie visuelle ?_
 
-<!-- TEST:  -->
+Comment est-ce que des signaux diff´rents deviennent une pereption unifiée ? Non
+c'est l'intégration de mouvements locaux en formes globables
 
 La dans hiérarchie visuelle, on a comme difficulté d'intégration l'intégration
 de mouvements locaux en formes globales

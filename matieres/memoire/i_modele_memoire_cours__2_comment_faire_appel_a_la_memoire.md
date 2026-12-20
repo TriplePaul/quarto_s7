@@ -73,7 +73,9 @@ En recrutant parfois chaque type de mémiore
 
 13 - _Pourquoi la reconnaissance d'occurrence n'est-elle pas une tâche pure ?_
 
-<!-- TEST:  -->
+La reconnaissance d'occurence n'est pas uen tâche pure car on peut s'aider de la
+mémoire épisodique pour nous rappeler la phase d'apprentissage. On n eput odnc
+pas purement explorer la mémoire implicite.
 
 Car elle peut faire intervenir la mémoire explicite à cause de sa phase
 d'apprentissage. On ne peut donc pas explorer purement que la mémoire implicite
@@ -89,7 +91,7 @@ Car ils ne font jamais recours à la mémoire explicite dans les tests indirects
 
 16 - _Quelles contraintes s'appliquent aux tests indirects ?_
 
-<!-- TEST:  -->
+Les tests indidrets doivent à la fois être super rapides à faire et simples.
 
 Ils doivent être faits extrêmement rapidement car les procesuss explcites
 prennent du temps, et la facilité
@@ -97,7 +99,9 @@ prennent du temps, et la facilité
 17 - _Que peut-on réellement conclure sur le caractère implicite ou explicite
 d'une tâche ?_
 
-<!-- TEST:  -->
+On ne peut pas conclure sur les utilisations de la mémiore dans uen tˆåche,
+simplement qu'elle est direteo u indrecte, et que ces tâches sont plus ou moins
+résolues par les mémiores implicites et explicites
 
 Il n'y a pas de correspondance stricte entre direct/indirect et les formes de
 mémiore recrutées. Les tâches peuvent être résolues plus ou moins par les
