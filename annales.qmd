@@ -8,6 +8,8 @@ toc-depth: 3
 Sujets d'examens retranscrits pour l'anonymat
 :::
 
+--------------------------------------------------------------------------------
+
 ## Traitement de données (2024-2025)
 
 M1 -- Psychologie -- (tous parcours)\
@@ -318,6 +320,8 @@ observer dans le jeu de données).
 - **C** 840
 - **D** Aucune de ces réponses n'est correcte.
 
+--------------------------------------------------------------------------------
+
 ## Cognition visuelle (2025-2026)
 
 2025-2026 -- Master 1 de psychologie\
@@ -442,6 +446,8 @@ patients ? Justifiez clairement vos réponses en vous appuyant sur les
 connaissances vues en cours (en détaillant les voies visuelles impliquées et/ou
 le modèle auquel vous faites référence).
 
+--------------------------------------------------------------------------------
+
 ## Développement cognitif et apprentissage (2025-2026)
 
 Année 2025-2026 -- Master 1 de Psychologie\
@@ -514,6 +520,8 @@ d'interaction groupes x périodes pour les différentes mesures.
    partir des différents codes (symboliques, non symboliques et mixtes), et sur
    quel modèle théorique s'appuient ces codes.
 6) Commentez les résultats de l'expérience.
+
+--------------------------------------------------------------------------------
 
 ## Développement cognitif et apprentissage (2023-2024)
 
@@ -626,6 +634,8 @@ Dans l'acquisition des compétences numériques, il arrive que les enfants
 commencent par apprendre par cœur ou par imitation sans vraiment comprendre la
 signification. Pour deux compétences numériques vues en cours, vous expliquerez
 en quoi ce peut être le cas.
+
+--------------------------------------------------------------------------------
 
 ## Neurologie et neuropsychologie (2025-2026)
 
