@@ -106,14 +106,14 @@ Mais plus on a de patients plus on peut être sûrs de nous, donc $n$ ou
 dépend aussi de la composition de notre échantillon, c'est ici que les
 statistiques sont importantes. On peut donc combiner $s$ et $n$ pour donner le
 $se$ qui nous dit "est-ce que l'effet des variables peut vraiment être beaucoup
-plus fort ou faible" ??? > TODO: voir docs en ligne
+plus fort ou faible" ??? > todo: voir docs en ligne
 
 $$se = \frac{s}{\sqrt{n}}$$
 
 C'est le $sd$ de la moyenne. Il est préférable de minimiser $s$ car le
 dénominateur est une racine carrée et est bien plus dur a contrôler.
 
-Et on combine tout dans le t-test qui > TODO: dire pourquoi
+Et on combine tout dans le t-test qui > todo: dire pourquoi
 
 $$t = \frac{b}{se} = d\sqrt{n}$$
 
@@ -175,7 +175,7 @@ explicative et expliquée et on veut savoir la dépendance de ces variables. coh
 a fait la fiabilité $\kappa$ et la taille d'effet $d$ ainsi que puissance et
 méta analyse.
 
-> TODO: dans le diapo histoire de maths truc politique
+> todo: dans le diapo histoire de maths truc politique
 
 ---
 
@@ -183,7 +183,7 @@ méta analyse.
 
 # CM2 Stats
 
-> TODO: peser à faire le contrôle continu
+> todo: peser à faire le contrôle continu
 
 La taille de la patate représente la variance de la variable qui lui est propre.
 Dans le cas où la VI n'a aucun effet sur la VD, alors la distribution de Y ne va
@@ -251,7 +251,7 @@ $b_1 = 0$. Sur quoi se baser notre raisonemnet, et comment s'y prendre ?
 - Focus sur la pente : $b_1 \neq 0$ ? -> $d$ de Cohen et $t$-test
 - Focus sur les résidu : $SCE_{H1} < SCE_{H0}$ ? -> $R^2$ et $F$-test
 
-FIX: faire diapo $R^2$
+fix: faire diapo $R^2$
 
 RMSE trop compliqué pour nous pour l'instant je crois ? Mais $R^2$ est que
 descriptif donc le $F$ de fisher est la version inférentielle : "Quelle est
