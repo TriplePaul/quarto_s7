@@ -481,7 +481,7 @@ window.Quarto = {
   <li><a href="#chapitre-2-après-v1-processus-de-cognition-visuelle" id="toc-chapitre-2-après-v1-processus-de-cognition-visuelle" class="nav-link" data-scroll-target="#chapitre-2-après-v1-processus-de-cognition-visuelle">Chapitre 2 — Après V1&nbsp;: processus de cognition visuelle</a>
   <ul class="collapse">
   <li><a href="#la-voie-ventrale" id="toc-la-voie-ventrale" class="nav-link" data-scroll-target="#la-voie-ventrale">1. La voie ventrale</a></li>
-  <li><a href="#la-voie-ventrale-1" id="toc-la-voie-ventrale-1" class="nav-link" data-scroll-target="#la-voie-ventrale-1">2. La voie ventrale</a></li>
+  <li><a href="#la-voie-dorsale" id="toc-la-voie-dorsale" class="nav-link" data-scroll-target="#la-voie-dorsale">2. La voie dorsale</a></li>
   <li><a href="#introduction-au-binding" id="toc-introduction-au-binding" class="nav-link" data-scroll-target="#introduction-au-binding">3. Introduction au binding</a></li>
   </ul></li>
   <li><a href="#chapitre-3-modèles-intégratifs-de-cognition-visuelle" id="toc-chapitre-3-modèles-intégratifs-de-cognition-visuelle" class="nav-link" data-scroll-target="#chapitre-3-modèles-intégratifs-de-cognition-visuelle">Chapitre 3 — Modèles intégratifs de cognition visuelle</a>
@@ -792,7 +792,8 @@ window.Quarto = {
 </section>
 <section id="chapitre-2-après-v1-processus-de-cognition-visuelle" class="level2">
 <h2 class="anchored" data-anchor-id="chapitre-2-après-v1-processus-de-cognition-visuelle">Chapitre 2 — Après V1&nbsp;: processus de cognition visuelle</h2>
-<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-22 last=2026-11-14 next=2026-12-21 history=2026-09-24:g, 2026-09-28:g, 2026-10-12:g, 2026-11-14:g -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-09-22 last=2026-12-21 next=2026-12-27 history=2026-09-24:g,2026-12-21:g -->
+<!-- deck: i_cognition_visuelle_mermillod__1_la_voie_ventrale.md -->
 <p>Vision est un quart du cortex.</p>
 <p><img src="../../assets/Pasted image 20260922113003.png" class="img-fluid" style="width:80.0%"></p>
 <section id="la-voie-ventrale" class="level3">
@@ -800,7 +801,7 @@ window.Quarto = {
 <p>Dans le cortex inféro-temporal, on a des neurones qui sont sensibles à des formes spécifiques, comme des étoiles avec beaucoup d’angles. On découvre même des neurones <strong>category-specific</strong>, spécifiques à la catégorie de stimulus chaise. C’est-à-dire un neurone chaise. Mais c’est tout à fait envisageable avec une vision distribuée de la cognition. Ceux-ci sont indépendants de la position grâce au processus de convolution-pooling qui augment processus d’abstraction. On observe aussi une invariance à la taille, Quelle que soit la distance, on est capables de coder pour l’objet, ainsi qu’aux caractéristiques de surface.</p>
 <p>Conclusions :</p>
 <ul>
-<li>Les cellules répondent à des fautes ou catégories, mais il n’y a pas de cellules grand-mère</li>
+<li>Les cellules répondent à des formes ou catégories, mais il n’y a pas de cellules grand-mère</li>
 <li>Diverses propriétés d’invariance observée</li>
 <li>Organisation en champs récepteurs/pooling similaire aux processus à l’œuvre dans le deeping learning</li>
 </ul>
@@ -820,10 +821,11 @@ aux patrons ou à muller -->
 <!-- note pour ia qui fait des flashcards : les exemples d'applications sont peu
 importante, c'est les idées conceptuelles du cours qui le son -->
 <p>C’est hyper efficace pour faire du brain-decoding pour analyse de l’activité EEG. On peut faire de l’ECoG pour faire du pilotage d’exosquelettes. On peut aussi l’utiliser pour mesurer la plasticité cérébrale, ce qui permet d’étudier le super-aging, et identifier les facteurs qui permettent d’y parvenir. Frugalité on en a besoin, c’est des données personnelles, et pour piloter un exosquelette, il faut que les ia soient implantées, donc il faut limiter la consommation d’énergie sinon ça prend beaucoup trop.</p>
-<!-- FIX: revoir ces titres -->
 </section>
-<section id="la-voie-ventrale-1" class="level3">
-<h3 class="anchored" data-anchor-id="la-voie-ventrale-1">2. La voie ventrale</h3>
+<section id="la-voie-dorsale" class="level3">
+<h3 class="anchored" data-anchor-id="la-voie-dorsale">2. La voie dorsale</h3>
+<!-- srs: stage=1 ease=2.50 interval=1 lapses=0 created=2026-12-21 last=2026-12-21 next=2026-12-22 history=2026-12-21:g -->
+<!-- deck: i_cognition_visuelle_mermillod__2_la_voie_dorsale.md -->
 <!-- vision des couleurs puis voie dorsale ? -->
 <p>3 types de cônes, répartis dans des endroits différents dans la rétine. On a tous des matrices différentes de ceux-ci. Pourtant on voit tous la même chose. C’est grâce au démosaïçage, que font notamment les appareils photos (qui sont aussi des échantillonneurs discrets). Beaucoup de travaux montrent qu’avoir des localisations aléatoires des cônes limite la création d’artefacts dus à la répartition systématique qu’on a sur les appareils photos. En s’inspirant des CNN, on arrive à reproduire un système de démosaïçage universal qui marche sur n’importe quelle rétine.</p>
 <p>Dans V5, ou MT, il y a des neurones qui sont sensibles à des “flux visuels” donc des éléments qui se dirigent dans le même sens. La destruction de MT chez les singe fait énormément augmenter le seuil de cohérence nécessaire à détecter du mouvement. En remontant encore plus la chaîne de traitement dans le STS, on sait détecter des mouvements plus complexes : en partant de la cohérence de MT, des neurones sont capables de détecters des mouvements complexes comme la marche.</p>
@@ -869,13 +871,13 @@ du contenu à proprement parler, qu'il reste donc à faire
 </figure>
 </div>
 <p>Différences d’activités du cortex au fil du temps entre essais où les stimuli sont reconnus et ceux où ils ne le sont pas (donnés de MEG)&nbsp;:</p>
-<p><img src="../../assets/meg_bar.png" class="img-fluid" style="width:90.0%"></p>
+<p><img src="../../assets/meg_bar.png" class="img-fluid" style="width:60.0%"></p>
 <ul>
 <li>130ms : activité normale, dont activité orbitofrontale</li>
-<li>180ms : Syncrhonisation de phase entre cortex OF et IF</li>
+<li>180ms : Syncrhonisation de phase entre cortex OF et IT</li>
 <li>215ms : Reconnaissance consciente du stimulus</li>
 </ul>
-<p>Kauffmann et al.&nbsp;ont testé en IRMf et retrouvent activité orbitofrontale activée à peu près en même temps. Par DCM, un test statistique bayésien qui décide ce qui est le plus probable (Grandchamps est le boss de ça au LPNC). C’est étonnant, car OF est plutôt lié à l’identification des émotions. Donc pourquoi l’oribofrontal ? Ça serait car les <strong>circuits de prédictions</strong> seraient mis en œuvre pour des stmiuli émotionnels.</p>
+<p>Kauffmann et al.&nbsp;ont testé en IRMf et retrouvent activité orbitofrontale activée à peu près en même temps. Par DCM, un test statistique bayésien qui décide ce qui est le plus probable (Grandchamps est le boss de ça au LPNC). C’est étonnant, car OF est plutôt lié à l’identification des émotions. Donc pourquoi l’oribofrontal ? Ça serait car les <strong>circuits de prédictions</strong> seraient mis en œuvre pour des stmiuli émotionnels, et ces prédictions seraient utilisées dans la tâche.</p>
 <p>Mais à quoi ça sert ? Les CNN fonctionnent très bien sur la base de processus uniquement bottom-up, et ils peuvent même être plus performants en étant beacoup plus simples. On répond que le but d’un organisme c’est de survivre, on est donc une machine à <strong>générer des prédictions</strong>. Il faudrait donc montrer que ces circuits de prédictions sont utiles pour désambiguiser les stimuli. On a utilisé des vidéos d’émotions, donc stimuli subtils, pour prédire les émotions grâce à des CNN. On a utilisé les visages d’Ekman qui vont du neutre à plusieurs émotions.</p>
 <p>On utilise des neurones de prédictinos et 6 de classifications qui doivent prédire l’émotion qui va arriver. On a construit un noveau CNN appelé <strong>Simple Reccurent Network</strong> (SRN) inspiré par le modèle de Bar, qui simule top-down et séries temporelles qui réinjecte couche d’entré sur jsp quoi effet boule de neige. Sur la couche cachée copie de ce qu’il y avait a t-1 sur t.</p>
 <p><img src="../../assets/test_modeles_merm.png" class="img-fluid" style="width:90.0%"></p>
@@ -898,29 +900,76 @@ du contenu à proprement parler, qu'il reste donc à faire
 <section id="perception-visuelle-et-émotions" class="level3">
 <h3 class="anchored" data-anchor-id="perception-visuelle-et-émotions">3. Perception visuelle et émotions</h3>
 <p>Une primauté de l’émotion sur la cognition ? Est-ce que l’émotion peut être lpus rapide de la reconnaissance visuelle consciente ?</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../../assets/ldeoux_vs_classique.png" class="img-fluid figure-img" style="width:90.0%"></p>
-<figcaption>Modèle classique vs.&nbsp;Ledoux</figcaption>
-</figure>
-</div>
+<p><img src="../../assets/ldeoux_vs_classique.png" class="img-fluid" style="width:90.0%"></p>
 <p>Le <strong>modèle de Ledoux</strong> propose des connexions directes entre LGN ou rétine sur l’amygdale. Chez les humains, on utilise des patients lesés à V1, on a pris des visages HFS/BFS, et testé si les émotions de peur activaient plus l’amygdale dans une tâche irrelevant. Pas oublier que BFS ont plus d’énergie !!! Il prend les images, et retourne la partie qui l’intéresse pas donc ça rend son traitement sémantique impossible. Il y a donc un boost sur P100 qui est lié à V1 (ERP). On peut donc avoir une activité très rapide de l’amygdale, qui active tout le système cognitif par arousal et produit un niveua de V1. Ce n’est pas provoqué en HFS car ça ne peut pas passer par amygdale.</p>
+<p><img src="../../assets/amygdale_basses_frequences.png" class="img-fluid" style="width:40.0%"></p>
 <p>Mais comme on sait pas trop si c’est V1, on fait une tˆåche de conditionnement à la peur : on associe un stimulus à un danger, il prédit donc le danger (c’est que sa couleur qui varie). Puis stimulus dagereux ou non. Et quand c’est BFS ça marche bien, HFS non.</p>
+<p><img src="../../assets/conditionnement_amygdale.png" class="img-fluid" style="width:80.0%"></p>
 <p>Enfin neuropsychologie. Patients anopsiques (blindsights) qui n’ont pas de percpetion consciente, saventi dentifier au-delà du hasard les émotions.</p>
 <p>Autre étude qui montre que chez blindsights c’est BFS qui activent amygdale. On a donc une conjonction de preuves qui incitent à dire que Ledoux a raison. Sauf qu’un autre chercheur, Pessoa, fait son super modèle.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../../assets/ledoux_pessoa.png" class="img-fluid figure-img"></p>
+<p><img src="../../assets/ledoux_pessoa.png" class="img-fluid figure-img" style="width:70.0%"></p>
 <figcaption>Haut Ledoux, bas Pessoa. Pointillés sont connexions probables</figcaption>
 </figure>
 </div>
-<p>Étude en sEEG amygdale on trouve résultats contradictoires. Je sais pas ce que c’est. jsp.</p>
-<p>MEG DCM où on teste trentaine de modèles probabilistes. jsp. Mais peut-être que depuis le début c’est pas les BFS mais le contraste qui.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/subiculum.png" class="img-fluid figure-img" style="width:70.0%"></p>
+<figcaption>Subiculum (SC)</figcaption>
+</figure>
+</div>
+<p>Mais d’autres résultats viennent freiner notre élan. Une étude en sEEG amygdale on trouve résultats contradictoires (je sais pas ce que c’est). Une autre, MEG DCM où on teste trentaine de modèles probabilistes, nous fait penser que peut-être depuis le début c’est pas les BFS mais le <strong>contraste</strong> plus haut dans les images BFS qui est responsable des effets observés.</p>
 <p>Résumé : tout ça c’est des bonnes preuves mais on sait pas par ou ça passe sEEG on a des preuves pour BFS mais quand contraste pas normalisé, et quand on le fait on ne réplique pas les résultats, on</p>
-<p>Mais donc que peut apporter l’IA ? On va utiliser des Gabor, avec comme dans le TD, on a 2 clusters très clairs en BFS, alors que beaucoup d’enchevètrement pour les BFS. Mais notre système cognitif utilise beaucoup plus de dimensions que nos systèmes linéaires. Donc peut-être qu’on mesure pas des dimensions qui sont pertinentes. Donc on fait CNN et on continue nos bons vieux résultats, donc les BFS sont plus utiles pour reconnaître les émotions.</p>
+<p>Mais donc <strong>que peut apporter l’IA ?</strong> On va utiliser des Gabor, avec comme dans le TD, on a 2 clusters très clairs en BFS, alors que beaucoup d’enchevètrement pour les BFS. Mais notre système cognitif utilise beaucoup plus de dimensions que nos systèmes linéaires. Donc peut-être qu’on mesure pas des dimensions qui sont pertinentes. Donc on fait CNN et on continue nos bons vieux résultats, <strong>donc les BFS sont plus utiles pour reconnaître les émotions</strong>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/gabor_visages_cnn.png" class="img-fluid figure-img"></p>
+<figcaption>Traitement des visages par CNN</figcaption>
+</figure>
+</div>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/cnn_visages_bfs.png" class="img-fluid figure-img"></p>
+<figcaption>Résultats BFS</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/cnn_visages_hfs.png" class="img-fluid figure-img"></p>
+<figcaption>Résultats HFS</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/relations_non_lineaires_visages.png" class="img-fluid figure-img"></p>
+<figcaption>Relations non linéaires entre fréquences spatiales et reconnaissance selon les émotions</figcaption>
+</figure>
+</div>
+<!-- TODO: ça serait bien de trouver une petite illustration de la dernière
+étape ça à quand même l'air intéressant -->
 <p>Conclusion : notre système cognitif, en fournissant accès direct au BFS, serait plus efficace pour détecter danger dans l’environnemnet. bravo paul.</p>
-<!-- FIX: graphique de fourier -->
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Pour l’examen
+</div>
+</div>
+<div class="callout-body-container callout-body">
 <p>Il pause des questions de cours : cours est complexes, maiss questions sons simples. Ressortir juste le cours.</p>
+</div>
+</div>
 
 
 </section>
