@@ -1320,42 +1320,104 @@ Maintenant, pour les niveaux post-perceptifs, on va faire une démarche double 
 2. Évaluer s'il est possible de les activer à partir de la modalité visuelle
    (accessibilité des RSS)
 
-### Prosopagnosie
+##### La prosopagnosie
 
-<!-- FIX: finir de reprendre la partie prosopagnosie -->
+La prosopagnosie est une **incapacité à reconnaître les visages faimliers** sur
+la base de la perception visuelle, ne pouvant être expliqué ni par des déficits
+visuels de bas niveau ni une altération cognitive, telle qu'une confusion
+mentale, aphasie, amnésie ou autres signes de détérioration intellectuelle. Ce
+n'est **pas un trouble d'identification d'un visage comme étant un visage mais
+un trouble de l'identification d'un visage singulier**. Tous les visages lui
+paraissent étrangers. Les patients se basent alors sur des caractéristiques
+notables comme moustache, calvitie, etc., ou la voix démarche vêtement etc.
 
-Trouble d'identification d'un visage singulier. On ne sait pas attribuer une
-identité. Pas de familiaritee des gens qu'il connait. Diagnostique différentiel
-avec l'anomie des noms propres (ou prosopanomie), où le patient ne peut pas
-donner le nom d'individus mais fournit des informations biographiques correctes.
+Diagnostique différentiel est à faire avec la **prosopanomie**, dans laquelle le
+patient ne sait pas donner lesn oms des individus mais peut fournir des
+informations biographiques correctes.
 
-Différent types :
+Causes étiologiques :
 
-- Congénitale / dévelopementale
-- Progressive
-- Acquise (par lésion, la plus courante)
+1. Congénitale : absence de lésion
+2. Progressive : au cours d'un processus neurodégénératif
+3. Acquise : lésion, perte brutale, étiologie principale
 
-Lésions bilatérales du cortex occipito-temporal.
+Les études en autopsies désignent surtout comme responsable des lésions
+bilatérales du cortex occipito-temporales, et des lésions droites. **Lésions
+droites semblent donc être nécessaires, voir suffisantes.** De manière plus
+précise, on retrouve souvent une lésion du gyrus fusiforme, parahippocampique ou
+IT. Très associé à FFA et OFA.
 
-//
+La prosopagnosie pose deux enjeux pour la psychologie cognitive :
 
-Quelles questions posent la prosopagnosie pour la neuropsychologie cognitive ?
+1 --- Question de la **spécificité du trouble **: la perception et
+identification des visages peut-elle être atteinte sélectivement par rapport aux
+autres catégories de stimuli visuelles ? Cela suggère que le visage est une
+stimulus particulier. Notamment il impose un traitement de l'**exemplaire et non
+catégoriel**.
 
-- La percpetion et identification des viasges peut-elle être attiente
-  sélectivment
+Beaucoup de données mènent à croire que le trouble d'identification des visages
+chez les patients prosopagnosiques serait en fait inclus dans un **déficit plus
+général de discrimination d'objets qui se ressemblent beaucoup au sein d'une
+même catégorie**.
 
-//
+2 --- Question de la **nature du déficit **: quelle étape essentielle du
+traitement du visage est-elle perturbée ? L'hypothèse la plus populaire est
+qu'elle découle d'un déficit de **traitement holistique** ou **configural**,
+c'est-à-dire l'intégration de composants locaux en un tout indissocié.
 
-L'existence de ce troule spécifique suggère que le visage est un stimulus visuel
-spécifique. //
+Sur les tâches de percpetion holistiques sur des objets, les patients "purs"
+réussisent, ceux avec troubles associés pour les objets échouent. On pourrait
+donc conclure que les patients prosopagnosiques souffrent d'un déficit général
+de traitement holistique, et pas les purs. Mais les données ne permettent pas
+d'aller si loin car elles ne concernent pas les visages.
 
-Certains disent que c'est pas un trouble de l'identification des visages, mais
-l'ide;//
+On peut proposer qu'un traitement holistique général est suffisant pour
+simplement détecter un visage, un traitement holistique individuel est
+nécessaire pour l'identité. On passerait du premier traitement à l'autre.
 
-questions type examen prises en photo
+Les visages inversés (coût disproportionné de l'identificaiton d'un visage quand
+il est à l'envers comparé à d'autres catégories de stimulus) constitueraient une
+preuve indirecte que les visages sont traités holistiquement quand ils doivent
+être discriminés et individualisés.
 
-Il faut réussir a bien traduire symptomes en langage neuropsycho. Il faut non
-seulement faire une liste, mais faut faire lien avec grand syndromes etc
+Autre expérience qui montre que la reconnaissance du **visage entier est
+meilleure que la reconnaissance du trait isolé**  (**whole-part advantage**) :
+le trait est mieux reconnu quand présenté dans le visage qu'en isolation ou sur
+un autre visage. Ce n'est pas le cas pour les visages mélangés/à l'envers ou un
+autre objet. On encoderait donc une représentation **glboale unifée du visage où
+les traits particuliers ne sont aps représentés de façon explicite et isolés**.
+
+Même genre d'effet avec l'**effet composite des visages** qui montre une
+différence d'identification de la partie supérieure du visage quand le bas est
+aligné ou décalé.
+
+L'**effet thatcher** montre qu'on est moins bons pour percevoir des
+modifications ponctuelles d'un visages quand il est à l'envers. Le traitement à
+l'endroit se fait holistiques et les rapports sont importants, alors que à
+l'nevers par parties
+
+Et chez les patients prosopagnosiques, ces tâches donnent :
+
+- Pas d'avantage à traiter les visages à l'endroit par rapport à à l'envers
+- Pas de whole-part advantage
+
+Un déficit général de traitement holistique semble être un bon candidat
+expliquant l'origine du trouble chez les patients prosopagnosiques/agnosiques
+visuels.
+
+Hypothèse alternatives :
+
+- Problèmes de traitement de certains traits
+- Problème de traitement des distances relatives
+- Bruce & Young
+
+Diagnostic :
+
+- Avant, reconnaissances de visages célèbres ou amis, mais pose des problèmes de
+  standardisation
+- Utiliasnt la familiarité à court-terme : phase d'apprentissage puis
+  reconnaissance parmis des distracteurs
+- Appariement de visages avec différents angles
 
 ## 7. Fonctions exécutives
 <!-- srs: stage=0 ease=2.50 interval=1 lapses=0 created=2026-12-10 next=2026-12-11 -->
@@ -1583,9 +1645,8 @@ On sera pas intérrogés sur Parkinson
 >
 > Illustrez par des exemples cliniques. »
 
-<!-- TODO: Mais donc dans ces questions on demande d'interpréter des résultats
-de tests. Est-ce qu'on doit au moins connaître leur noms par cœur ou est-ce que
-leurs tâches seront présentées ? -->
+> Il faut réussir à bien traduire les symptômes en langage neuropsycho. Il faut
+> non seulement faire une liste, mais faut faire lien avec grand syndromes etc
 
 --------------------------------------------------------------------------------
 
