@@ -812,8 +812,8 @@ mis en œuvre restent en commun.
 <!-- CM9 -->
 
 #### 3. Modularité du traitement visuel : des aires/modules spécialisées
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-13 last=2026-12-17 next=2026-12-23 history=2026-12-16:g,2026-12-17:g -->
-<!-- deck: i_cognition_visuelle_dup__3_modularite_du_traitement_visuel.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-12-13 last=2026-12-22 next=2027-01-06 history=2026-12-16:g,2026-12-17:g,2026-12-22:g -->
+<!-- deck: ii_cognition_visuelle_dup__3_modularite_du_traitement_visuel.md -->
 
 ##### 3.1. V2 et la ségrégation figure/fond
 
