@@ -429,7 +429,7 @@ awareness that this feeling of recognition is inappropriate".
 
 ## 2. La récollection
 <!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-11-10 last=2026-12-17 next=2026-12-23 history=2026-11-28:g,2026-12-17:g -->
-<!-- deck: ii_modele_memoire_moulin__2_la_recollection.md -->
+<!-- deck: iii_modele_memoire_moulin__2_la_recollection.md -->
 
 ### 2.1. Contexte théorique
 
