@@ -455,8 +455,9 @@ le système représentationnet du modèle intégratif de la mémoire pour fourni
 ::::: {.column width="50%"}
 On va tester ce modèle avec une étude où les participants doivent faire du
 rappel indicé d'associations objet-scène. Dans la phase test, pour chaque
-indice, faire un jugement parmis quatre : nouveau, familier, rappel remémoré,
-autres détails remémorés sans rappel de l'associé. Deux phases :
+indice, faire un jugement parmis quatre : nouveau, familier, RO (je sais pas ce
+que ça veut dire mais ça un rappel épisodique sans rappel de l'associé), RA
+(recall associate, rappel épisodique de la scène et de l'objet). Deux phases :
 
 1. Apprentissage : 180 paires objets + scènes, 3.5 s par paires
 2. Test sous IRMf : 216 essais tests divisés en 6 blocs (indices : objets
@@ -475,12 +476,22 @@ Résultats par région d'intérêt :
 
 ![](/assets/parahippocampe_bic.png){width=90%}
 
-On voit que chaque objet avait sa propre scène. Mais ça ne ressemble pas à la
-vraie vie : on se retrouve souvent dans les mêmes contextes et on doit retrouver
-des informations dans ces mêmes contextes. Comme retrouver notre voiture sur un
-parking particulier. Donc comment on fait pour distinguer des souvenirs issus du
-même contexte ? Il peut se produire des interférences quand des souvenirs
-partagent des éléments de contextes.
+Ces résultats soutiennent donc le modèle BIC :
+
+- Que l'hippocampe a bien un rôle de binding, car il est plus actif pour le
+  recall que pour la familiarité peu importe que ce soit un objet ou son
+  contexte
+- Que le cortex périrhinal postérieur à un rôle de récupération des informations
+  contextuelles, car il est plus actif dans le recall surtout si c'est un
+  contexte
+- Et les résultats pour le cortex antérieur ne sont pas cohérents avec le
+  modèle, ce qui peut être expliqué par des défauts du design expérimental
+
+Mais ça ne ressemble pas à la vraie vie : on se retrouve souvent dans les mêmes
+contextes et on doit retrouver des informations dans ces mêmes contextes. Comme
+retrouver notre voiture sur un parking particulier. Donc comment on fait pour
+**distinguer des souvenirs issus du même contexte** ? Il peut se produire des
+interférences quand des souvenirs partagent des éléments de contextes.
 
 #### 2.1.2. Interférence et mémoire de source
 
@@ -518,7 +529,7 @@ vu, surtout récollection).
 
 #### 2.1.3. Modèle intégratif de la mémoire
 
-![](/assets/modele_integratif_memoire.png){width=70%}
+![](/assets/modele_integratif_memoire.png){width=90%}
 
 On peut donc distinguer dans ce modèle comment distinguer des souvenirs
 contextuellement similaires :
@@ -1097,11 +1108,9 @@ liste, il y a donc bien eu un oubli de la première liste.
 
 ![](/assets/banner_memoires_involontaires.webp)
 
-La mémoire est toujours active, elle est porté par les sensations subjectives.
+## 6. La mémoire automatique et involontaire
 <!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-06 last=2026-12-20 next=2026-12-26 history=2026-12-19:g,2026-12-20:g -->
 <!-- deck: iii_modele_memoire_moulin__6_la_memoire_automatique_et_involontaire.md -->
-La fluence joue un rôle très important dans l'attribution de mémoire. On peut
-envsiager un continuum entre la mémoire implicite et explicite.
 
 ::: {.callout-note}
 Repris en partie par IA sur la base du cours du drive car j'avais beaucoup
