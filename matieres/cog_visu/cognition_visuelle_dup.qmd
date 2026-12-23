@@ -817,10 +817,9 @@ mis en œuvre restent en commun.
 
 ##### 3.1. V2 et la ségrégation figure/fond
 
-Le traitement visuel serait mmodulaire, déjà au niveau cortical
-(neurofonctionnel), puis au niveau des modèles cognitifs.
-
-<!-- FIX: pas sur de ma phase d'au-dessus -->
+Le traitement visuel serait modulaire, déjà au niveau cortical
+(neurofonctionnel), puis au niveau des modèles cognitifs. Une double
+dissociation exprime une forte modularité.
 
 V2 serait impliquée dans le traitement des contours, notamment de la ségrégation
 figure/fond. Suivons la **voie ventrale** :
