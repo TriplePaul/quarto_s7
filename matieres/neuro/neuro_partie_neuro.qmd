@@ -372,6 +372,8 @@ sensibilité.
 
 La **sclérose latérale amyotrophique** (SLA ; maladie de Charcot, maladie de Lou
 Gehrig) est une maladie neurodégénérative motrice incurable, de cause inconnue.
+Le nom "latéral" ne veut pas dire d'un seul côté du corps, il désigne que
+l'atteinte cible les colonnes latérales de la moelle épinière.
 
 Oui amyotrophie typique. La main prend un aspect creux, puis une main simienne,
 et l'atteinte motrice se généralise. Plein de choses sur les doigts et même la
