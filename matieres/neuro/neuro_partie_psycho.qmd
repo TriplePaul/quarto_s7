@@ -436,8 +436,15 @@ Est-ce que le patient a un trouble pour réaliser des gestes volontaires ?
 
 - Non -> pas d'apraxie
 - Oui -> possible, mais exclure aphasie et agnosie (comment ?)
-  - Agnosie visuelle par déficit d'identification d'objets
-  - Co-occurence fréquente avec aphasie, assurer son indépendance
+  - Aphasie : épreuves non verbales. Imitation : l'examinateur montre le geste
+    en silence (postures de main, mime d'outil), le patient le reproduit.
+    Utilisation réelle : poser l'objet devant lui (cuillère, brosse à dents) et
+    le laisser agir, ou mimer d'abord l'usage. Déficit persistant avec
+    compréhension préservée -> apraxie ; déficit limité aux ordres verbaux ->
+    plutôt aphasie.
+  - Agnosie : appariement et désignation non verbale d'objets, reconnaissance
+    tactile. Identification préservée + geste perturbé -> apraxie ;
+    identification perturbée -> agnosie, l'échec d'utilisation en découle.
 
 Quel processus semble perturbé ? (Engrammes gestuels, connaissance sur la
 manipulation)
@@ -759,6 +766,232 @@ Dans Parkinson, on peut avoir le syndrome de Pise qui ont une inclinaison.
 
 Certains patients AVC ont un biais d'écriture où ils écrivent trop vers le haut,
 qui pourrait s'expliquer par un biais de verticalité.
+
+--------------------------------------------------------------------------------
+
+## 4. Syndrôme de disconnexion calleuse
+<!-- srs: stage=1 ease=2.50 interval=1 lapses=0 created=2026-12-21 last=2026-12-22 next=2026-12-23 history=2026-12-22:g -->
+
+::: {.callout-note}
+Je vais pas inclure les trucs extrêmemnt évidents qui ont déjà été vus
+:::
+
+### 4.1. Présentation
+
+![](/assets/anatomie_corps_calleux.png){width=40%}
+
+Zones fonctionnelles :
+
+- Genou : liaison des lobes frontaux, aires motrices
+- Corps : liaison des lobes pariétaux et temporaux, aires associatives visuelles
+- Isthme et splénium : liaisons des lobes occipitaux, aires associatives
+  somesthéstiques et auditives
+
+En dehors de la motricité, les connexions calleuses relient surtout des aires
+assoiatives. Pas de connexion calleuse pour les aires primaires. Il se transmet
+donc que des informations qui ont déjà vécu un certain niveau de traitement.
+
+2 caractéristiques sont importantes à propos des lésions du corps calleux :
+
+1. Il n'y a **pas de symptôme permanenent** directement observable après une
+   lésion du corps calleux
+2. Il n'y a **pas de déficit manifeste en cas de non développement** du corps
+   calleux chez l'enfant
+
+Chez les patients split-brain, on peut donc observer très explicitement les
+spécialisations hémisphériques :
+
+- Seul l'HG peut s'exprimer verbalement, oral comme écrit, ce qui explique les
+  anomies sensitives, visuelles, et auditives gauches\]
+- L'HD, qui ne peut pas s'exprimer verbalement, est capable de reconnaître ce
+  qui lui a été présenté, le retenir, l'utiliser et le comparer. Il se révèle
+  "dominant" dans la maniuplation d'informations visuo-spatiales et
+  visuo-praxiques
+
+3 grandes étiologies :
+
+1. Développementale, par agénésie du corps calleux partielle ou totale, sans
+   symptômes
+2. Lésionnelles focalisées : tumeurs médianes, AVC, callosotomie
+3. Diffusion : compression du CC dans l'hydrocéphalie
+
+2 types de signes :
+
+1. Signes liés à la dominance hémisphérique, ce sont les symptômes déficitaires
+   quand on interroge l'hémisphère non spécialisé pour la tâche
+2. Signes d'indépendance des deux hémisphères, ce sont les signes qui traduisent
+   simplement l'absence de communication
+
+### 4.2. Signes liés à l'indépendance des deux hémisphère
+
+> Rappel : Signes liés à la dominance hémisphérique, ce sont les symptômes
+> déficitaires quand on interroge l'hémisphère non spécialisé pour la tâche
+
+1 --- **Trouble de la coordination bimanuelle** : impossibilté de coordonner les
+mains hors de la vue.
+
+2 --- **Trouble du traitement interdigital** : on stimule sur une main et le
+sujet doit monterer sur l'autre main quel doigt a été stimulé.
+
+3 --- **Phénomène de la main étrangère** : on place les mains du sujet sur l'une
+l'autre. Il doit tenir sa main droite dans sa main gauche. Ls mains sont placées
+dans le dos, hors du champs visuel. Il ne doit pas reconnaître l'appartenance de
+sa main gauche. Il est capable de dire qu'il tient une main gauche, mais ne
+reconnaît pas que ce soit la sienne. Atteinte du tronc du corps calleux.
+
+4 --- **Phénomène de la main capricieuse** : mouvements non volontaires et non
+attribués à un trouble du mouvement. Peut toucher la main droite ou gauche.
+Grasping impulsif, comportement d'utilisation, manque de conscience de l'action,
+sinon restriction d'action. Survient d'un défaut d'inhibition de comportements
+automatisés dû à une lésion de la partie antérieure.
+
+5 --- **Dyspraxie diagnostique** : aussi appelé conflit intermanuel, c'est le
+comportement opposé des deux mains car les hémisphères donnent des consignent
+indépendanment. La main droite exprime mieux la volonté du patient (car il y a
+les aires du langage). Sentimenet d'appartenance préservé.
+
+6 --- **Écriture simultanée** : yeux bandés, le sujet écrit des deux mains en
+même temps sur un tableau, les deux mains peuvent travailler de manière
+indépendante.
+
+![](/assets/mains_sdc.png){width=90%}
+
+### 4.3. Signes liés à la dominance hémisphérique
+
+> Rappel : signes d'indépendance des deux hémisphères, ce sont les signes qui
+> traduisent simplement l'absence de communication
+
+1 --- **Hémisphère gauche "agnosique spatial"**, pour la main droite :
+
+1. Apraxie constructive main droite
+2. Dysgraphie spatiale main droite
+3. Dyscalculie spatiale main droite
+
+2 --- **Hémisphère droit "aphasique"**, signes reflétant la dominance de l'HG
+pour l'exécution de gestes appris et pour le langage
+
+1. Anomie tactile gauche : le percept sensitif ne peut être transmis aux régions
+   du langage
+2. Anomie visuelle gauche : peut être mesurée par présentation tachistoscopique
+   (plus rapidement qu'une saccade), il peut en revanche dessiner
+3. Alexie dans le champs visuel gauche : l'HD peut cependant désigner le mot
+   dans des distracteurs, ou faire une tâche de catégorisation sémantique
+4. Agraphie unilatérale gauche, peut être apraxique ou aphasique
+5. Apraxie idéomotrice main gauche sur commande verbale : les aires de
+   représentation et d'exécution des praxies gestuelles sont situées dans l'HG,
+   il ne peut donc pas faire un geste avec la main gauche à partir d'une
+   commande verbale
+
+![Résumé des spécialisations hémisphériques](/assets/resume_specialisations_sdc.png){width=50%}
+
+### 4.4. Tests
+
+En période subaiguë ou chronique, les patients sont asymptomatiques, en
+compensant par par le canal des commissures blanches. On peut cependant observer
+des troubles avec les techniques d'**écoute dichotique** et de
+**tachitoscopie**.
+
+On peut s'en servir pour savoir si la **latéralisation fonctionnelle est une
+dominance ou une supériorité relative**. On trouve en effet des performances
+pour l'appariement de mot entendu et image, mais les performances en
+compréhension de verbes sont faibles surtout abstraits, ainsi que dans le
+traitement phonologique (par des rimes).
+
+L'HD à des limites au niveau lniguistique :
+
+1. Dans le vocabulaire et compréhension
+2. Aucune capacité d'expression
+3. Pas de phonologie
+
+### 4.5. Recherche expérimentale
+
+L'effet de **complétion visuelle** est la capacité à percevoir comme entière une
+figure symétrique projetée dans un hémichamp. Chez les patients split brain, il
+apparait même quand on présente des figures "**chimères**" qui ont deux cotés
+différents : chaque hémisphère reçoit une figure complète différente de l'autre.
+Cela nous permet d'essayer de comparer les spécialisations hémisphériques pour
+d'autres stimulus : présente 2 moitiés de visages différents en même temps
+ferait comme si on présentait 2 visages entiers différents à chaque hémisphère.
+
+![](/assets/expe_visage_chimeres.png){width=70%}
+
+Dans cette expérience, on observe une supériorité de l'hémisphère droit dans le
+traitement des visages. Peut-être qu'on pourrait imaginer que les traitements
+fait par l'HG sont différents ? En effet, ces patients ont des grosses
+difficultés pour associer des noms à des visages, et compensent en accompagnant
+le nom à des détails en particulier (comme pour la prosopagnosie). Cela suggère
+qu'il n'y aurait **pas d'appréhension de la configuration d'ensemble pour
+l'HG**.
+
+::: {.columns}
+::::: {.column width="67%"}
+Une tâche de comparaison de visages différants sur 2 dimensions montre ces
+résultats :
+
+- Différence de configuration d'ensemble : HD > HG. L'HG serait donc analytique,
+  séquentiel, sériel
+- Différence par les éléments locaux : HG > HD. L'HD serait donc globaliste,
+  synthétique, holistique
+:::::
+
+::::: {.column width="33%"}
+![](/assets/traitement_visage_sdc.png)
+:::::
+:::
+
+### 4.6. Communication résiduelle
+
+Le SDC n'est en revanche pas "total", certaines informations sont capables de
+traverser.
+
+Tâche où le participant doit déterminer si le chiffre dans la matrice est pair
+ou impair (tâche que les deux hémisphère peuvent réaliser). Il y a 2 matrices,
+une dans chaque hémichamp. Avant la présentation des matrices cibles, il y a un
+amorçage par 2 stimuli : un "inter-champs", avec indice dans l'autre hémichamp,
+et l'autre "intra-champ". On prédit que si le transfert d'information n'est pas
+possible, alors l'indice inter-champ ne facilitera pas la réponse car il demande
+de transférer l'attention d'une hémichamp à l'autre.
+
+![](/assets/sdc_communication_residuelle.png){width=70%}
+
+Résultats :
+
+- L'indice valide améliore la performance en intrachamp et en interchamp.
+  L'orientation de l'attention a transféré donc d'un hémisphère à l'autre
+- Les patients ne savent pas explicitement dire si l'indice et la cible avaient
+  la même orientation
+
+L'information peut donc être communiquée, mais de manière non consciente.
+
+On peut imaginer d'autres tâches pour étudier dans quelle mesure les hémisphères
+des patients split-brain peuvent coopérer de manière consciente ou inconsciente.
+Dans ces tâches, on va utiliser des mesures à choix forcé (réponse au clavier,
+ne nécessite pas de conscience) et des mesures explicites du vécu du patient
+(dessin, verbalisation). Par exemple :
+
+::: {.columns}
+::::: {.column width="50%"}
+- Les lignes forment-elles une ligne droite ?
+- Les deux flèches pointent-elles vers le même endroit ?
+- La somme des chiffres est-elle inférieure à 10 ?
+- La suite de lettres est-elle un mot ?
+:::::
+
+::::: {.column width="50%"}
+![](/assets/tache_double_hemisphere_sdc.png)
+:::::
+:::
+
+Dans ces tâches, les patients n'ont pas d'accès conscient aux informations
+bilatérales, mais réussissent bien les tâches implicites.
+
+::: {.callout-tip title="Résumé"}
+- Les hémisphères peuvent communiquer par les voies sous-corticales
+- La transmission sous-corticale est moins efficace que la transmission calleuse
+- Chaque hémisphère reste "non conscient" du contenu de l'autre
+- Cette communication explique peut-être l'absence d'anomalies comportementales
+  dans la vie quotidienne
+:::
 
 --------------------------------------------------------------------------------
 
