@@ -997,8 +997,8 @@ Bien comprendre les modes de récupération.
 <!-- cm11 -->
 
 ## 6. Identification d'objets et agnosies visuelles
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-07 last=2026-12-17 next=2026-12-23 history=2026-12-16:g,2026-12-17:g -->
-<!-- deck: ii_neuro_partie_psycho__6_identification_d_objets_et_agnosies_visuelles.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-12-07 last=2026-12-23 next=2027-01-07 history=2026-12-16:g,2026-12-17:g,2026-12-23:g -->
+<!-- deck: iii_neuro_partie_psycho__6_identification_d_objets_et_agnosies_visuelles.md -->
 
 La logique de la démarche dans l'investigation des troubles de l'identification
 des objets est parfaitement représentative de la **démarche générale en

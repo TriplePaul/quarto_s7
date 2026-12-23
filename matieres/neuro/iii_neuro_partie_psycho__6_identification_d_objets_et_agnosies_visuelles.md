@@ -123,11 +123,14 @@ particuliers, ils savent cependant dire qu'un visage ets un visage
 
 <!-- TEST:  -->
 
-je sais pas tiens
+je sais pas tiens -> prosopanomie, el patient peut fournir des informatios
+biographiques à partir des visages
 
 20 - _Quelles sont les étiologies de la prosopagnosie ?_
 
 <!-- TEST:  -->
+
+congéintale, progresisve, aquise
 
 acquise (avc), développementale,
 
