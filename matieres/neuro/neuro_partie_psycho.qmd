@@ -423,11 +423,98 @@ performances chez les sujest normaux.
 
 ![](/assets/Pasted image 20261021162340.png)
 
-*Je fais le choix pédagogique de pas écrire les détails*
+Erreurs temporelles
 
-<!-- FIX: diapo Plusieurs types d'erreurs  -->
+::: {.columns}
+::::: {.column width="67%"}
+- Séquences : perturbation de la séquence, le geste restant pour autant
+  reconnaissable.
+- Durée : altération de la vitesse ou de la durée habituelle du mouvement.
+- Occurrence : production d'une seule séquence quand plusieurs séquences sont
+  requises ou inversement (gestes répétitifs).
+:::::
 
-<!-- FIX: diapo sémiologie -->
+::::: {.column width="33%"}
+![](/assets/erreurs_temporelles.png)
+:::::
+:::
+
+Erreurs spatiales
+
+::: {.columns}
+::::: {.column width="33%"}
+![](/assets/erreurs_spatiales.png)
+:::::
+
+::::: {.column width="67%"}
+- Erreurs de configuration manuelle : erreurs de positionnement de la main dans
+  l'espace, y compris par rapport au corps.
+- Erreurs de configuration digitale : mauvaise organisation et mauvais
+  positionnement des doigts les uns par rapport aux autres ou sur l'objet.
+- Erreurs d'amplitude du mouvement
+- Erreurs de mouvement : exemple : planter un clou en bougeant le poignet et pas
+  le coude
+- Utilisation de parties du corps comme objet : si elles sont spontanément
+  corrigées, ne sont pas comptées comme erreurs.
+:::::
+:::
+
+Erreur de contenu
+
+::: {.columns}
+::::: {.column width="67%"}
+- Persévération : réponse qui concerne un geste précédent
+- Erreur sémantique : production d'un geste différent mais qui possède un lien
+  sémantique avec celui attendu.
+- Production d'un autre geste sans rapport sémantique.
+:::::
+
+::::: {.column width="33%"}
+![](../../assets/erreur_contenu.png)
+:::::
+:::
+
+Autre type d'erreur
+
+::: {.columns}
+::::: {.column width="33%"}
+![](/assets/erreurs_autre.png)
+:::::
+
+::::: {.column width="67%"}
+- Utilisation d'un objet réel lors de pantomime
+- Hésitation : délai anormalement long avant l'initiation du mouvement.
+- Non réponse: le sujet reste perplexe et ne produit aucun geste
+- Non identifiable: absence ou ébauche de réponse non identifiable
+- Tendance à parler plutôt qu'à exécuter le geste
+:::::
+:::
+
+![](/assets/apraxie_ideomotrice.png)
+
+![](/assets/apraxie_melokinetique.png)
+
+![](/assets/apraxie_ideatoire.png)
+
+Les apraxies ont différentes étiologies :
+
+- AVC :
+  - Gauche :
+    - **Souvent associé à l'aphasie**
+    - Apraxie idéomotrice bilatérale
+    - Dissociation automatico-volontaire
+  - Droite :
+    - Aprexie gestuelle rare, plus souvent constructive à cause de perturbations
+      des traitements visuo-spatiaux associé à NSU
+    - Désorganisation de l'action lié à syndrome dysexécutif
+- Traumas crâniens : apraxies dans les activités du quotidien
+- Pathologies neurodégénératives :
+  - Alzheimer :
+    - Difficultés précoces à imiter gestes sans signification
+    - Apraxie idéomotrice dans la phase modérée
+    - Difficultés à utiliser des objets réels
+  - Dégénérescence cortico-basale : surtout mélokinétique et associés à des
+    troubles moteurs et cognitifs
 
 ::: {.callout-tip title="Pour l'examen"}
 Étiologie, quelles sont les manifestations, localisations neuro-anatomiques,
