@@ -227,13 +227,15 @@ En compréhension orale (je note pas j'ai trop la flemme)
 
 ![](/assets/Pasted image 20261021152639.png)
 
-Elles ont des points communs (@fig-aphasies) :
+Elles ont des points communs :
 
 - Présence d'un manque dem ot
 - Variabilité forte
 - Dissociation automatico-volontaire (langage sur-appris, automatique, est mieux
   préservé)
 - Persévérations
+
+![Points communs entre les aphasies](/assets/points_communs_aphasies.png){width=50%}
 
 ##### Aphasie de Broca
 
