@@ -25,7 +25,7 @@ L'identifiation visuelle d'objets est la capacité à reconnaître un boejt
 3 - _Dans la conception unitaire de la mémoire, comment l'identification se
 produit-elle ?_
 
-<!-- TEST:  -->
+Dans la conception unitaire l'dientification se fait par réactiver des épisodes
 
 La la conception unitaire, l'identification se produit en réactivation de
 mémiores : écho -> réinjection
@@ -121,14 +121,14 @@ particuliers, ils savent cependant dire qu'un visage ets un visage
 
 19 - _Quel est le diagnostic différentiel de la prosopagnosie ?_
 
-<!-- TEST:  -->
+La prosopagnosie doit ˆ´tre différencieee de la prosopanoime
 
 je sais pas tiens -> prosopanomie, el patient peut fournir des informatios
 biographiques à partir des visages
 
 20 - _Quelles sont les étiologies de la prosopagnosie ?_
 
-<!-- TEST:  -->
+Acquise, congénitale, dégénérative (prorewssive)
 
 congéintale, progresisve, aquise
 
@@ -140,7 +140,8 @@ bilatérales occipitales ou droites
 
 22 - _Quels sont les deux enjeux théoriques posés par la prosopagnosie ?_
 
-<!-- TEST:  -->
+1 - est-ce que les visages sont des stimuli partiucliers, 2 - quelle étape de
+traitement est perturbée
 
 Les enjeux théoriques ont 1. si les visages sont u nstimulsus particulier et 2.
 nature du déficit, quelle est l'étape perturbée du traitement des viages qui est
@@ -151,12 +152,15 @@ visages ?_
 
 Les preuves expérimentales soutenant le traitement holistique des visages :
 
-<!-- TEST:  -->
+1. Effet d'inversion, bcp plus dur de traiter
+2. Whole-part advantage : bcp plus simple de reconnaître une partie du visage
+   quand elle est présentée dans un visage qu'en isolation ou dans un visage
+   brouillé
 
-1. Visages à l'envers ont un coût de traitement disproporitionné
-2. Effet thacther : on détecte mal des changements de configurations qand les
+3. Visages à l'envers ont un coût de traitement disproporitionné
+4. Effet thacther : on détecte mal des changements de configurations qand les
    visages sont à l'envers
-3. Whole-part advantage : un trait est mieux reconnu quand il est présenté dans
+5. Whole-part advantage : un trait est mieux reconnu quand il est présenté dans
    un visage entier que quand il est présenté en isolation ou sur un autre
    visage
 

@@ -35,7 +35,8 @@ Les aphaies ont comme points communs :
 4 - _Que distinguent les dysphasies phonologique, profonde et sémantique à la
 répétition ?_
 
-<!-- TEST:  -->
+Dysphaseies phonologiques : peut pas répéter logatome. Sématnique : répète sans
+comprendre. Profonde : répétition cause paraphasie sémantique
 
 - Phonoogique : peut pas répéter des non-mots je crois ?
 - Profonde : répétition cause paraphasie sémantique
@@ -43,7 +44,7 @@ répétition ?_
 
 5 - _Quelles épreuves évaluent une aphasie ?_
 
-<!-- TEST:  -->
+Les épreuves qui évaluent les aphasies donc répétitions, dénomination d'image
 
 Demander des répéter des trucs ? Dénomination d'images, r´pétitions
 
@@ -116,14 +117,14 @@ que y'a distinction entre mouvements volontaires
 20 - _Que distingue le vocabulaire clinique des gestes, et quel signe
 caractérise un trouble praxique ?_
 
-<!-- TEST:  -->
+jsp
 
 jsp
 
 21 - _Quelle démarche diagnostique suivre devant un trouble du geste volontaire
 ?_
 
-<!-- TEST:  -->
+jps
 
 ## Réponses
 

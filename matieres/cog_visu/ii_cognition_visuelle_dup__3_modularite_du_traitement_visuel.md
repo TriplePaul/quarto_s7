@@ -19,13 +19,14 @@ neurocognitif
 
 2 - _De quoi V2 s'occupe-t-elle ?_
 
-<!-- TEST:  -->
+v2 s'occupe de l'intégration figure/fond et des contours
 
 V2 s'occupe des contours et ségrégation figure/fond
 
 3 - _Que codent TEO/PIT et TE/AIT ?_
 
-<!-- TEST:  -->
+PIT code pour les formes complexes, TE/AIT code pour des catégories de stimuli
+particuliers, indépendant du point de vue, 3d
 
 TEO/PIT code les formes complexes, et AIT code des catégories de stimuli avec
 des fromes complexes, indépendance du point de vue, 3d
@@ -43,7 +44,10 @@ stimlui particuliers
 
 6 - _Comment la tâche de TMS sur l'OPA et l'OFA démontre-t-elle la modularité ?_
 
-<!-- TEST:  -->
+LA TSM sur OPA et OFA déontre la modularité en mettant en valeur une double
+dissociation de l'effet du la stimulation transcrânienne sur l'augmentation de
+seuil de détection de stimuli de scènes et de visages. Stimuler OPA augmente
+le seuil pour les maisons, et OFA pour les visages.
 
 Cette tâche consiste à faire de l'identification perceptive suite à un amorçage
 où on doit décider si c'est le même stimulus que celui d'avant, pendant qu'on
@@ -90,7 +94,8 @@ différents produisent la même stimulation
 
 14 - _Que codent V3 et V5 dans la voie dorsale ?_
 
-<!-- TEST:  -->
+V3 et V5 codent respectivmenet pour la forme à partir du mouvement et pour les
+mouvements cohérents
 
 v3 et v5 codent pour la forme à partir du mouvement puis pour la cohérence du
 mouvement ?
@@ -117,7 +122,8 @@ incapacité à pecevoir un stimulus dans
 
 19 - _Que montre la TMS du cortex pariétal dans une tâche de détection ?_
 
-<!-- TEST:  -->
+La TMS du cortex pariétal dans une tâche de décision cause uen extinction, ce
+qui montre l'importance du cortex pariétal dans la détection des stimuli
 
 Cause une extinction
 

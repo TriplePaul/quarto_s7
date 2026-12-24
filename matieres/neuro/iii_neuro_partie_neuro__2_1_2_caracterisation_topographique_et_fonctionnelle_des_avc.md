@@ -12,7 +12,7 @@ class: neuro
 
 1 - _Quel est l'objectif du diagnostic topographique ?_
 
-<!-- TEST:  -->
+L'objectif du diagnosituqe topographique est de 
 
 L'objectif du diagnostique topographique est d'identifeir les régions
 neurofonctionnelles impliquées ?
@@ -50,7 +50,7 @@ wernicke, hémianopsie latérale homonyme, atteintes visuo-spatiales
 
 7 - _Que associe un infarctus sylvien total droit ?_
 
-<!-- TEST:  -->
+NSU et atteintes visuo-spatiales
 
 atteintes visuo-spatiales, NSU
 
@@ -76,7 +76,8 @@ maladreses, douleurs, localisation très précise, fasciculations, amyotrophie
 
 12 - _Pourquoi surviennent des fasciculations dans une atteinte périphérique ?_
 
-<!-- TEST:  -->
+Les fasciculations surviennent dans une atteinte préipérique à caues du
+dénèrvement et le musce adopte une activité réflexe indépendante
 
 Car le muscle échappe au nerf et prend une activité réflexe indépendnante
 
@@ -99,7 +100,7 @@ On peut observer amyotrophie tégument froids
 16 - _Pourquoi l'anesthésie n'apparaît-elle pas dans une atteinte de la corne
 antérieure ?_
 
-<!-- TEST:  -->
+Car la corne antérieur ne porte que les signaux de proprioception
 
 L'anesthésie n'apparait pas dans une atteinte de la corne antérieur car elle
 véhiciule que les signaux de la somesthésie profonde ? non c'est la
@@ -120,7 +121,9 @@ primaire
 
 20 - _Comment débute la forme spinale de la SLA ?_
 
-<!-- TEST:  -->
+La forme spinale de la LSA commence avec dysfonctions de petits muscules, puis
+sasciluation, puis main cruse et en simienne, puis membre supérieure avec
+prédominance du syndrome pyramidal
 
 La forme spinale de la SLA début par des fasciculations des petits muscles, puis
 main creuse voir main simienne, puis membres inférieurs avec prédominance du

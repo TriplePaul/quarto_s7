@@ -24,7 +24,8 @@ crois ?
 3 - _À quel niveau se prend la décision de familiarité, et comment les URV et
 URN y sont-elles reliées ?_
 
-<!-- TEST:  -->
+La décision de familiarité se prend au niveau des NIS, auxquelles sont reliées
+dles URV d'1 à 1
 
 au niveau des NIS quand elles dépassent le seuil de conscience, qui doit donc
 être assez acitvé par l'excitation maintenue des URV URN. **Les NIS et URV sont
@@ -73,7 +74,8 @@ unité de temps à laquelle les neurones recalculent leur activation
 
 13 - _Comment la latence est-elle définie dans IAC ?_
 
-<!-- TEST:  -->
+La latence est définie par le nombre de cycles nécessaire au dépassement du
+seuil de conscience
 
 La latence est le nombre de cycles nécessaires au dépassement du seuil
 

@@ -73,14 +73,21 @@ main qui exprime mieux la volonté du patient
 12 - _Quels signes présentent l'hémisphère gauche « agnosique spatial » pour la
 main droite ?_
 
-<!-- TEST:  -->
+Pour la main droite, l'HG est apraxique construif, agraphie spatiale, acalculie
+spatiale.
 
 apraxie constructive droite, agraphie spatiale, acalculie spatiale
 
 13 - _Quels signes reflètent la dominance de l'HG (hémisphère droit
 « aphasique ») ?_
 
-<!-- TEST:  -->
+L'hD aphasie :
+
+1. anomie visuelle
+2. Alexie gauche
+3. petu pas réagir à une commande verbale
+4. anomie tactile
+5. agraphie apraxique ou aphasique
 
 anomie tactile, alexie, anomie visuelle, ne peut produire des mouvements sur
 commande verbale, et un dernier
@@ -114,7 +121,9 @@ part du principe qu'il y a un stimulus entier.
 
 18 - _Que montrent les figures chimères de visages ?_
 
-<!-- TEST:  -->
+Les figures chimères de visages montrent que les patients sont bien plus
+efficacess (rapides et précis) pour traiter les visages avec leur HD plutot que
+l'HG
 
 les figures de visages montrent que l'HD est plus performant que l'HG pour
 apparier des visages chimère, en répondant beaucoup plus vite et précisément
@@ -122,7 +131,9 @@ apparier des visages chimère, en répondant beaucoup plus vite et précisément
 19 - _Que révèle la comparaison de visages selon configuration d'ensemble ou
 éléments locaux ?_
 
-<!-- TEST:  -->
+La comparaison de viages selon la configuration d'ensemble ou éléments locaux
+montrre que l'HD est plutôt sensible aux traitements holsitques alros que HG
+locaux
 
 la division classique ? HD est plus fort pour comparer des changements de
 configuration, HG plus fort pour comparer différences d'éléments locaux

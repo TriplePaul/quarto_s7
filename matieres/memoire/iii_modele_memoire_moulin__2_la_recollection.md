@@ -37,7 +37,8 @@ Car on est souvent dans les mˆmes contextes pour la vie réelle
 
 5 - _Qu'est-ce que l'interférence en mémoire ?_
 
-<!-- TEST:  -->
+L'interférence en mémiore est le fait que les informations se font concurrence
+au moment du rappel, ce qui produit des oublis et des confusions
 
 L'interférence en mémoire est quand une information gêne le rappel (encodage? )
 -> les informations sont en concurrence au moment du rappel ce qui produit des
@@ -111,7 +112,12 @@ en énonçant plusieurs vrais souvenir et introduisant u nsouvenir crédilbe
 
 17 - _Qu'est-ce que l'inflation par l'imagination ?_
 
-<!-- TEST:  -->
+L'inflation par l'imagination est le fait que générer des souvenirs imaginaires
+nous fait utiliser les mêmes ressources de simulation qu'on utilise pour la
+récollection, donc lorsqu'on doit juger de la plausibilité d'un évènement sur la
+base de la recollection, on confond les sources et prenons comme vécu des
+choses qu'on vient d'imaginer. Imaginer des évènements augmente la certitude
+qu'ils soient arrivés.
 
 inflation par imagination est le fait qu'on induit des confusions de sources en
 faisant produire beaucoup d'évènements improbables. Imaginer et souvenirs

@@ -55,7 +55,9 @@ Soit adapter soit changer le modèle
 10 - _Pourquoi l'amorçage ne prouve-t-il plus l'existence des unités de
 reconnaissance ?_
 
-<!-- TEST:  -->
+L'amorçage ne prouve pas l'existence des unités de reconnaissance car l'effet
+pourrait être expliqué par un apprentissage procédural qui n'implique donc pas
+la mémoire sémantique
 
 L'amorçage ne prouve plus l'existence des unités de reconnaissance car ?????
 les performances pourraient être expliquées par un apprentissage procédural, et
