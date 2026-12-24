@@ -16,8 +16,8 @@ ne cherche pas a enseigner des savoirs, qui sont trop changeants, mais du
 savoir-faire. Pour comprendre le domaine il faut comprendre ses enjeux.
 
 ## 1. Rôle et nature des modèles en Psychologie Cognitive
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-09-09 last=2026-12-18 next=2026-12-24 history=2026-09-11:g,2026-12-18:g -->
-<!-- deck: ii_modele_memoire_cours__1_role_et_nature_des_modeles_en_psychologie.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-09-09 last=2026-12-24 next=2027-01-08 history=2026-09-11:g,2026-12-18:g,2026-12-24:g -->
+<!-- deck: iii_modele_memoire_cours__1_role_et_nature_des_modeles_en_psychologie.md -->
 
 ### 1.1. Quelles contraintes pour un modèle de la mémoire ?
 
