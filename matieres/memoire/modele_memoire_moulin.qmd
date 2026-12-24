@@ -997,8 +997,8 @@ jugements métacognitifs utilisent des processus disponibles.
 ![](/assets/banner_inhibition.webp)
 
 ## 5. L'inhibition
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-06 last=2026-12-18 next=2026-12-24 history=2026-12-16:g,2026-12-18:g -->
-<!-- deck: ii_modele_memoire_moulin__5_l_inhibition.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-12-06 last=2026-12-24 next=2027-01-08 history=2026-12-16:g,2026-12-18:g,2026-12-24:g -->
+<!-- deck: iii_modele_memoire_moulin__5_l_inhibition.md -->
 
 ### 5.1. L'oubli
 
