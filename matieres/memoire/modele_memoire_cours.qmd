@@ -271,8 +271,13 @@ création de nouveaux lien en mémoire sémantique plutôt que de nouvelles
 connaissances.
 
 ## 2. Comment faire appel à la mémoire ?
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-09-16 last=2026-12-19 next=2026-12-25 history=2026-09-17:g,2026-12-19:g -->
-<!-- deck: i_modele_memoire_cours__2_comment_faire_appel_a_la_memoire.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-09-16 last=2026-12-26 next=2027-01-10 history=2026-09-17:g,2026-12-19:g,2026-12-26:g -->
+<!-- deck: ii_modele_memoire_cours__2_comment_faire_appel_a_la_memoire.md -->
+
+<!-- mais en fait pourquoi est-ce que c'est si important de contrôler pour
+la mémoire explicite ? Pourquoi on veut que la mémoire implicite ? parce que
+c'est ce que mesure l'armoçage et les autres tests indirects, donc s'il y a
+contamination alors notre mesure n'est pas pure -->
 
 ### 2.1. Le point de vue de l'expérimentateur : direct/indirect
 
