@@ -722,8 +722,8 @@ Test de Wada aussi
 --------------------------------------------------------------------------------
 
 ## 4. Syndromes cognitifs et maladies neurodégénératives avec troubles cognitifs
-<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-14 last=2026-12-10 next=2026-12-25 history=2026-11-28:g,2026-12-04:g,2026-12-10:g -->
-<!-- deck: i_neuro_partie_neuro__4_syndromes_cognitifs_et_maladies_neurodegeneratives.md -->
+<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-11-14 last=2026-12-26 next=2027-02-02 history=2026-11-28:g,2026-12-04:g,2026-12-10:g,2026-12-26:g -->
+<!-- deck: ii_neuro_partie_neuro__4_syndromes_cognitifs_et_maladies_neurodegeneratives.md -->
 
 ::: {.callout-note}
 Pas examen complémentaire, les crtières diangostiques aussi, les tests c'est
@@ -867,6 +867,8 @@ informativité, participation) :
 - Fonctions visuo-perceptives : épreuves spécifiques pour l'identification
   visuelle (gnosies) etzs les fonctions visuo-spatiales (voie du WHAT et du
   WHERE)
+
+![](/assets/tests_troubles_cognitifs.png)
 
 ![MMSE](/assets/mmse.png)
 
