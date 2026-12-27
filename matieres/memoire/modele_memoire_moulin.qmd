@@ -1109,8 +1109,8 @@ liste, il y a donc bien eu un oubli de la première liste.
 ![](/assets/banner_memoires_involontaires.webp)
 
 ## 6. La mémoire automatique et involontaire
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-12-06 last=2026-12-20 next=2026-12-26 history=2026-12-19:g,2026-12-20:g -->
-<!-- deck: iii_modele_memoire_moulin__6_la_memoire_automatique_et_involontaire.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-12-06 last=2026-12-27 next=2027-01-11 history=2026-12-19:g,2026-12-20:g,2026-12-27:g -->
+<!-- deck: iv_modele_memoire_moulin__6_la_memoire_automatique_et_involontaire.md -->
 
 ::: {.callout-note}
 Repris en partie par IA sur la base du cours du drive car j'avais beaucoup
