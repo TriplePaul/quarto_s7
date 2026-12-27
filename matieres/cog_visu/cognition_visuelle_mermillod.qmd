@@ -516,8 +516,8 @@ de connexions latérales ou d'afférences do cortex. C'est pas le cas des IA je
 crois.
 
 ## Chapitre 2 --- Après V1 : processus de cognition visuelle
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-09-22 last=2026-12-21 next=2026-12-27 history=2026-09-24:g,2026-12-21:g -->
-<!-- deck: i_cognition_visuelle_mermillod__1_la_voie_ventrale.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-09-22 last=2026-12-27 next=2027-01-11 history=2026-09-24:g,2026-12-21:g,2026-12-27:g -->
+<!-- deck: ii_cognition_visuelle_mermillod__1_la_voie_ventrale.md -->
 
 Vision est un quart du cortex.
 
