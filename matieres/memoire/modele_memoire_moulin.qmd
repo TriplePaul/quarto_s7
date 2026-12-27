@@ -1293,6 +1293,9 @@ récupération mnésique. »
 
 ![L'ASM active le DNM](/assets/dnm_dan_switch.png){width=60%}
 
+Donc, lorsque l'attention est engagée sur quelque chose d'externe, elle n'est
+pas disponible pour traiter des souvenirs, qui sont propres au DMN.
+
 ![](/assets/detournement_regard.png){width=70%}
 
 #### Processus de seuil
