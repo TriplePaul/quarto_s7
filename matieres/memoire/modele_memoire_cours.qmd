@@ -387,7 +387,8 @@ par explicite/implicite.**
 <!-- source: 3_unites_reconnaissance.md -->
 
 ## 3. Les modèles de la mémoire sémantique
-<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-09-23 last=2026-11-17 next=2026-12-25 history=2026-09-24:g, 2026-09-29:g, 2026-10-14:g, 2026-11-17:g -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-09-23 last=2026-12-27 next=2027-01-02 history=2026-09-24:g,2026-12-27:g -->
+<!-- deck: i_modele_memoire_cours__3_les_modeles_de_la_memoire_semantique.md -->
 
 ### 3.1. Contraintes issues de la métaphore représentationnelle
 
