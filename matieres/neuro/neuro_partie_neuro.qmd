@@ -421,8 +421,8 @@ amyotrophie très importante.
 --------------------------------------------------------------------------------
 
 ## 3. Épilepsie
-<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-09-17 last=2026-12-20 next=2026-12-26 history=2026-09-18:g,2026-12-20:g -->
-<!-- deck: i_neuro_partie_neuro__3_epilepsie.md -->
+<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-09-17 last=2026-12-27 next=2027-01-11 history=2026-09-18:g,2026-12-20:g,2026-12-27:g -->
+<!-- deck: ii_neuro_partie_neuro__3_epilepsie.md -->
 
 ### 3.1. Historique et définitions
 
