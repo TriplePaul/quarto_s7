@@ -308,8 +308,8 @@ orientation, fréquence spatiale, mouvement, disparités. On a donc un codage
 d'une multitude de cartes rétinotopiques.
 
 #### 4. Atteintes des radiations optiques ou du cortex primaire
-<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-23 last=2026-12-13 next=2026-12-28 history=2026-11-27:g,2026-12-02:g,2026-12-13:g -->
-<!-- deck: i_cognition_visuelle_dup__4_atteintes_des_radiations_optiques.md -->
+<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-11-23 last=2026-12-28 next=2027-02-04 history=2026-11-27:g,2026-12-02:g,2026-12-13:g,2026-12-28:g -->
+<!-- deck: ii_cognition_visuelle_dup__4_atteintes_des_radiations_optiques.md -->
 
 ##### Hémianopsie & Blindsight
 
