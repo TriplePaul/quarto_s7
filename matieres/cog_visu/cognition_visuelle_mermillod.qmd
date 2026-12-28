@@ -403,7 +403,9 @@ indépendante de la position exacte, comme les cellules complexes). Ces couches
 convolution-pooling compressent l'information avant de la donner aux perceptrons
 multicouches.
 
-![De V1 au Perceptron](../../assets/v1_to_perceptron.png){width=70%}
+![Perceptron](/assets/perceptron_diagramme.png){width=80%}
+
+![De V1 au Perceptron je crois ?](/assets/v1_to_perceptron.png){width=70%}
 
 ![Perceptron Multicouche](/assets/perceptron_multicouche.png){width=70%}
 
@@ -411,6 +413,27 @@ Un perceptron seul (une seule couche) n'a pas de convolutions : il reçoit
 directement un vecteur plat et le transforme en une sortie par somme pondérée +
 seuil. Ce sont les CNN qui introduisent les couches convolution-pooling
 **avant** les couches denses du MLP.
+
+Donc, pour clarifier, dans un CNN il y a :
+
+Des **convolutions** : c'est un filtre qui va permettre de détecter des motifs
+sur des portions de l'image. Comment ? Il est constitué d'un grille de poids,
+choisis pour que les sommes qu'ls produisent soit maximale quand le motif
+cherché est détecté. Cela produit une **carte d'activation**. Ils sont
+construits par apprentissage : on part d'un filtre aléatoire, le teste, et
+évaluons son erreur. Ensuite, on calcule comment chaque poids peut être ajusté
+pour diminuer l'erreur, et on répète.
+
+Dans le système visuel, elles sont faites par les cellules simples, par les
+Gabor. S'il n'y avait pas cette étape, les neurones de catégorisation devraient
+analyser tous les pixels d'une image en même temps, ce qui est bien trop dur. Le
+perceptron simple ne fait pas de convolutions.
+
+Du **pooling** : un échantillonnage de chaque zone de la carte d'activation, par
+exemple en gardant l'activation maximum (pooling "max"). Cela permet de réduire
+énormément la taille des cartes, et de réduire la dépendance de la position.
+
+![1: convolution, 2-3: pooling "max"](/assets/pooling_max.png){width=60%}
 
 ::: {.callout-note title="Explications bonus IA" collapse=true}
 Concrètement, ce que contient une couche **convolution-pooling** et comment elle
