@@ -6,8 +6,8 @@ toc-depth: 4
 # Partie II - E. Dupierrix
 
 ## Introduction
-<!-- srs: stage=3 ease=2.65 interval=16 lapses=0 created=2026-11-12 last=2026-12-12 next=2026-12-28 history=2026-11-13:e,2026-12-05:g,2026-12-12:g -->
-<!-- deck: ii_cognition_visuelle_dup__introduction.md -->
+<!-- srs: stage=4 ease=2.65 interval=42 lapses=0 created=2026-11-12 last=2026-12-28 next=2027-02-08 history=2026-11-13:e,2026-12-05:g,2026-12-12:g,2026-12-28:g -->
+<!-- deck: iii_cognition_visuelle_dup__introduction.md -->
 
 Il y a l'expérience phénoménologique consciente immédiate en 3D, riche,
 détaillée, unifiée, continue. Il y a plusieurs processsus qui produisent cette
