@@ -211,7 +211,8 @@ images en 2 dimensions.
 
 <!-- source: 2_approche_neuro_freq.md -->
 
-<!-- srs: stage=4 ease=2.65 interval=49 lapses=0 created=2026-09-15 last=2026-11-10 next=2026-12-28 history=2026-09-16:g, 2026-09-21:g, 2026-10-05:g, 2026-11-10:e -->
+<!-- srs: stage=2 ease=2.50 interval=6 lapses=0 created=2026-09-15 last=2026-12-28 next=2027-01-03 history=2026-09-16:g,2026-12-28:g -->
+<!-- deck: i_cognition_visuelle_mermillod__5_frequences_spatiales_approche_computation.md -->
 
 La vision périphérique est en basse fréquence spatiale est centrale haute
 fréquence, mais pourquoi ?
