@@ -1117,7 +1117,8 @@ unités de reconnaissance, mais alors, d'où pourrait venir la familiarité ?
 <!-- td5 -->
 
 ## 4. Sortir la familiarité des représentations avec les modèles de fluence
-<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-24 last=2026-12-14 next=2026-12-29 history=2026-12-01:g,2026-12-03:g,2026-12-14:g -->
+<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-11-24 last=2026-12-29 next=2027-02-05 history=2026-12-01:g,2026-12-03:g,2026-12-14:g,2026-12-29:g -->
+<!-- deck: i_modele_memoire_cours__4_sortir_la_familiarite_des_representations_avec_les_modeles_de_fluence.md -->
 
 > Examen : à la fin du TD, il met à la fois le contenu du cours et un sujet type
 > examen pour pouvoir s'entraîner. On aura ptet une question sur la fluence, il
