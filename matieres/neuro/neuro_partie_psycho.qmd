@@ -1133,6 +1133,8 @@ visuel. Sans contrôle de l'encodage, donc on ne l'utilise plus trop.
 
 ![Processus objectivés](/assets/procedure_rappel_16_items.png){width=80%}
 
+![](/assets/illustration_16_items.png){width=60%}
+
 3 --- **Test des portes** évalue la mémoire explicite visuelle.
 
 ![Procédure](/assets/test_portes.png){width=80%}
