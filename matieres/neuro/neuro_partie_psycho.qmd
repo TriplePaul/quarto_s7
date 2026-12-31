@@ -1583,9 +1583,6 @@ La troisème étape est la caractérisation de l'agnosie
 La première étape de cette étape est de situer le déficit dans la dichotomie
 associative/aperceptive.
 
-<!-- FIX: attends mais est-ce que c'est une agnosie et non pas juste un trouble
-du traitement sensoriel ?? -->
-
 1 --- **Agnosie de la forme** atteint les processus précoces, déficit de la
 détection des traits élémentaires, voir @fig-classification-agnosies :
 
@@ -1979,7 +1976,3 @@ On sera pas intérrogés sur Parkinson
 
 > Il faut réussir à bien traduire les symptômes en langage neuropsycho. Il faut
 > non seulement faire une liste, mais faut faire lien avec grand syndromes etc
-
---------------------------------------------------------------------------------
-
-![Points communs entre les aphasies](/assets/points_communs_aphasies.png){#fig-aphasies}
