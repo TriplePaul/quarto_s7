@@ -1222,7 +1222,8 @@ de la mémoire rétrograde affectant épisodique et sémantique.
 
 2 --- Le **syndrome amnésique diencéphalique** ou **syndrome de Korsakoff** est
 secondaire à une carence en vitamine B1, débutant souvent par un état
-confusionnel, avec problèmes de mouvements oculaires, confusion, somnolence.
+confusionnel, avec problèmes de mouvements oculaires, confusion, somnolence
+(symptômes frontaux).
 
 - Amnésie antérograde massive
 - Amnésie rétrograde plus étendue avec gradient temporel
@@ -1237,7 +1238,7 @@ l'installation habituellement brutale d'un syndrome amnésique, régressant
 spontanément après un délai variable et ne laissant habituellement pas de
 séquelle.
 
-- Oubli à mesure
+- Oubli à mesure (c'est juste le sypmtôme de l'oubli à mesure)
 - Frange d'amnésie rétrograde variable
 
 L'épisode est marqué d'une perplexité anxieuse, questions itératives,
@@ -1263,7 +1264,9 @@ minutes). S'inscrit dans le cadre du syndrome subjectif des traumatisés
 crâniens, accompagné par d'autres symptômes. Rarement corroboré par des tests.
 C'est donc surtout par la plainte qu'on peut le connaître. **Troubles de mémoire
 persistants**, affectannt ME et/ou MS, peut être séquelle de TC sévère après que
-l'amnésie post-traumatique est régressé.
+l'amnésie post-traumatique est régressé. Soit plainte mineure subjective soit
+plus sévère qui fait suite à un trauma crânien sévère qui fait amnésie post
+traumatique de plus de 24h.
 :::::
 
 ::::: {.column width="33%"}
