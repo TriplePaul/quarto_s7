@@ -599,10 +599,6 @@ association LGN/cortex extrastriés que chez patients sains.
 
 --------------------------------------------------------------------------------
 
-::: {.callout-important}
-FIN DU COURS REPRIS CORRECTEMENT
-:::
-
 ## Chapitre 2 - Perception des formes, des objets et des scènes
 <!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-24 last=2026-12-19 next=2027-01-03 history=2026-12-05:g,2026-12-13:g,2026-12-19:g -->
 <!-- deck: i_cognition_visuelle_dup__chapitre_2_perception_des_formes_des_objets.md -->
