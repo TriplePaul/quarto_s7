@@ -1088,8 +1088,8 @@ bilatérales, mais réussissent bien les tâches implicites.
 --------------------------------------------------------------------------------
 
 ## 5. Troubles mnésiques
-<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-12-07 last=2026-12-15 next=2026-12-30 history=2026-12-08:g,2026-12-09:g,2026-12-15:g -->
-<!-- deck: iii_neuro_partie_psycho__4_troubles_mnesiques.md -->
+<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-12-07 last=2026-12-31 next=2027-02-07 history=2026-12-08:g,2026-12-09:g,2026-12-15:g,2026-12-31:g -->
+<!-- deck: iv_neuro_partie_psycho__4_troubles_mnesiques.md -->
 
 ::: {.callout-note}
 Très recopié du drive (❤️)
