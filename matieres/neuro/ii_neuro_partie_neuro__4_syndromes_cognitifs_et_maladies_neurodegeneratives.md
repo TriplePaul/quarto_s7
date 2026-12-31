@@ -22,7 +22,13 @@ Sporadique ou génétique ?
 
 3 - _Quels types de facteurs peuvent expliquer la réserve cognitive ?_
 
-<!-- TEST:  -->
+Les facteurs expliquant la réserve cognitive sont :
+
+1. Génétiques (protecteurs, à risque, causaux)
+2. Cognitifs (vitesse de traiment ?)
+3. Vasculaires ()
+4. Environnementaux
+5. Cérébraux et organiques (métabolique, réserve cérébrale)
 
 5 types de facteurs :
 
@@ -34,7 +40,8 @@ Sporadique ou génétique ?
 
 4 - _Que sont les maladies neurodégénératives cognitives (MNDC) ?_
 
-<!-- TEST:  -->
+Ce sont des troubles neurogénératifs qui altèrent le copmortement et la
+cognition.
 
 Les maladies neurodégénératives cognitives sont des maladies
 
@@ -44,7 +51,7 @@ L'accumulation de béta-amyloïde cause une inflammation des neurones qui les tu
 
 6 - _Quel est l'effet de l'anomalie des protéines Tau ?_
 
-<!-- TEST:  -->
+Perturbation du transport inter-neurone
 
 Perturbation du transport inter-neurones
 
@@ -62,7 +69,10 @@ maladie
 
 8 - _Quels sont les quatre stades cliniques des MNDC ?_
 
-<!-- TEST:  -->
+- Sub-clinique -> asymptomatique
+- Plainte isolée : non objectivée
+- Trouble neurcognitif mineur : objectivé, perte d'autonomie faible
+- Trouble neurcognitif majeur : objectivé, perte d'autonomie forte
 
 Les 4 stades clinqiues :
 
@@ -80,9 +90,19 @@ neurocognitif majeur
 
 MMSE qui évalue praxie gnosie langage mémoire calcul ?
 
+<!-- TEST:  -->
+
 10 - _Quels domaines peuvent explorer les examens neurocognitifs ?_
 
-<!-- TEST:  -->
+Les examens neurocognitifs peuvent explorer 3 domaiens :
+
+- Mnésique
+- Non mnésique
+  - Langage
+  - FE
+  - Gnosie
+  - Praxie
+- Comportemental
 
 On évalue les domaines touchése à partir des résultats del a MMSE donc on
 retrouver ses dimensions : langage gnosie et praxie
@@ -116,6 +136,9 @@ Les 5 mots dubois évaluent la mémoire
 
 <!-- TEST:  -->
 
+Le test de l'horloge fait praxie, gnosie, capacités visuo-constructive. Praxie,
+FE, capacité visuo-constructivs, gnosiees
+
 FE, praxie, gnosie, capacité visuo-constructive
 
 16 - _Que mesurent le DENO BEC et le DTLA ?_
@@ -124,7 +147,7 @@ Deno bec langage et dénomination
 
 17 - _Qu'évaluent les épreuves visuo-perceptives ?_
 
-<!-- TEST:  -->
+Gnosie et visuo-percetif
 
 Gnosie, fonctions visuo-perceptives
 
@@ -136,7 +159,7 @@ praxie
 
 19 - _Que doit-on identifier lors de l'entretien clinique ?_
 
-<!-- TEST:  -->
+On doit identifier autonomie, autes torubles, autonomie
 
 Trouble cognitifs, comportementaux, autonomie, et autres troubles neurologiques
 

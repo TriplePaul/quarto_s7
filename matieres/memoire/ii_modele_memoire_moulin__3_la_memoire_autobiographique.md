@@ -12,7 +12,8 @@ class: memoire
 
 1 - _Qu'est-ce que la mémoire autobiographique ?_
 
-<!-- TEST:  -->
+La mémoire autobiographique est l'ensemble des connaissances pertinentes pour le
+soi, épisodiques et sémantiques
 
 La mémoire autobiogrpahique est la mémiore liée à notre identité ?
 
@@ -67,7 +68,9 @@ ah ba voila
 
 10 - _Qu'est-ce que le TST (twenty-statements test) ?_
 
-<!-- TEST:  -->
+Le TST est un test qui évalue la personnalité. Il met en valeur que les
+évènements importants sont pas attribués à l'âge mais leur importance pour le
+osi
 
 Le TST est un test qui cherche à objectiver la personnalité. Il permet ede
 mettre en valeur que les évènements importants ne sont pas attribués selon l'âge
@@ -101,7 +104,8 @@ souvenir autobiographique pour l'activer ou non
 
 15 - _Que regroupe le Self à long terme ?_
 
-<!-- TEST:  -->
+Le self à long terme regroupe le soi-concept et les connaissances de base sur le
+soi (autobiographiques de base)
 
 Le soi conceptuel, et les connaissanes autobigraphique de base
 

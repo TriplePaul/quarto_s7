@@ -32,7 +32,8 @@ Taille, rotation
 
 6 - _Que conclut-on sur les cellules qui répondent à des formes ou catégories ?_
 
-<!-- TEST:  -->
+On conclut que y'a des neurones spécifiques aux catégories, et pas de neurone
+grandm-,ère
 
 Qu'elles répondent aux formes et catégories mais pas neurones grand-mère (le
 neurone grand mère c'est dans l'hippocampe plus tard)
@@ -60,7 +61,8 @@ Top-down
 
 12 - _Sur quoi repose l'hypothèse du cerveau prédictif ?_
 
-<!-- TEST:  -->
+Que le cerveau prédit à partir des BFS la forme du stimulus qu'il va voir pour
+optimiser sa détection avec les HFS par rétro injection
 
 Que notre perception fait des prédictions à partir de séries temporelles pour
 meiux catégoriser, en se basant sur les BFS et rétro-injection top down pour

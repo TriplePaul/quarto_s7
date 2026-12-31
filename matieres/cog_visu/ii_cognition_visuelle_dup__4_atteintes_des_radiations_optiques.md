@@ -46,7 +46,7 @@ de son champ visuel. On lui demande de reproduire l'orientation de la barre
 8 - _Quels types de réponses le patient donne-t-il lors de l'analyse
 périmétrique ?_
 
-<!-- TEST:  -->
+Ils doivent dire dans quel sens est orienté une baguette
 
 Apparie verbalement à une autre barre, reproduit avec la main, va pour
 l'attrapper ?
@@ -65,7 +65,8 @@ faire des saccades vers une cible qu'il ne peut pas voir
 
 11 - _Que fait-on dans la manipulation par TMS chez l'humain ?_
 
-<!-- TEST:  -->
+Dans la TMS on cause par inhibitino de V1 une disparition de la barre, mais les
+patients savent quand même répondre au-delà du hasrd.
 
 On inhibe V1 à différents moments après la présentation d'un stimulus pour voir
 si il peut le détecter, et on voit qu'autour de 100-120ms l'inhibition cause une
@@ -77,7 +78,7 @@ aurait donc des compétences résiduelles implicites.
 
 12 - _Quels autres cas révèlent un traitement visuel implicite ?_
 
-<!-- TEST:  -->
+Tâche du postage
 
 Lésions du cortex extrastrié dans la tâche du postage
 
@@ -141,7 +142,8 @@ bilatérales
 
 23 - _Quels effets mesurent les thérapies de compensation ?_
 
-<!-- TEST:  -->
+Les thérapies de compensation visent à effet top-down par apprentissage à
+diriger l'attention dans le champ visuel atteint pour, baisse tr, mei
 
 Baisse de TR, augmentation du champs de recherche visuelle, meilleurs scores aux
 questionnaires subjectifs

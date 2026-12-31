@@ -110,7 +110,9 @@ bidirectionnel
 19 - _Que mesure la tâche CID et que montre la relation entre implicite et
 explicite ?_
 
-<!-- TEST:  -->
+La tâche de CID montre que les scores de mémoire implicite et explicite sont
+corrélés. Ce processus sont donc non indépendants, et on pourrait donc envisager
+des performances de mémoire intermédiaires à ces deux niveaux de conscience.
 
 La tâche mesure le temps de réponse de ~reconnaissance implicite~
 **identification**, en corrélation avec le rappel explicite **soit la

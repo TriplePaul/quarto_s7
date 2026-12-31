@@ -66,7 +66,10 @@ stimulus.
 10 - _Quel est le principe de l’expérience de Witherspoon et Allan (1985) sur le
 temps de présentation ?_
 
-<!-- TEST:  -->
+Leur expérience montre que pour un même temps de présentation, les stimulus
+familiers sont jugés comme durant plus longtemps. C'est donc une attribution de
+la fluencre à une carctéristique du stimulus, alors que la source de cette
+fluence est la familiarité.
 
 Les participants doivent juger du temps de présentations de phrases. Pour qu'ils
 ne perçoivent pas la supercherie et pour faire une phase d'apprentissage, on
@@ -115,7 +118,8 @@ et al. (1987) ?_
 16 - _Que prédit l’hypothèse de fluence dans l’expérience de Mandler et al.
 (1987) ?_
 
-<!-- TEST:  -->
+L'hypothèse de fluence propose que la fluence dans une tâche d'attribution de
+caractéristique va être attribuée à des caractéristiques de l'objet
 
 la fluence est attribuée à la caractéristique demandée
 
@@ -127,8 +131,8 @@ que cerveau émotionnel marche pa
 18 - _Pourquoi un test de reconnaissance classique est-il inutilisable après un
 flash subliminal ?_
 
-<!-- TEST:  -->
-
+Le test de reconnaissance classique n'est pas utilisable que un participant
+Q
 test de reconnaissance classique est inutilisable après un flash subliminal car
 on ne pense pas l'avoir vu donc le participant ne voit pas de sens à la tâche.
 Ils vont donc réllement reepondre au hasard

@@ -60,7 +60,7 @@ ah ben
 10 - _Quelles sont les conséquences comportementales du syndrome amnésique
 permanent, et quelles mémoires restent préservées ?_
 
-<!-- TEST:  -->
+Anosognosie, confusion, perte d'autonomie. MI et MP
 
 Anosognosie, confusion, perte d'autonomie. Procédurale et implicite
 
@@ -112,13 +112,15 @@ crânien
 20 - _Quels troubles de la mémoire accompagnent les pathologies sous-corticales,
 et qu’est-ce qui les distingue du syndrome amnésique ?_
 
-<!-- TEST:  -->
+autrse petubations
 
 Les pathologies sous-corticales peuvent conduire à d'autres perturbations
 
 21 - _Comment se présente une amnésie psychogène ou dissociative ?_
 
-<!-- TEST:  -->
+Une amnésie psychogène se présente suite à un évèwenement stressantq ue
+l'individu ne peut pas accepter, se fait à propos d'une catégorie ou période
+spécifique.
 
 L'amnésie psychogène ou dissociative se présente comme une perte de souvenirs
 centrée sur une période ou catégorie spécifique. Le patient n'est pas alerté ou

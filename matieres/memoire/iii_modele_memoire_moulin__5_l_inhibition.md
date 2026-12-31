@@ -12,7 +12,12 @@ class: memoire
 
 1 - _Quelles sont les quatre idées qui cherchent à expliquer l'oubli ?_
 
-<!-- TEST:  -->
+Les 4 idées qui cherchent à expliquer l'oubli sont :
+
+1. Inhibition
+2. Interférence
+3. Dégradation
+4. Perte d'accès
 
 1. Inhibition
 2. Dégradation de la trace
@@ -38,7 +43,9 @@ l'activation des autres avec lesquelles elle est en conccurence
 
 5 - _Quel est le rôle de l'inhibition ?_
 
-<!-- TEST: celle d'après aussi -->
+Le rôle de l'inhibition est de baisser l'activation des informations non
+pertinentes pour que les traitements importants puissent tous être faits sur le
+stimulus pertinent.
 
 L'inhibition permet de ne pas activer les informations qui ne sont pas
 pertinentes, pour pouvoir avoir le traitement le plus efficace du stimulus cible
@@ -51,7 +58,8 @@ plus il inhibe les distracteurs
 
 7 - _Qu'est-ce que l'oubli induit par la récupération (RIF) ?_
 
-<!-- TEST:  -->
+Le RIF est un phénomène qui montre que récupérer des informations bloque
+temporairement le rappel des autres informations
 
 L'oubli induit par la récupération est l'effet que la récupéartion
 d'informations peu temporairement bloquer le rappel d'autres informations, ce
@@ -77,7 +85,10 @@ d'entraîenemnt
 
 11 - _Quelle limite est soulignée à propos de l'expérience RIF classique ?_
 
-<!-- TEST:  -->
+Dans l'expérience de RIF classique, on utilise le même indice de catégorie
+pendant la phase d'entraînement et de rappel. Il se pourrait donc que ce soit
+simplement le lien catégorie-items qui soit inhibés, et non pas les
+représentations des items directements.
 
 On ne montre pas que l'inhibition porte sur les représentations des items, elel
 pourrait être liée à l'indice de rappel, car on utilise le même pour l'encodage

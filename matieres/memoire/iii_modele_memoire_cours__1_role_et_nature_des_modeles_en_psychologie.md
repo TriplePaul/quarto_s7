@@ -12,7 +12,7 @@ class: memoire
 
 1 - _Quelles sont les trois manières d'exprimer le concept de mémoire ?_
 
-<!-- TEST:  -->
+apprentissage, comprendre lem onde, mémoire des évènements
 
 mémoire par apprentissage, mémoire pour copmrendre le monde, mémiore des
 évènements

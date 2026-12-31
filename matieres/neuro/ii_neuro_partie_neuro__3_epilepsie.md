@@ -108,7 +108,8 @@ On va lui faire une exérèse, voir une chirurgie palliative.
 
 19 - _Quelles sont les complications post-critiques de l'épilepsie ?_
 
-<!-- TEST:  -->
+Les ccomplications sont amnésie postt-criqituqe, confusion post-criqiute, et
+psychose post-critique
 
 Amnésie post-critqiue, confusion post-critique, psychode post-critique
 
@@ -177,3 +178,5 @@ traitement ; risque de cicatrice épileptogène à long terme.
 
 20 - DMN affecté, disconnexion fronto-temporale, perte de créativité,
 comorbidités dont dépression, apnée du sommeil, TDAH.
+
+erreur standard c'est s^2 / n

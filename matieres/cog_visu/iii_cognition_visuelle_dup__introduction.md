@@ -48,7 +48,8 @@ conscient
 
 9 - _Qu'est-ce que la perception ?_
 
-<!-- TEST:  -->
+La perception : produit de l'ensemble des traitements basés usr les sensations
+par le système visuel et cognitif.
 
 La perception est le produit de l'ensemble des traitements basés sur les
 sensations, qui nous permet de nous construire une image du monde et d'agir en
@@ -74,7 +75,7 @@ Les processus attentionnels compliquent l'étude de la perception car
 14 - _Quels sont les enjeux de neuropsychologie qui motivent l'étude de la
 perception visuelle ?_
 
-<!-- TEST:  -->
+Rééducation prise en charge et compensation
 
 prendre en charge, rééducation, compensation des troubles
 
