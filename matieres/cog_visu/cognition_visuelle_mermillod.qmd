@@ -462,8 +462,6 @@ transforme l'image avant les perceptrons :
   matrice de poids pleine) → sortie (ex. probabilité par classe). Chaque couche
   ne voit que la sortie de la précédente, et filtres comme poids du MLP sont
   appris par descente du gradient.
-
-![Exemple de pooling "max"](/assets/pooling_max.png){width=60%}
 :::
 
 Pourquoi si tard ? Parce que convoluer un filtre sur toute une image était très
