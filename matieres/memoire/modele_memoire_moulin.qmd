@@ -1424,6 +1424,8 @@ catégorie, on regarde le TR pour identifier le mot. La relation est **linéaire
 Relation systématique entre temps de réaction et catégorisation → **un seul et
 même système**.
 
+![](/assets/tache_entre_episodique_et_implicite.png){width=80%}
+
 **Deux explications qui s'opposent** :
 
 - **Stark & McClelland (2000)** : la mémoire implicite et la mémoire explicite
