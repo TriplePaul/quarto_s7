@@ -1124,6 +1124,12 @@ unités de reconnaissance, mais alors, d'où pourrait venir la familiarité ?
 > examen pour pouvoir s'entraîner. On aura ptet une question sur la fluence, il
 > faut qu'on soit capable d'expliquer ce qu'est la différence et l'appliquer.
 
+::: {.callout-important}
+J'ai pris des notes chaotiques et abandonné l'idée de reprendre le cours car on
+est proche des partiels. J'ai utilisé le cours du drive qui est très bien tout
+seul. Donc je vous déconseille de lire cette partie.
+:::
+
 ### 4.1. Les fonctions de la mémoire
 
 Il y a donc deux idées concurrentes sur ce qu'est la familiarité :
@@ -1233,7 +1239,7 @@ déjà vus. Et le résultat est que sur les conditions "plus brillant", on a des
 réponses plus hautes pour les stimuli anciens, et "plus sombre", il y a aussi
 plus de réponses pour les stimuli ancien.
 
-<!-- FIX: FINIR je pense pas que c'est vraiment juste -->
+<!-- fix: FINIR je pense pas que c'est vraiment juste -->
 
 Ces conditions sont tout à fait artificielles, mais intéressantes. Sur l'une, il
 y a indicateur de fluence. **Ici on peut grâce à notre design la faire impacter
