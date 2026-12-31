@@ -739,6 +739,8 @@ portant sur des stimuli visuels. Différent processus peuvent dysfonctionner :
   - Test de rotation spatiel : indiquer si une figure tournée correspond à la
     figure de la cible
 
+![](/assets/tests_visuo_spatiaux.png){width=70%}
+
 2 --- **Versant perceptif**, difficultés perceptifs quand les stimuli visuels
 sont, soit appauvris, soit au contraire, complexifiés.
 
@@ -751,9 +753,9 @@ sont, soit appauvris, soit au contraire, complexifiés.
   - Épreuve de 15 objets de pillon : identifier le plus d'objets possibles en un
     temps donné (objets tous mélangés)
 
-![Démerdez vous](/assets/tests_visuo_spatiaux.png){width=70%}
-
 On ne s'attend pas à la latéralisation des performances.
+
+![](/assets/troubles_visuo_spatiaux_versant_perceptif.png){width=70%}
 
 #### 3.2.3. L'acalculie spatiale
 
