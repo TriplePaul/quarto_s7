@@ -832,8 +832,8 @@ de tout perdre.
 ![](/assets/banner_metamemoire.webp)
 
 ## 4. La métamémoire
-<!-- srs: stage=3 ease=2.50 interval=15 lapses=0 created=2026-11-23 last=2026-12-16 next=2026-12-31 history=2026-11-28:g,2026-12-06:g,2026-12-16:g -->
-<!-- deck: ii_modele_memoire_moulin__4_la_metamemoire.md -->
+<!-- srs: stage=4 ease=2.50 interval=38 lapses=0 created=2026-11-23 last=2026-12-31 next=2027-02-07 history=2026-11-28:g,2026-12-06:g,2026-12-16:g,2026-12-31:g -->
+<!-- deck: iii_modele_memoire_moulin__4_la_metamemoire.md -->
 
 ### 4.1. Définitions
 
